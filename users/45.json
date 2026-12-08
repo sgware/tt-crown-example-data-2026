@@ -1,0 +1,63 @@
+{
+    "id": 45,
+    "sessions": {
+        "12": {
+            "id": "12",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795459735398,
+            "end": 1795460880996,
+            "duration": 1145598,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the heir."
+        },
+        "38": {
+            "id": "38",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "GAME_MASTER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795460908842,
+            "end": 1795461613583,
+            "duration": 704741,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+        }
+    }
+}

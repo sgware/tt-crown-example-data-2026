@@ -1,0 +1,63 @@
+{
+    "id": 2,
+    "sessions": {
+        "54": {
+            "id": "54",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795458357791,
+            "end": 1795458916207,
+            "duration": 558416,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        },
+        "40": {
+            "id": "40",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795459906892,
+            "end": 1795460954259,
+            "duration": 1047367,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        }
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "id": 6,
+    "sessions": {
+        "50": {
+            "id": "50",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795464614867,
+            "end": 1795465520418,
+            "duration": 905551,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        },
+        "60": {
+            "id": "60",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795467036983,
+            "end": 1795467554065,
+            "duration": 517082,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+        }
+    }
+}
