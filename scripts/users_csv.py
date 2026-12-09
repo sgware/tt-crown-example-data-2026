@@ -7,7 +7,7 @@ from pathlib import Path
 # played in what sessions
 
 # The path of the file to be created
-OUT_FILE = Path("../csv/session_players.csv")
+OUT_FILE = Path("../csv/session_users.csv")
 
 
 # List of all player objects
