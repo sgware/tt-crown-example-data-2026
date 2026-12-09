@@ -41,7 +41,7 @@ The CSV files are generated using [Python scripts](scripts/). These files look f
 
 - [`users_csv.py`](scripts/users_csv.py): Generates [`sessions_users.csv`](csv/session_users.csv), which lists what users played what sessions.
 
-- [`session_csv.py`](scripts/users_csv.py): Generates [`all.csv`](csv/all.csv) and all of the csv files in [`csv/sessions/`](csv/sessions/), which contained the processed data for each session. This file depends on `sessions_users.csv`, so it assumes that `users_csv.py` has already been ran.
+- [`session_csv.py`](scripts/users_csv.py): Generates [`all.csv`](csv/all.csv) and all of the csv files in [`csv/sessions/`](csv/sessions/), which contained the processed data for each session. This program depends on `sessions_users.csv`, so it assumes that `users_csv.py` has already been ran.
 
 ## Data Collection
 
