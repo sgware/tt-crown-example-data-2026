@@ -1,0 +1,63 @@
+{
+    "id": "u-001",
+    "sessions": {
+        "s-004": {
+            "id": "s-004",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795464977672,
+            "end": 1795465129499,
+            "duration": 151827,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the heir."
+        },
+        "s-008": {
+            "id": "s-008",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795466104194,
+            "end": 1795466830289,
+            "duration": 726095,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        }
+    }
+}

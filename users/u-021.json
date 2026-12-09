@@ -1,0 +1,92 @@
+{
+    "id": "u-021",
+    "sessions": {
+        "s-026": {
+            "id": "s-026",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795461409304,
+            "end": 1795461840986,
+            "duration": 431682,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the heir."
+        },
+        "s-078": {
+            "id": "s-078",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "GAME_MASTER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795464821780,
+            "end": 1795465118094,
+            "duration": 296314,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        },
+        "s-046": {
+            "id": "s-046",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "GAME_MASTER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795466544834,
+            "end": 1795468060994,
+            "duration": 1516160,
+            "complete": true,
+            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+        }
+    }
+}
