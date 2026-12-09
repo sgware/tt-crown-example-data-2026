@@ -1,6 +1,6 @@
-# TT Crown Example Data 2026
+# Example Tandem Tales Data for The Crown (2026)
 
-This repository contains data from 81 [Tandem Tales](http://www.tandemtales.net) games in played in *The Crown* story world. The raw data from these sessions can be found in [`sessions/`](sessions/), and processed versions of the data can be found in [`csv/`](csv/). All user data has been anonymized.
+This repository contains data from 81 [Tandem Tales](http://www.tandemtales.net) games played in *The Crown* story world. The raw data from these sessions can be found in [`sessions/`](sessions/), and processed versions of the data can be found in [`csv/`](csv/). All user data has been anonymized.
 
 This data is intended to be used in the creation of agents for [INCH](https://sgware.com/inch).
 
