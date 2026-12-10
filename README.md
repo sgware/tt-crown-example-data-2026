@@ -39,6 +39,8 @@ The CSV files in [`csv/sessions/`](csv/sessions/) contain a CSV file for every s
 - The Player's perception of each variable
 - Each user's latest structure and agency scores (if they have answered at least one survey)
 
+The first line for a session is listed as "Turn 0". This line will have the opening descriptions that each player sees and the initial state.
+
 ## Scripts
 
 The CSV files are generated using [Python scripts](scripts/). These files look for specific files, so the current working directory is assumed to be `scripts/`. They can be ran simply with `python *FILENAME*`, assuming you have [Python](https://www.python.org/) installed on your computer.
