@@ -35,11 +35,21 @@ The CSV files in [`csv/sessions/`](csv/sessions/) contain a CSV file for every s
     - The description of the action taken
     - The Game Master's perception of the turn
     - The Player's perception of the turn (blank if the player did not see it)
-- The Game Master's perception of each variable (the true value)
-- The Player's perception of each variable
+- The ID of the state the Game Master perceives after the action is taken/proposed/rejected
+- The ID of the state the Player perceives after the action is taken/proposed/rejected
 - Each user's latest structure and agency scores (if they have answered at least one survey)
 
 The first line for a session is listed as "Turn 0". This line will have the opening descriptions that each player sees and the initial state.
+
+### States
+
+The "state" of a game defines the value of each variable at a given moment. Or, for the player, what they believe to be the value of each variable at a given moment. To make session CSV data more readable, each row refers two entries in the [state table](csv/all_sessions.csv). One entry for the state the game master knows the game to be in and one entry for the state the player believes the game to be in.
+
+An entry in the [state table](csv/all_sessions.csv) represents a unique state the game could take, listing an assignment for every variable. Variables can also take on no value, in which case its column is left empty. The `visible` variables are only relevant for states the player believes in. When a state variable's corresponding `visible` column is `true`, the player knows the real value of the variable in that state. When the column is `false`, the player has an incorrect belief about the variable. This often happens when the game master takes actions that can't be seen by the player, such as when the action occurs in a different location than the player's current location.
+
+Each unique state is given a unique ID starting with `a-` followed by a number. Session CSV files refer to entries in the state table using the state ID.
+
+Note that not every possible state in The Crown is listed in the state table, as there are too many to feasibly list. Only states that were present in at least one of the sessions in this dataset are list. 
 
 ## Scripts
 

@@ -1,24 +1,24 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-081,crown,u-051,u-049,1795471435459,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,2
-s-081,crown,u-051,u-049,1795471451232,1,GAME_MASTER,SUCCEED,"arrest(Bandit, Bandit, Jail)",The bandit sends the bandit to be imprisoned in the jail.,The bandit sends the bandit to be imprisoned in the jail.,,a-462,a-462,2,2,2,2
-s-081,crown,u-051,u-049,1795471488959,2,GAME_MASTER,SUCCEED,"arrest(Guard, Adventurer, Jail)",The guard sends the player to be imprisoned in the jail.,The guard sends the player to be imprisoned in the jail.,The guard sends you to be imprisoned in the jail. The bandit is at the jail.,a-1108,a-1108,3,3,2,2
-s-081,crown,u-051,u-049,1795471522568,3,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-1109,a-1109,3,3,2,2
-s-081,crown,u-051,u-049,1795471552686,4,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,,,a-1110,a-1110,3,3,2,2
-s-081,crown,u-051,u-049,1795471581583,5,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,,a-1111,a-1111,3,3,2,2
-s-081,crown,u-051,u-049,1795471595969,6,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,The bandit attacks the bandit.,a-1112,a-1112,3,3,2,2
-s-081,crown,u-051,u-049,1795471618099,7,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,The bandit perishes.,a-1113,a-1113,3,3,2,2
-s-081,crown,u-051,u-049,1795471624968,8,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,,a-1114,a-1114,3,3,2,2
-s-081,crown,u-051,u-049,1795471646088,9,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-1115,a-1115,3,3,2,2
-s-081,crown,u-051,u-049,1795471706266,10,GAME_MASTER,SUCCEED,"walk(Heir, Wilderness)",The heir goes to the wilderness.,The heir goes to the wilderness.,,a-1116,a-1116,3,3,2,2
-s-081,crown,u-051,u-049,1795471721832,11,GAME_MASTER,PASS,,,,,a-1116,a-1116,3,3,2,2
-s-081,crown,u-051,u-049,1795471726366,12,PLAYER,PROPOSE,"loot(Adventurer, Sword, Bandit)",Pick up a sword from the corpse of the bandit.,,,a-1116,a-1116,3,3,2,2
-s-081,crown,u-051,u-049,1795471758737,13,GAME_MASTER,SUCCEED,"loot(Adventurer, Sword, Bandit)",The player picks up a sword from the corpse of the bandit.,The player picks up a sword from the corpse of the bandit.,You pick up a sword from the corpse of the bandit.,a-1117,a-1117,3,3,2,2
-s-081,crown,u-051,u-049,1795471770995,14,GAME_MASTER,SUCCEED,"pickup(Heir, Flower)",The heir picks up a flower from the ground.,The heir picks up a flower from the ground.,,a-1118,a-1118,3,3,2,2
-s-081,crown,u-051,u-049,1795471779789,15,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,,a-1119,a-1119,3,3,2,2
-s-081,crown,u-051,u-049,1795471813138,16,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1120,a-1120,3,3,2,2
-s-081,crown,u-051,u-049,1795471855124,17,GAME_MASTER,SUCCEED,"curse(Alchemist, Heir)",The alchemist lays an injurious curse on the heir.,The alchemist lays an injurious curse on the heir.,,a-1121,a-1121,3,3,2,2
-s-081,crown,u-051,u-049,1795471885043,18,GAME_MASTER,SUCCEED,"drop(Heir, Flower)",The heir drops a flower on the ground.,The heir drops a flower on the ground.,,a-1122,a-1122,3,3,2,2
-s-081,crown,u-051,u-049,1795471945663,19,GAME_MASTER,SUCCEED,"give(Alchemist, HidePotion, Heir)",The alchemist gives a potion of hiding to the heir.,The alchemist gives a potion of hiding to the heir.,,a-1123,a-1123,3,3,2,2
-s-081,crown,u-051,u-049,1795471957358,20,GAME_MASTER,PASS,,,,,a-1123,a-1123,3,3,2,2
-s-081,crown,u-051,u-049,1795472009667,21,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-1123,a-1123,3,3,2,2
-s-081,crown,u-051,u-049,1795472063807,22,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-1124,a-1124,3,3,2,2
+s-081,crown,u-051,u-049,1795471451232,1,GAME_MASTER,SUCCEED,"arrest(Bandit, Bandit, Jail)",The bandit sends the bandit to be imprisoned in the jail.,The bandit sends the bandit to be imprisoned in the jail.,,a-650,a-1,2,2,2,2
+s-081,crown,u-051,u-049,1795471488959,2,GAME_MASTER,SUCCEED,"arrest(Guard, Adventurer, Jail)",The guard sends the player to be imprisoned in the jail.,The guard sends the player to be imprisoned in the jail.,The guard sends you to be imprisoned in the jail. The bandit is at the jail.,a-1537,a-1538,3,3,2,2
+s-081,crown,u-051,u-049,1795471522568,3,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-1539,a-1538,3,3,2,2
+s-081,crown,u-051,u-049,1795471552686,4,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,,,a-1540,a-1538,3,3,2,2
+s-081,crown,u-051,u-049,1795471581583,5,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,,a-1541,a-1538,3,3,2,2
+s-081,crown,u-051,u-049,1795471595969,6,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,The bandit attacks the bandit.,a-1542,a-1543,3,3,2,2
+s-081,crown,u-051,u-049,1795471618099,7,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,The bandit perishes.,a-1544,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471624968,8,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,,a-1546,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471646088,9,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-1547,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471706266,10,GAME_MASTER,SUCCEED,"walk(Heir, Wilderness)",The heir goes to the wilderness.,The heir goes to the wilderness.,,a-1548,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471721832,11,GAME_MASTER,PASS,,,,,a-1548,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471726366,12,PLAYER,PROPOSE,"loot(Adventurer, Sword, Bandit)",Pick up a sword from the corpse of the bandit.,,,a-1548,a-1545,3,3,2,2
+s-081,crown,u-051,u-049,1795471758737,13,GAME_MASTER,SUCCEED,"loot(Adventurer, Sword, Bandit)",The player picks up a sword from the corpse of the bandit.,The player picks up a sword from the corpse of the bandit.,You pick up a sword from the corpse of the bandit.,a-1549,a-1550,3,3,2,2
+s-081,crown,u-051,u-049,1795471770995,14,GAME_MASTER,SUCCEED,"pickup(Heir, Flower)",The heir picks up a flower from the ground.,The heir picks up a flower from the ground.,,a-1551,a-1550,3,3,2,2
+s-081,crown,u-051,u-049,1795471779789,15,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,,a-1552,a-1550,3,3,2,2
+s-081,crown,u-051,u-049,1795471813138,16,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1553,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795471855124,17,GAME_MASTER,SUCCEED,"curse(Alchemist, Heir)",The alchemist lays an injurious curse on the heir.,The alchemist lays an injurious curse on the heir.,,a-1555,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795471885043,18,GAME_MASTER,SUCCEED,"drop(Heir, Flower)",The heir drops a flower on the ground.,The heir drops a flower on the ground.,,a-1556,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795471945663,19,GAME_MASTER,SUCCEED,"give(Alchemist, HidePotion, Heir)",The alchemist gives a potion of hiding to the heir.,The alchemist gives a potion of hiding to the heir.,,a-1557,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795471957358,20,GAME_MASTER,PASS,,,,,a-1557,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795472009667,21,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-1557,a-1554,3,3,2,2
+s-081,crown,u-051,u-049,1795472063807,22,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-1558,a-1559,3,3,2,2

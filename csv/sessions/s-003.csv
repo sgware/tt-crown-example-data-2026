@@ -2,32 +2,32 @@ session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_
 s-003,crown,u-005,u-006,1795458357791,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,1
 s-003,crown,u-005,u-006,1795458391371,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,2,2,1
 s-003,crown,u-005,u-006,1795458417191,2,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1,a-1,2,2,2,1
-s-003,crown,u-005,u-006,1795458427258,3,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-23,a-23,2,2,2,1
-s-003,crown,u-005,u-006,1795458444003,4,GAME_MASTER,PASS,,,,,a-23,a-23,2,3,2,1
-s-003,crown,u-005,u-006,1795458475456,5,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-23,a-23,2,3,1,1
-s-003,crown,u-005,u-006,1795458486042,6,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,The player goes to the wilderness.,You go to the wilderness.,a-24,a-24,2,3,1,1
-s-003,crown,u-005,u-006,1795458516851,7,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Bandit, Crown)",The bandit offers the crown to the player for a sword.,,,a-24,a-24,2,3,1,1
-s-003,crown,u-005,u-006,1795458539960,8,PLAYER,FAIL,"trade(Adventurer, Sword, Bandit, Crown)","The bandit offers the crown to you for a sword, but you refuse.",,,a-24,a-24,2,3,1,1
-s-003,crown,u-005,u-006,1795458563558,9,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks the player.,The bandit attacks you.,a-25,a-25,1,2,1,1
-s-003,crown,u-005,u-006,1795458576330,10,GAME_MASTER,PASS,,,,,a-25,a-25,1,2,1,1
-s-003,crown,u-005,u-006,1795458619841,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Bandit, Crown)",Offer a coin to the bandit for the crown.,,,a-25,a-25,1,2,1,1
-s-003,crown,u-005,u-006,1795458631988,12,GAME_MASTER,FAIL,"trade(Adventurer, Coin, Bandit, Crown)","The player offers a coin to the bandit for the crown, but the bandit refuses.",,,a-25,a-25,1,2,1,1
-s-003,crown,u-005,u-006,1795458652387,13,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,The bandit vanishes from sight.,a-26,a-26,2,2,0,0
-s-003,crown,u-005,u-006,1795458659724,14,GAME_MASTER,PASS,,,,,a-26,a-26,2,2,0,0
-s-003,crown,u-005,u-006,1795458686366,15,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-26,a-26,2,2,0,0
-s-003,crown,u-005,u-006,1795458694215,16,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,The player drops a coin on the ground.,You drop a coin on the ground.,a-27,a-27,2,2,0,0
-s-003,crown,u-005,u-006,1795458716427,17,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458717684,18,GAME_MASTER,PASS,,,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458727310,19,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458732724,20,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458735631,21,GAME_MASTER,PASS,,,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458746997,22,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458751382,23,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458753665,24,GAME_MASTER,PASS,,,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458787078,25,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-28,a-28,2,3,0,0
-s-003,crown,u-005,u-006,1795458803472,26,GAME_MASTER,SUCCEED,"drop(Adventurer, Sword)",The player drops a sword on the ground.,The player drops a sword on the ground.,You drop a sword on the ground.,a-29,a-29,2,3,0,0
-s-003,crown,u-005,u-006,1795458823691,27,GAME_MASTER,SUCCEED,"walk(Bandit, Wilderness)",The bandit goes to the wilderness.,The bandit goes to the wilderness.,The bandit goes to the wilderness.,a-30,a-30,2,3,1,0
-s-003,crown,u-005,u-006,1795458826267,28,GAME_MASTER,PASS,,,,,a-30,a-30,2,3,1,0
-s-003,crown,u-005,u-006,1795458841857,29,PLAYER,PROPOSE,"pickup(Adventurer, Sword)",Pick a sword up from the ground.,,,a-30,a-30,2,3,1,0
-s-003,crown,u-005,u-006,1795458847594,30,GAME_MASTER,FAIL,"pickup(Adventurer, Sword)",The player tries and fails to pick up a sword from the ground.,,,a-30,a-30,2,3,1,0
-s-003,crown,u-005,u-006,1795458878636,31,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks the player.,The bandit attacks you.,a-31,a-31,2,3,1,0
+s-003,crown,u-005,u-006,1795458427258,3,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-29,a-29,2,2,2,1
+s-003,crown,u-005,u-006,1795458444003,4,GAME_MASTER,PASS,,,,,a-29,a-29,2,3,2,1
+s-003,crown,u-005,u-006,1795458475456,5,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-29,a-29,2,3,1,1
+s-003,crown,u-005,u-006,1795458486042,6,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,The player goes to the wilderness.,You go to the wilderness.,a-30,a-30,2,3,1,1
+s-003,crown,u-005,u-006,1795458516851,7,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Bandit, Crown)",The bandit offers the crown to the player for a sword.,,,a-30,a-30,2,3,1,1
+s-003,crown,u-005,u-006,1795458539960,8,PLAYER,FAIL,"trade(Adventurer, Sword, Bandit, Crown)","The bandit offers the crown to you for a sword, but you refuse.",,,a-30,a-30,2,3,1,1
+s-003,crown,u-005,u-006,1795458563558,9,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks the player.,The bandit attacks you.,a-31,a-31,1,2,1,1
+s-003,crown,u-005,u-006,1795458576330,10,GAME_MASTER,PASS,,,,,a-31,a-31,1,2,1,1
+s-003,crown,u-005,u-006,1795458619841,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Bandit, Crown)",Offer a coin to the bandit for the crown.,,,a-31,a-31,1,2,1,1
+s-003,crown,u-005,u-006,1795458631988,12,GAME_MASTER,FAIL,"trade(Adventurer, Coin, Bandit, Crown)","The player offers a coin to the bandit for the crown, but the bandit refuses.",,,a-31,a-31,1,2,1,1
+s-003,crown,u-005,u-006,1795458652387,13,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,The bandit vanishes from sight.,a-32,a-32,2,2,0,0
+s-003,crown,u-005,u-006,1795458659724,14,GAME_MASTER,PASS,,,,,a-32,a-32,2,2,0,0
+s-003,crown,u-005,u-006,1795458686366,15,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-32,a-32,2,2,0,0
+s-003,crown,u-005,u-006,1795458694215,16,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,The player drops a coin on the ground.,You drop a coin on the ground.,a-33,a-33,2,2,0,0
+s-003,crown,u-005,u-006,1795458716427,17,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458717684,18,GAME_MASTER,PASS,,,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458727310,19,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458732724,20,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458735631,21,GAME_MASTER,PASS,,,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458746997,22,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458751382,23,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458753665,24,GAME_MASTER,PASS,,,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458787078,25,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-34,a-33,2,3,0,0
+s-003,crown,u-005,u-006,1795458803472,26,GAME_MASTER,SUCCEED,"drop(Adventurer, Sword)",The player drops a sword on the ground.,The player drops a sword on the ground.,You drop a sword on the ground.,a-35,a-36,2,3,0,0
+s-003,crown,u-005,u-006,1795458823691,27,GAME_MASTER,SUCCEED,"walk(Bandit, Wilderness)",The bandit goes to the wilderness.,The bandit goes to the wilderness.,The bandit goes to the wilderness.,a-37,a-37,2,3,1,0
+s-003,crown,u-005,u-006,1795458826267,28,GAME_MASTER,PASS,,,,,a-37,a-37,2,3,1,0
+s-003,crown,u-005,u-006,1795458841857,29,PLAYER,PROPOSE,"pickup(Adventurer, Sword)",Pick a sword up from the ground.,,,a-37,a-37,2,3,1,0
+s-003,crown,u-005,u-006,1795458847594,30,GAME_MASTER,FAIL,"pickup(Adventurer, Sword)",The player tries and fails to pick up a sword from the ground.,,,a-37,a-37,2,3,1,0
+s-003,crown,u-005,u-006,1795458878636,31,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks the player.,The bandit attacks you.,a-38,a-38,2,3,1,0

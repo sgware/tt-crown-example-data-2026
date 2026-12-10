@@ -2,46 +2,46 @@ session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_
 s-059,crown,u-030,u-032,1795466015012,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,3,3,2,2
 s-059,crown,u-030,u-032,1795466019906,1,GAME_MASTER,PASS,,,,,a-1,a-1,3,3,2,2
 s-059,crown,u-030,u-032,1795466023581,2,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-1,a-1,3,3,2,2
-s-059,crown,u-030,u-032,1795466045851,3,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,The player drops a coin on the ground.,You drop a coin on the ground.,a-569,a-569,3,3,2,2
-s-059,crown,u-030,u-032,1795466069050,4,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-812,a-812,3,3,2,2
-s-059,crown,u-030,u-032,1795466073479,5,GAME_MASTER,PASS,,,,,a-812,a-812,3,3,2,2
-s-059,crown,u-030,u-032,1795466078939,6,PLAYER,PROPOSE,"pickup(Adventurer, Sword)",Pick a sword up from the ground.,,,a-812,a-812,3,3,2,2
-s-059,crown,u-030,u-032,1795466082825,7,GAME_MASTER,SUCCEED,"pickup(Adventurer, Sword)",The player picks up a sword from the ground.,The player picks up a sword from the ground.,You pick up a sword from the ground.,a-813,a-813,3,3,2,2
-s-059,crown,u-030,u-032,1795466084752,8,GAME_MASTER,PASS,,,,,a-813,a-813,3,3,2,2
-s-059,crown,u-030,u-032,1795466095093,9,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-813,a-813,3,3,2,2
-s-059,crown,u-030,u-032,1795466098736,10,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,The player attacks the guard.,You attack the guard.,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466101731,11,GAME_MASTER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466120573,12,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466127397,13,GAME_MASTER,FAIL,"drop(Adventurer, Sword)",The player tries and fails to drop a sword.,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466130061,14,GAME_MASTER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466137434,15,PLAYER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466141125,16,GAME_MASTER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466151474,17,PLAYER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466154771,18,GAME_MASTER,PASS,,,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466165117,19,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-814,a-814,3,3,2,2
-s-059,crown,u-030,u-032,1795466174410,20,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-815,a-815,3,3,2,2
-s-059,crown,u-030,u-032,1795466183768,21,GAME_MASTER,PASS,,,,,a-815,a-815,3,3,2,2
-s-059,crown,u-030,u-032,1795466190229,22,PLAYER,PASS,,,,,a-815,a-815,3,3,2,2
-s-059,crown,u-030,u-032,1795466194116,23,GAME_MASTER,PASS,,,,,a-815,a-815,3,3,2,2
-s-059,crown,u-030,u-032,1795466201371,24,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-815,a-815,3,3,2,2
-s-059,crown,u-030,u-032,1795466206037,25,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466219080,26,GAME_MASTER,PASS,,,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466226584,27,PLAYER,PASS,,,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466237870,28,GAME_MASTER,PASS,,,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466246287,29,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466253932,30,GAME_MASTER,FAIL,"arrest(Adventurer, Adventurer, Jail)",The player tries and fails to imprison the player in the jail.,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466266780,31,GAME_MASTER,PASS,,,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466270618,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466282345,33,GAME_MASTER,FAIL,"attack(Adventurer, Adventurer)",The player tries and fails to attack the player.,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466285230,34,GAME_MASTER,PASS,,,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466294188,35,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-816,a-816,3,3,2,2
-s-059,crown,u-030,u-032,1795466305519,36,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-817,a-817,3,3,2,2
-s-059,crown,u-030,u-032,1795466306981,37,GAME_MASTER,PASS,,,,,a-817,a-817,3,3,2,2
-s-059,crown,u-030,u-032,1795466322052,38,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-817,a-817,3,3,2,2
-s-059,crown,u-030,u-032,1795466324983,39,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-818,a-818,3,3,2,2
-s-059,crown,u-030,u-032,1795466333742,40,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,,a-819,a-819,3,3,2,2
-s-059,crown,u-030,u-032,1795466345134,41,GAME_MASTER,SUCCEED,"drop(Alchemist, CursePotion)",The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,,a-820,a-820,3,3,2,2
-s-059,crown,u-030,u-032,1795466351321,42,GAME_MASTER,SUCCEED,"release(Alchemist, Jail)",The alchemist unlocks the jail.,The alchemist unlocks the jail.,The alchemist unlocks the jail.,a-821,a-821,4,4,2,2
-s-059,crown,u-030,u-032,1795466353696,43,GAME_MASTER,PASS,,,,,a-821,a-821,4,4,2,2
-s-059,crown,u-030,u-032,1795466358697,44,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-821,a-821,4,4,2,2
-s-059,crown,u-030,u-032,1795466360684,45,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-822,a-822,4,4,2,2
+s-059,crown,u-030,u-032,1795466045851,3,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,The player drops a coin on the ground.,You drop a coin on the ground.,a-807,a-807,3,3,2,2
+s-059,crown,u-030,u-032,1795466069050,4,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-1126,a-1126,3,3,2,2
+s-059,crown,u-030,u-032,1795466073479,5,GAME_MASTER,PASS,,,,,a-1126,a-1126,3,3,2,2
+s-059,crown,u-030,u-032,1795466078939,6,PLAYER,PROPOSE,"pickup(Adventurer, Sword)",Pick a sword up from the ground.,,,a-1126,a-1126,3,3,2,2
+s-059,crown,u-030,u-032,1795466082825,7,GAME_MASTER,SUCCEED,"pickup(Adventurer, Sword)",The player picks up a sword from the ground.,The player picks up a sword from the ground.,You pick up a sword from the ground.,a-1127,a-1127,3,3,2,2
+s-059,crown,u-030,u-032,1795466084752,8,GAME_MASTER,PASS,,,,,a-1127,a-1127,3,3,2,2
+s-059,crown,u-030,u-032,1795466095093,9,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-1127,a-1127,3,3,2,2
+s-059,crown,u-030,u-032,1795466098736,10,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,The player attacks the guard.,You attack the guard.,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466101731,11,GAME_MASTER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466120573,12,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466127397,13,GAME_MASTER,FAIL,"drop(Adventurer, Sword)",The player tries and fails to drop a sword.,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466130061,14,GAME_MASTER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466137434,15,PLAYER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466141125,16,GAME_MASTER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466151474,17,PLAYER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466154771,18,GAME_MASTER,PASS,,,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466165117,19,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-1128,a-1128,3,3,2,2
+s-059,crown,u-030,u-032,1795466174410,20,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-1129,a-1129,3,3,2,2
+s-059,crown,u-030,u-032,1795466183768,21,GAME_MASTER,PASS,,,,,a-1129,a-1129,3,3,2,2
+s-059,crown,u-030,u-032,1795466190229,22,PLAYER,PASS,,,,,a-1129,a-1129,3,3,2,2
+s-059,crown,u-030,u-032,1795466194116,23,GAME_MASTER,PASS,,,,,a-1129,a-1129,3,3,2,2
+s-059,crown,u-030,u-032,1795466201371,24,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-1129,a-1129,3,3,2,2
+s-059,crown,u-030,u-032,1795466206037,25,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466219080,26,GAME_MASTER,PASS,,,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466226584,27,PLAYER,PASS,,,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466237870,28,GAME_MASTER,PASS,,,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466246287,29,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466253932,30,GAME_MASTER,FAIL,"arrest(Adventurer, Adventurer, Jail)",The player tries and fails to imprison the player in the jail.,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466266780,31,GAME_MASTER,PASS,,,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466270618,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466282345,33,GAME_MASTER,FAIL,"attack(Adventurer, Adventurer)",The player tries and fails to attack the player.,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466285230,34,GAME_MASTER,PASS,,,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466294188,35,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-1130,a-1130,3,3,2,2
+s-059,crown,u-030,u-032,1795466305519,36,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-1131,a-1131,3,3,2,2
+s-059,crown,u-030,u-032,1795466306981,37,GAME_MASTER,PASS,,,,,a-1131,a-1131,3,3,2,2
+s-059,crown,u-030,u-032,1795466322052,38,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-1131,a-1131,3,3,2,2
+s-059,crown,u-030,u-032,1795466324983,39,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-1132,a-1132,3,3,2,2
+s-059,crown,u-030,u-032,1795466333742,40,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,,a-1133,a-1132,3,3,2,2
+s-059,crown,u-030,u-032,1795466345134,41,GAME_MASTER,SUCCEED,"drop(Alchemist, CursePotion)",The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,,a-1134,a-1132,3,3,2,2
+s-059,crown,u-030,u-032,1795466351321,42,GAME_MASTER,SUCCEED,"release(Alchemist, Jail)",The alchemist unlocks the jail.,The alchemist unlocks the jail.,The alchemist unlocks the jail.,a-1135,a-1136,4,4,2,2
+s-059,crown,u-030,u-032,1795466353696,43,GAME_MASTER,PASS,,,,,a-1135,a-1136,4,4,2,2
+s-059,crown,u-030,u-032,1795466358697,44,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-1135,a-1136,4,4,2,2
+s-059,crown,u-030,u-032,1795466360684,45,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-1137,a-1138,4,4,2,2

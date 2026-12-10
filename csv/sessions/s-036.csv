@@ -1,30 +1,30 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-036,crown,u-028,u-029,1795464514850,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,3,3,3,3
-s-036,crown,u-028,u-029,1795464547648,1,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-146,a-146,3,3,3,3
-s-036,crown,u-028,u-029,1795464591318,2,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-146,a-146,3,4,3,3
-s-036,crown,u-028,u-029,1795464600018,3,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,The player gives a coin to the guard.,You give a coin to the guard.,a-547,a-547,3,4,3,3
-s-036,crown,u-028,u-029,1795464631356,4,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-548,a-548,3,4,3,3
-s-036,crown,u-028,u-029,1795464653930,5,GAME_MASTER,PASS,,,,,a-548,a-548,4,4,3,3
-s-036,crown,u-028,u-029,1795464672793,6,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-548,a-548,4,4,3,3
-s-036,crown,u-028,u-029,1795464691260,7,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,a-549,a-549,4,4,3,3
-s-036,crown,u-028,u-029,1795464745019,8,GAME_MASTER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",The alchemist offers a potion of hiding to the player.,,,a-549,a-549,4,4,3,3
-s-036,crown,u-028,u-029,1795464751939,9,PLAYER,SUCCEED,"give(Alchemist, HidePotion, Adventurer)",The alchemist gives a potion of hiding to you.,The alchemist gives a potion of hiding to the player.,The alchemist gives a potion of hiding to you.,a-550,a-550,4,4,3,3
-s-036,crown,u-028,u-029,1795464812011,10,GAME_MASTER,SUCCEED,"attack(Guard, Alchemist)",The guard attacks the alchemist.,The guard attacks the alchemist.,The guard attacks the alchemist.,a-551,a-551,3,4,3,3
-s-036,crown,u-028,u-029,1795464820893,11,GAME_MASTER,PASS,,,,,a-551,a-551,3,4,3,3
-s-036,crown,u-028,u-029,1795464843810,12,PLAYER,PROPOSE,"trade(Adventurer, CursePotion, Guard, Coin)",Offer a potion of cursing to the guard for a coin.,,,a-551,a-551,3,4,3,3
-s-036,crown,u-028,u-029,1795464867008,13,GAME_MASTER,SUCCEED,"trade(Adventurer, CursePotion, Guard, Coin)",The player trades a potion of cursing to the guard for a coin.,The player trades a potion of cursing to the guard for a coin.,You trade a potion of cursing to the guard for a coin.,a-552,a-552,3,4,3,3
-s-036,crown,u-028,u-029,1795464898379,14,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,The guard falls terribly ill.,a-553,a-553,3,4,3,3
-s-036,crown,u-028,u-029,1795464945413,15,GAME_MASTER,SUCCEED,"take(Alchemist, Sword, Guard)",The alchemist robs a sword from the guard.,The alchemist robs a sword from the guard.,The alchemist robs a sword from the guard.,a-554,a-554,3,4,3,3
-s-036,crown,u-028,u-029,1795464968785,16,GAME_MASTER,SUCCEED,"attack(Guard, Alchemist)",The guard attacks the alchemist.,The guard attacks the alchemist.,The guard attacks the alchemist.,a-555,a-555,4,4,3,3
-s-036,crown,u-028,u-029,1795464988437,17,GAME_MASTER,SUCCEED,die(Guard),The guard perishes.,The guard perishes.,The guard perishes.,a-556,a-556,4,4,3,3
-s-036,crown,u-028,u-029,1795464993802,18,GAME_MASTER,PASS,,,,,a-556,a-556,4,4,3,3
-s-036,crown,u-028,u-029,1795465004312,19,PLAYER,PASS,,,,,a-556,a-556,4,4,3,3
-s-036,crown,u-028,u-029,1795465026204,20,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-557,a-557,4,4,3,3
-s-036,crown,u-028,u-029,1795465061102,21,GAME_MASTER,FAIL,"pickup(Bandit, Crown)",The bandit tries and fails to pick up the crown from the ground.,,,a-557,a-557,4,4,3,3
-s-036,crown,u-028,u-029,1795465066810,22,GAME_MASTER,PASS,,,,,a-557,a-557,4,4,3,3
-s-036,crown,u-028,u-029,1795465110959,23,PLAYER,PROPOSE,"drop(Adventurer, HidePotion)",Drop a potion of hiding.,,,a-557,a-557,4,4,3,3
-s-036,crown,u-028,u-029,1795465134316,24,GAME_MASTER,SUCCEED,"drop(Adventurer, HidePotion)",The player drops a potion of hiding on the ground.,The player drops a potion of hiding on the ground.,You drop a potion of hiding on the ground.,a-558,a-558,4,4,3,3
-s-036,crown,u-028,u-029,1795465162397,25,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-559,a-559,4,4,3,3
-s-036,crown,u-028,u-029,1795465187264,26,GAME_MASTER,FAIL,die(Adventurer),The player resists encroaching death.,,,a-559,a-559,4,4,3,3
-s-036,crown,u-028,u-029,1795465203627,27,GAME_MASTER,SUCCEED,"loot(Heir, Sword, Alchemist)",The heir picks up a sword from the corpse of the alchemist.,The heir picks up a sword from the corpse of the alchemist.,The heir picks up a sword from the corpse of the alchemist.,a-560,a-560,4,4,3,3
-s-036,crown,u-028,u-029,1795465248028,28,GAME_MASTER,SUCCEED,"attack(Heir, Adventurer)",The heir attacks the player.,The heir attacks the player.,The heir attacks you.,a-561,a-561,4,4,3,3
+s-036,crown,u-028,u-029,1795464547648,1,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-218,a-218,3,3,3,3
+s-036,crown,u-028,u-029,1795464591318,2,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-218,a-218,3,4,3,3
+s-036,crown,u-028,u-029,1795464600018,3,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,The player gives a coin to the guard.,You give a coin to the guard.,a-780,a-780,3,4,3,3
+s-036,crown,u-028,u-029,1795464631356,4,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-781,a-781,3,4,3,3
+s-036,crown,u-028,u-029,1795464653930,5,GAME_MASTER,PASS,,,,,a-781,a-781,4,4,3,3
+s-036,crown,u-028,u-029,1795464672793,6,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-781,a-781,4,4,3,3
+s-036,crown,u-028,u-029,1795464691260,7,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,a-782,a-782,4,4,3,3
+s-036,crown,u-028,u-029,1795464745019,8,GAME_MASTER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",The alchemist offers a potion of hiding to the player.,,,a-782,a-782,4,4,3,3
+s-036,crown,u-028,u-029,1795464751939,9,PLAYER,SUCCEED,"give(Alchemist, HidePotion, Adventurer)",The alchemist gives a potion of hiding to you.,The alchemist gives a potion of hiding to the player.,The alchemist gives a potion of hiding to you.,a-783,a-783,4,4,3,3
+s-036,crown,u-028,u-029,1795464812011,10,GAME_MASTER,SUCCEED,"attack(Guard, Alchemist)",The guard attacks the alchemist.,The guard attacks the alchemist.,The guard attacks the alchemist.,a-784,a-784,3,4,3,3
+s-036,crown,u-028,u-029,1795464820893,11,GAME_MASTER,PASS,,,,,a-784,a-784,3,4,3,3
+s-036,crown,u-028,u-029,1795464843810,12,PLAYER,PROPOSE,"trade(Adventurer, CursePotion, Guard, Coin)",Offer a potion of cursing to the guard for a coin.,,,a-784,a-784,3,4,3,3
+s-036,crown,u-028,u-029,1795464867008,13,GAME_MASTER,SUCCEED,"trade(Adventurer, CursePotion, Guard, Coin)",The player trades a potion of cursing to the guard for a coin.,The player trades a potion of cursing to the guard for a coin.,You trade a potion of cursing to the guard for a coin.,a-785,a-785,3,4,3,3
+s-036,crown,u-028,u-029,1795464898379,14,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,The guard falls terribly ill.,a-786,a-786,3,4,3,3
+s-036,crown,u-028,u-029,1795464945413,15,GAME_MASTER,SUCCEED,"take(Alchemist, Sword, Guard)",The alchemist robs a sword from the guard.,The alchemist robs a sword from the guard.,The alchemist robs a sword from the guard.,a-787,a-787,3,4,3,3
+s-036,crown,u-028,u-029,1795464968785,16,GAME_MASTER,SUCCEED,"attack(Guard, Alchemist)",The guard attacks the alchemist.,The guard attacks the alchemist.,The guard attacks the alchemist.,a-788,a-788,4,4,3,3
+s-036,crown,u-028,u-029,1795464988437,17,GAME_MASTER,SUCCEED,die(Guard),The guard perishes.,The guard perishes.,The guard perishes.,a-789,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795464993802,18,GAME_MASTER,PASS,,,,,a-789,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465004312,19,PLAYER,PASS,,,,,a-789,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465026204,20,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-790,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465061102,21,GAME_MASTER,FAIL,"pickup(Bandit, Crown)",The bandit tries and fails to pick up the crown from the ground.,,,a-790,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465066810,22,GAME_MASTER,PASS,,,,,a-790,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465110959,23,PLAYER,PROPOSE,"drop(Adventurer, HidePotion)",Drop a potion of hiding.,,,a-790,a-789,4,4,3,3
+s-036,crown,u-028,u-029,1795465134316,24,GAME_MASTER,SUCCEED,"drop(Adventurer, HidePotion)",The player drops a potion of hiding on the ground.,The player drops a potion of hiding on the ground.,You drop a potion of hiding on the ground.,a-791,a-792,4,4,3,3
+s-036,crown,u-028,u-029,1795465162397,25,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-793,a-794,4,4,3,3
+s-036,crown,u-028,u-029,1795465187264,26,GAME_MASTER,FAIL,die(Adventurer),The player resists encroaching death.,,,a-793,a-794,4,4,3,3
+s-036,crown,u-028,u-029,1795465203627,27,GAME_MASTER,SUCCEED,"loot(Heir, Sword, Alchemist)",The heir picks up a sword from the corpse of the alchemist.,The heir picks up a sword from the corpse of the alchemist.,The heir picks up a sword from the corpse of the alchemist.,a-795,a-796,4,4,3,3
+s-036,crown,u-028,u-029,1795465248028,28,GAME_MASTER,SUCCEED,"attack(Heir, Adventurer)",The heir attacks the player.,The heir attacks the player.,The heir attacks you.,a-797,a-798,4,4,3,3

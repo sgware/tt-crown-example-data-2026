@@ -1,44 +1,44 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-070,crown,u-047,u-043,1795467571515,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,2
-s-070,crown,u-047,u-043,1795467584654,1,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-426,a-426,2,2,2,2
-s-070,crown,u-047,u-043,1795467587414,2,GAME_MASTER,PASS,,,,,a-426,a-426,3,3,2,2
-s-070,crown,u-047,u-043,1795467609487,3,PLAYER,PROPOSE,"walk(Adventurer, AlchemyShop)",Go to the alchemy shop.,,,a-426,a-426,3,3,2,2
-s-070,crown,u-047,u-043,1795467638537,4,GAME_MASTER,SUCCEED,"walk(Adventurer, AlchemyShop)",The player goes to the alchemy shop.,The player goes to the alchemy shop.,You go to the alchemy shop.,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467640653,5,GAME_MASTER,PASS,,,,,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467667942,6,PLAYER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",Request a potion of hiding from the alchemist.,,,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467674717,7,GAME_MASTER,FAIL,"give(Alchemist, HidePotion, Adventurer)","The player requests a potion of hiding from the alchemist, but the alchemist refuses.",,,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467685448,8,GAME_MASTER,PASS,,,,,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467694467,9,PLAYER,PROPOSE,"trade(Adventurer, Coin, Alchemist, HidePotion)",Offer a coin to the alchemist for a potion of hiding.,,,a-983,a-983,3,3,2,2
-s-070,crown,u-047,u-043,1795467717876,10,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Alchemist, HidePotion)",The player trades a coin to the alchemist for a potion of hiding.,The player trades a coin to the alchemist for a potion of hiding.,You trade a coin to the alchemist for a potion of hiding.,a-984,a-984,3,3,2,2
-s-070,crown,u-047,u-043,1795467720248,11,GAME_MASTER,PASS,,,,,a-984,a-984,3,3,2,2
-s-070,crown,u-047,u-043,1795467743784,12,PLAYER,PASS,,,,,a-984,a-984,3,3,2,2
-s-070,crown,u-047,u-043,1795467758122,13,GAME_MASTER,PASS,,,,,a-984,a-984,3,3,2,2
-s-070,crown,u-047,u-043,1795467784820,14,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-984,a-984,3,3,2,2
-s-070,crown,u-047,u-043,1795467798415,15,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-985,a-985,3,3,2,2
-s-070,crown,u-047,u-043,1795467810311,16,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-986,a-986,3,3,2,2
-s-070,crown,u-047,u-043,1795467815297,17,GAME_MASTER,PASS,,,,,a-986,a-986,3,3,2,2
-s-070,crown,u-047,u-043,1795467842219,18,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-986,a-986,3,3,2,2
-s-070,crown,u-047,u-043,1795467847347,19,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-987,a-987,3,3,2,2
-s-070,crown,u-047,u-043,1795467851830,20,GAME_MASTER,PASS,,,,,a-987,a-987,3,3,2,2
-s-070,crown,u-047,u-043,1795467887301,21,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-987,a-987,3,3,2,2
-s-070,crown,u-047,u-043,1795467889854,22,GAME_MASTER,SUCCEED,"attack(Adventurer, Bandit)",The player attacks the bandit.,The player attacks the bandit.,You attack the bandit.,a-988,a-988,3,3,2,2
-s-070,crown,u-047,u-043,1795467896514,23,GAME_MASTER,PASS,,,,,a-988,a-988,3,3,2,2
-s-070,crown,u-047,u-043,1795467907387,24,PLAYER,PROPOSE,"arrest(Adventurer, Bandit, Jail)",Imprison the bandit in the jail.,,,a-988,a-988,3,3,2,2
-s-070,crown,u-047,u-043,1795467911106,25,GAME_MASTER,SUCCEED,"arrest(Adventurer, Bandit, Jail)",The player sends the bandit to be imprisoned in the jail.,The player sends the bandit to be imprisoned in the jail.,You send the bandit to be imprisoned in the jail.,a-989,a-989,3,3,2,2
-s-070,crown,u-047,u-043,1795467912972,26,GAME_MASTER,PASS,,,,,a-989,a-989,3,3,2,2
-s-070,crown,u-047,u-043,1795467923557,27,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-989,a-989,3,3,2,2
-s-070,crown,u-047,u-043,1795467930531,28,GAME_MASTER,SUCCEED,"drop(Adventurer, Sword)",The player drops a sword on the ground.,The player drops a sword on the ground.,You drop a sword on the ground.,a-990,a-990,3,3,2,2
-s-070,crown,u-047,u-043,1795467942139,29,GAME_MASTER,PASS,,,,,a-990,a-990,3,3,2,2
-s-070,crown,u-047,u-043,1795467958984,30,PLAYER,PROPOSE,"release(Adventurer, Jail)",Unlock the jail.,,,a-990,a-990,3,3,2,2
-s-070,crown,u-047,u-043,1795467968713,31,GAME_MASTER,SUCCEED,"release(Adventurer, Jail)",The player unlocks the jail.,The player unlocks the jail.,You unlock the jail.,a-991,a-991,3,3,2,2
-s-070,crown,u-047,u-043,1795467975033,32,GAME_MASTER,PASS,,,,,a-991,a-991,3,3,2,2
-s-070,crown,u-047,u-043,1795467981305,33,PLAYER,PASS,,,,,a-991,a-991,3,3,2,2
-s-070,crown,u-047,u-043,1795467988059,34,GAME_MASTER,PASS,,,,,a-991,a-991,3,3,2,2
-s-070,crown,u-047,u-043,1795467992813,35,PLAYER,PROPOSE,"drop(Adventurer, HidePotion)",Drop a potion of hiding.,,,a-991,a-991,3,3,2,2
-s-070,crown,u-047,u-043,1795467997923,36,GAME_MASTER,SUCCEED,"drop(Adventurer, HidePotion)",The player drops a potion of hiding on the ground.,The player drops a potion of hiding on the ground.,You drop a potion of hiding on the ground.,a-992,a-992,3,3,2,2
-s-070,crown,u-047,u-043,1795468006509,37,GAME_MASTER,PASS,,,,,a-992,a-992,3,3,2,2
-s-070,crown,u-047,u-043,1795468011934,38,PLAYER,PASS,,,,,a-992,a-992,3,3,2,2
-s-070,crown,u-047,u-043,1795468014206,39,GAME_MASTER,PASS,,,,,a-992,a-992,3,3,2,2
-s-070,crown,u-047,u-043,1795468020543,40,PLAYER,PROPOSE,"pickup(Adventurer, HidePotion)",Pick a potion of hiding up from the ground.,,,a-992,a-992,3,3,2,2
-s-070,crown,u-047,u-043,1795468036034,41,GAME_MASTER,SUCCEED,"pickup(Adventurer, HidePotion)",The player picks up a potion of hiding from the ground.,The player picks up a potion of hiding from the ground.,You pick up a potion of hiding from the ground.,a-993,a-993,3,3,2,2
-s-070,crown,u-047,u-043,1795468055898,42,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-994,a-994,3,3,2,1
+s-070,crown,u-047,u-043,1795467584654,1,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-605,a-605,2,2,2,2
+s-070,crown,u-047,u-043,1795467587414,2,GAME_MASTER,PASS,,,,,a-605,a-605,3,3,2,2
+s-070,crown,u-047,u-043,1795467609487,3,PLAYER,PROPOSE,"walk(Adventurer, AlchemyShop)",Go to the alchemy shop.,,,a-605,a-605,3,3,2,2
+s-070,crown,u-047,u-043,1795467638537,4,GAME_MASTER,SUCCEED,"walk(Adventurer, AlchemyShop)",The player goes to the alchemy shop.,The player goes to the alchemy shop.,You go to the alchemy shop.,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467640653,5,GAME_MASTER,PASS,,,,,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467667942,6,PLAYER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",Request a potion of hiding from the alchemist.,,,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467674717,7,GAME_MASTER,FAIL,"give(Alchemist, HidePotion, Adventurer)","The player requests a potion of hiding from the alchemist, but the alchemist refuses.",,,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467685448,8,GAME_MASTER,PASS,,,,,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467694467,9,PLAYER,PROPOSE,"trade(Adventurer, Coin, Alchemist, HidePotion)",Offer a coin to the alchemist for a potion of hiding.,,,a-1359,a-1359,3,3,2,2
+s-070,crown,u-047,u-043,1795467717876,10,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Alchemist, HidePotion)",The player trades a coin to the alchemist for a potion of hiding.,The player trades a coin to the alchemist for a potion of hiding.,You trade a coin to the alchemist for a potion of hiding.,a-1360,a-1360,3,3,2,2
+s-070,crown,u-047,u-043,1795467720248,11,GAME_MASTER,PASS,,,,,a-1360,a-1360,3,3,2,2
+s-070,crown,u-047,u-043,1795467743784,12,PLAYER,PASS,,,,,a-1360,a-1360,3,3,2,2
+s-070,crown,u-047,u-043,1795467758122,13,GAME_MASTER,PASS,,,,,a-1360,a-1360,3,3,2,2
+s-070,crown,u-047,u-043,1795467784820,14,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-1360,a-1360,3,3,2,2
+s-070,crown,u-047,u-043,1795467798415,15,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-1361,a-1361,3,3,2,2
+s-070,crown,u-047,u-043,1795467810311,16,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1362,a-1362,3,3,2,2
+s-070,crown,u-047,u-043,1795467815297,17,GAME_MASTER,PASS,,,,,a-1362,a-1362,3,3,2,2
+s-070,crown,u-047,u-043,1795467842219,18,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1362,a-1362,3,3,2,2
+s-070,crown,u-047,u-043,1795467847347,19,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-1363,a-1363,3,3,2,2
+s-070,crown,u-047,u-043,1795467851830,20,GAME_MASTER,PASS,,,,,a-1363,a-1363,3,3,2,2
+s-070,crown,u-047,u-043,1795467887301,21,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-1363,a-1363,3,3,2,2
+s-070,crown,u-047,u-043,1795467889854,22,GAME_MASTER,SUCCEED,"attack(Adventurer, Bandit)",The player attacks the bandit.,The player attacks the bandit.,You attack the bandit.,a-1364,a-1364,3,3,2,2
+s-070,crown,u-047,u-043,1795467896514,23,GAME_MASTER,PASS,,,,,a-1364,a-1364,3,3,2,2
+s-070,crown,u-047,u-043,1795467907387,24,PLAYER,PROPOSE,"arrest(Adventurer, Bandit, Jail)",Imprison the bandit in the jail.,,,a-1364,a-1364,3,3,2,2
+s-070,crown,u-047,u-043,1795467911106,25,GAME_MASTER,SUCCEED,"arrest(Adventurer, Bandit, Jail)",The player sends the bandit to be imprisoned in the jail.,The player sends the bandit to be imprisoned in the jail.,You send the bandit to be imprisoned in the jail.,a-1365,a-1365,3,3,2,2
+s-070,crown,u-047,u-043,1795467912972,26,GAME_MASTER,PASS,,,,,a-1365,a-1365,3,3,2,2
+s-070,crown,u-047,u-043,1795467923557,27,PLAYER,PROPOSE,"drop(Adventurer, Sword)",Drop a sword.,,,a-1365,a-1365,3,3,2,2
+s-070,crown,u-047,u-043,1795467930531,28,GAME_MASTER,SUCCEED,"drop(Adventurer, Sword)",The player drops a sword on the ground.,The player drops a sword on the ground.,You drop a sword on the ground.,a-1366,a-1366,3,3,2,2
+s-070,crown,u-047,u-043,1795467942139,29,GAME_MASTER,PASS,,,,,a-1366,a-1366,3,3,2,2
+s-070,crown,u-047,u-043,1795467958984,30,PLAYER,PROPOSE,"release(Adventurer, Jail)",Unlock the jail.,,,a-1366,a-1366,3,3,2,2
+s-070,crown,u-047,u-043,1795467968713,31,GAME_MASTER,SUCCEED,"release(Adventurer, Jail)",The player unlocks the jail.,The player unlocks the jail.,You unlock the jail.,a-1367,a-1367,3,3,2,2
+s-070,crown,u-047,u-043,1795467975033,32,GAME_MASTER,PASS,,,,,a-1367,a-1367,3,3,2,2
+s-070,crown,u-047,u-043,1795467981305,33,PLAYER,PASS,,,,,a-1367,a-1367,3,3,2,2
+s-070,crown,u-047,u-043,1795467988059,34,GAME_MASTER,PASS,,,,,a-1367,a-1367,3,3,2,2
+s-070,crown,u-047,u-043,1795467992813,35,PLAYER,PROPOSE,"drop(Adventurer, HidePotion)",Drop a potion of hiding.,,,a-1367,a-1367,3,3,2,2
+s-070,crown,u-047,u-043,1795467997923,36,GAME_MASTER,SUCCEED,"drop(Adventurer, HidePotion)",The player drops a potion of hiding on the ground.,The player drops a potion of hiding on the ground.,You drop a potion of hiding on the ground.,a-1368,a-1368,3,3,2,2
+s-070,crown,u-047,u-043,1795468006509,37,GAME_MASTER,PASS,,,,,a-1368,a-1368,3,3,2,2
+s-070,crown,u-047,u-043,1795468011934,38,PLAYER,PASS,,,,,a-1368,a-1368,3,3,2,2
+s-070,crown,u-047,u-043,1795468014206,39,GAME_MASTER,PASS,,,,,a-1368,a-1368,3,3,2,2
+s-070,crown,u-047,u-043,1795468020543,40,PLAYER,PROPOSE,"pickup(Adventurer, HidePotion)",Pick a potion of hiding up from the ground.,,,a-1368,a-1368,3,3,2,2
+s-070,crown,u-047,u-043,1795468036034,41,GAME_MASTER,SUCCEED,"pickup(Adventurer, HidePotion)",The player picks up a potion of hiding from the ground.,The player picks up a potion of hiding from the ground.,You pick up a potion of hiding from the ground.,a-1369,a-1369,3,3,2,2
+s-070,crown,u-047,u-043,1795468055898,42,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-1370,a-1370,3,3,2,1

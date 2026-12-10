@@ -1,9 +1,9 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-052,crown,u-024,u-032,1795465444916,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,3,3,2,2
-s-052,crown,u-024,u-032,1795465455792,1,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,The alchemist lays an injurious curse on the alchemist.,,a-725,a-725,3,3,2,2
-s-052,crown,u-024,u-032,1795465462711,2,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,The alchemist vanishes from sight.,,a-726,a-726,3,3,2,2
-s-052,crown,u-024,u-032,1795465468720,3,GAME_MASTER,SUCCEED,die(Alchemist),The alchemist perishes.,The alchemist perishes.,,a-727,a-727,3,3,2,2
-s-052,crown,u-024,u-032,1795465476816,4,GAME_MASTER,SUCCEED,sicken(Bandit),The bandit falls terribly ill.,The bandit falls terribly ill.,,a-728,a-728,3,3,2,2
-s-052,crown,u-024,u-032,1795465481736,5,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,,a-729,a-729,3,3,2,2
-s-052,crown,u-024,u-032,1795465486737,6,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-730,a-730,3,3,2,2
-s-052,crown,u-024,u-032,1795465490956,7,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-731,a-731,3,3,2,2
+s-052,crown,u-024,u-032,1795465455792,1,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,The alchemist lays an injurious curse on the alchemist.,,a-999,a-1,3,3,2,2
+s-052,crown,u-024,u-032,1795465462711,2,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,The alchemist vanishes from sight.,,a-1000,a-1,3,3,2,2
+s-052,crown,u-024,u-032,1795465468720,3,GAME_MASTER,SUCCEED,die(Alchemist),The alchemist perishes.,The alchemist perishes.,,a-1001,a-1,3,3,2,2
+s-052,crown,u-024,u-032,1795465476816,4,GAME_MASTER,SUCCEED,sicken(Bandit),The bandit falls terribly ill.,The bandit falls terribly ill.,,a-1002,a-1,3,3,2,2
+s-052,crown,u-024,u-032,1795465481736,5,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,,a-1003,a-1,3,3,2,2
+s-052,crown,u-024,u-032,1795465486737,6,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1004,a-535,3,3,2,2
+s-052,crown,u-024,u-032,1795465490956,7,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-1005,a-536,3,3,2,2

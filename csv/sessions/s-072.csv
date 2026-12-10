@@ -1,38 +1,38 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-072,crown,u-046,u-040,1795467639048,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,2
-s-072,crown,u-046,u-040,1795467647954,1,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,The alchemist lays an injurious curse on the alchemist.,,a-725,a-725,2,2,2,2
-s-072,crown,u-046,u-040,1795467664404,2,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-725,a-725,4,3,2,2
-s-072,crown,u-046,u-040,1795467689812,3,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,The player gives a coin to the guard.,You give a coin to the guard.,a-1002,a-1002,4,3,2,2
-s-072,crown,u-046,u-040,1795467691945,4,GAME_MASTER,PASS,,,,,a-1002,a-1002,4,3,2,2
-s-072,crown,u-046,u-040,1795467697464,5,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1002,a-1002,4,3,2,2
-s-072,crown,u-046,u-040,1795467700815,6,GAME_MASTER,FAIL,"give(Guard, Sword, Adventurer)","The player requests a sword from the guard, but the guard refuses.",,,a-1002,a-1002,4,3,2,2
-s-072,crown,u-046,u-040,1795467713972,7,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-1003,a-1003,4,3,2,2
-s-072,crown,u-046,u-040,1795467730097,8,GAME_MASTER,SUCCEED,"arrest(Guard, Guard, Jail)",The guard sends the guard to be imprisoned in the jail.,The guard sends the guard to be imprisoned in the jail.,The guard sends the guard to be imprisoned in the jail.,a-1004,a-1004,4,3,2,2
-s-072,crown,u-046,u-040,1795467755490,9,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-1005,a-1005,4,3,2,2
-s-072,crown,u-046,u-040,1795467757308,10,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-1006,a-1006,4,3,2,2
-s-072,crown,u-046,u-040,1795467761370,11,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-1007,a-1007,4,3,2,2
-s-072,crown,u-046,u-040,1795467764939,12,GAME_MASTER,SUCCEED,die(Alchemist),The alchemist perishes.,The alchemist perishes.,,a-1008,a-1008,4,3,2,2
-s-072,crown,u-046,u-040,1795467769948,13,GAME_MASTER,SUCCEED,recover(Guard),The guard recovers to full health.,The guard recovers to full health.,,a-1009,a-1009,4,3,2,2
-s-072,crown,u-046,u-040,1795467778276,14,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,The heir drops a coin on the ground.,a-1010,a-1010,4,3,2,2
-s-072,crown,u-046,u-040,1795467804015,15,GAME_MASTER,FAIL,"attack(Guard, Guard)",The guard tries and fails to attack the guard.,,,a-1010,a-1010,4,3,2,2
-s-072,crown,u-046,u-040,1795467812801,16,GAME_MASTER,FAIL,"release(Heir, Jail)",The heir tries and fails to unlock the jail.,,,a-1010,a-1010,4,3,2,2
-s-072,crown,u-046,u-040,1795467818243,17,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,a-1009,a-1009,4,3,2,2
-s-072,crown,u-046,u-040,1795467832314,18,GAME_MASTER,SUCCEED,"walk(Heir, AlchemyShop)",The heir goes to the alchemy shop.,The heir goes to the alchemy shop.,The heir goes to the alchemy shop.,a-1011,a-1011,4,3,2,2
-s-072,crown,u-046,u-040,1795467838226,19,GAME_MASTER,SUCCEED,jailbreak(Jail),The locks on the jail come undone.,The locks on the jail come undone.,,a-1012,a-1012,4,3,2,2
-s-072,crown,u-046,u-040,1795467848264,20,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,,a-1013,a-1013,4,3,2,2
-s-072,crown,u-046,u-040,1795467853068,21,GAME_MASTER,SUCCEED,die(Guard),The guard perishes.,The guard perishes.,,a-1014,a-1014,4,3,2,2
-s-072,crown,u-046,u-040,1795467854987,22,GAME_MASTER,PASS,,,,,a-1014,a-1014,4,3,2,2
-s-072,crown,u-046,u-040,1795467862164,23,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-1014,a-1014,4,3,2,2
-s-072,crown,u-046,u-040,1795467865466,24,GAME_MASTER,FAIL,"walk(Adventurer, Wilderness)",The player tries and fails to go to the wilderness.,,,a-1014,a-1014,4,3,2,2
-s-072,crown,u-046,u-040,1795467877800,25,GAME_MASTER,SUCCEED,sicken(Heir),The heir falls terribly ill.,The heir falls terribly ill.,,a-1015,a-1015,4,3,2,2
-s-072,crown,u-046,u-040,1795467879758,26,GAME_MASTER,SUCCEED,die(Heir),The heir perishes.,The heir perishes.,,a-1016,a-1016,4,3,2,2
-s-072,crown,u-046,u-040,1795467881485,27,GAME_MASTER,PASS,,,,,a-1016,a-1016,4,3,2,2
-s-072,crown,u-046,u-040,1795467887948,28,PLAYER,PROPOSE,"walk(Adventurer, Jail)",Go to the jail.,,,a-1016,a-1016,4,3,2,2
-s-072,crown,u-046,u-040,1795467894542,29,GAME_MASTER,SUCCEED,"walk(Adventurer, Jail)",The player goes to the jail.,The player goes to the jail.,You go to the jail. The guard is dead.,a-1017,a-1017,4,3,2,2
-s-072,crown,u-046,u-040,1795467899753,30,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1017,a-1017,4,3,2,2
-s-072,crown,u-046,u-040,1795467903485,31,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1018,a-1018,4,3,2,2
-s-072,crown,u-046,u-040,1795467910041,32,GAME_MASTER,SUCCEED,recover(Adventurer),The player recovers to full health.,The player recovers to full health.,You recover to full health.,a-1017,a-1017,4,3,2,2
-s-072,crown,u-046,u-040,1795467919208,33,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1017,a-1017,4,2,2,2
-s-072,crown,u-046,u-040,1795467930539,34,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1017,a-1017,4,2,2,2
-s-072,crown,u-046,u-040,1795467932555,35,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1018,a-1018,4,2,2,2
-s-072,crown,u-046,u-040,1795467934402,36,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-1019,a-1019,4,2,2,2
+s-072,crown,u-046,u-040,1795467647954,1,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,The alchemist lays an injurious curse on the alchemist.,,a-999,a-1,2,2,2,2
+s-072,crown,u-046,u-040,1795467664404,2,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-999,a-1,4,3,2,2
+s-072,crown,u-046,u-040,1795467689812,3,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,The player gives a coin to the guard.,You give a coin to the guard.,a-1381,a-322,4,3,2,2
+s-072,crown,u-046,u-040,1795467691945,4,GAME_MASTER,PASS,,,,,a-1381,a-322,4,3,2,2
+s-072,crown,u-046,u-040,1795467697464,5,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1381,a-322,4,3,2,2
+s-072,crown,u-046,u-040,1795467700815,6,GAME_MASTER,FAIL,"give(Guard, Sword, Adventurer)","The player requests a sword from the guard, but the guard refuses.",,,a-1381,a-322,4,3,2,2
+s-072,crown,u-046,u-040,1795467713972,7,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-1382,a-322,4,3,2,2
+s-072,crown,u-046,u-040,1795467730097,8,GAME_MASTER,SUCCEED,"arrest(Guard, Guard, Jail)",The guard sends the guard to be imprisoned in the jail.,The guard sends the guard to be imprisoned in the jail.,The guard sends the guard to be imprisoned in the jail.,a-1383,a-1384,4,3,2,2
+s-072,crown,u-046,u-040,1795467755490,9,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-1385,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467757308,10,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-1387,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467761370,11,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-1388,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467764939,12,GAME_MASTER,SUCCEED,die(Alchemist),The alchemist perishes.,The alchemist perishes.,,a-1389,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467769948,13,GAME_MASTER,SUCCEED,recover(Guard),The guard recovers to full health.,The guard recovers to full health.,,a-1390,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467778276,14,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,The heir drops a coin on the ground.,a-1391,a-1392,4,3,2,2
+s-072,crown,u-046,u-040,1795467804015,15,GAME_MASTER,FAIL,"attack(Guard, Guard)",The guard tries and fails to attack the guard.,,,a-1391,a-1392,4,3,2,2
+s-072,crown,u-046,u-040,1795467812801,16,GAME_MASTER,FAIL,"release(Heir, Jail)",The heir tries and fails to unlock the jail.,,,a-1391,a-1392,4,3,2,2
+s-072,crown,u-046,u-040,1795467818243,17,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,a-1390,a-1386,4,3,2,2
+s-072,crown,u-046,u-040,1795467832314,18,GAME_MASTER,SUCCEED,"walk(Heir, AlchemyShop)",The heir goes to the alchemy shop.,The heir goes to the alchemy shop.,The heir goes to the alchemy shop.,a-1393,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467838226,19,GAME_MASTER,SUCCEED,jailbreak(Jail),The locks on the jail come undone.,The locks on the jail come undone.,,a-1395,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467848264,20,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,,a-1396,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467853068,21,GAME_MASTER,SUCCEED,die(Guard),The guard perishes.,The guard perishes.,,a-1397,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467854987,22,GAME_MASTER,PASS,,,,,a-1397,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467862164,23,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-1397,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467865466,24,GAME_MASTER,FAIL,"walk(Adventurer, Wilderness)",The player tries and fails to go to the wilderness.,,,a-1397,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467877800,25,GAME_MASTER,SUCCEED,sicken(Heir),The heir falls terribly ill.,The heir falls terribly ill.,,a-1398,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467879758,26,GAME_MASTER,SUCCEED,die(Heir),The heir perishes.,The heir perishes.,,a-1399,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467881485,27,GAME_MASTER,PASS,,,,,a-1399,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467887948,28,PLAYER,PROPOSE,"walk(Adventurer, Jail)",Go to the jail.,,,a-1399,a-1394,4,3,2,2
+s-072,crown,u-046,u-040,1795467894542,29,GAME_MASTER,SUCCEED,"walk(Adventurer, Jail)",The player goes to the jail.,The player goes to the jail.,You go to the jail. The guard is dead.,a-1400,a-1401,4,3,2,2
+s-072,crown,u-046,u-040,1795467899753,30,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1400,a-1401,4,3,2,2
+s-072,crown,u-046,u-040,1795467903485,31,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1402,a-1403,4,3,2,2
+s-072,crown,u-046,u-040,1795467910041,32,GAME_MASTER,SUCCEED,recover(Adventurer),The player recovers to full health.,The player recovers to full health.,You recover to full health.,a-1400,a-1401,4,3,2,2
+s-072,crown,u-046,u-040,1795467919208,33,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1400,a-1401,4,2,2,2
+s-072,crown,u-046,u-040,1795467930539,34,GAME_MASTER,FAIL,sicken(Adventurer),The player resists falling ill.,,,a-1400,a-1401,4,2,2,2
+s-072,crown,u-046,u-040,1795467932555,35,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-1402,a-1403,4,2,2,2
+s-072,crown,u-046,u-040,1795467934402,36,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-1404,a-1405,4,2,2,2

@@ -1,10 +1,10 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-033,crown,u-022,u-027,1795463508841,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,1
-s-033,crown,u-022,u-027,1795463519669,1,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-305,a-305,2,2,2,1
-s-033,crown,u-022,u-027,1795463525779,2,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-517,a-517,2,2,2,1
-s-033,crown,u-022,u-027,1795463530254,3,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,,a-518,a-518,2,2,2,1
-s-033,crown,u-022,u-027,1795463543299,4,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-518,a-518,2,2,2,1
-s-033,crown,u-022,u-027,1795463550246,5,PLAYER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to you.,The guard gives a sword to the player.,The guard gives a sword to you.,a-519,a-519,2,2,2,1
-s-033,crown,u-022,u-027,1795463560755,6,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-520,a-520,2,2,2,1
-s-033,crown,u-022,u-027,1795463567588,7,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,,a-521,a-521,2,2,2,1
-s-033,crown,u-022,u-027,1795463574877,8,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-522,a-522,2,2,2,1
+s-033,crown,u-022,u-027,1795463519669,1,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-447,a-1,2,2,2,1
+s-033,crown,u-022,u-027,1795463525779,2,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-738,a-1,2,2,2,1
+s-033,crown,u-022,u-027,1795463530254,3,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,,a-739,a-1,2,2,2,1
+s-033,crown,u-022,u-027,1795463543299,4,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-739,a-1,2,2,2,1
+s-033,crown,u-022,u-027,1795463550246,5,PLAYER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to you.,The guard gives a sword to the player.,The guard gives a sword to you.,a-740,a-29,2,2,2,1
+s-033,crown,u-022,u-027,1795463560755,6,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-741,a-220,2,2,2,1
+s-033,crown,u-022,u-027,1795463567588,7,GAME_MASTER,SUCCEED,die(Bandit),The bandit perishes.,The bandit perishes.,,a-742,a-220,2,2,2,1
+s-033,crown,u-022,u-027,1795463574877,8,GAME_MASTER,SUCCEED,die(Adventurer),The player perishes.,The player perishes.,You perish.,a-743,a-744,2,2,2,1

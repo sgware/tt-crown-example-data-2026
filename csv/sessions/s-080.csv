@@ -1,12 +1,12 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-080,crown,u-050,u-051,1795470094138,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,2,2
-s-080,crown,u-050,u-051,1795470112919,1,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470120102,2,GAME_MASTER,PASS,,,,,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470130182,3,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470161416,4,GAME_MASTER,FAIL,"give(Adventurer, Coin, Guard)","The player offers a coin to the guard, but the guard refuses.",,,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470169841,5,GAME_MASTER,PASS,,,,,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470197607,6,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-146,a-146,2,2,2,2
-s-080,crown,u-050,u-051,1795470207089,7,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-148,a-148,2,2,2,2
-s-080,crown,u-050,u-051,1795470225601,8,GAME_MASTER,PROPOSE,"give(Adventurer, Sword, Guard)",The guard requests a sword from the player.,,,a-148,a-148,2,2,2,2
-s-080,crown,u-050,u-051,1795470235668,9,PLAYER,FAIL,"give(Adventurer, Sword, Guard)","The guard requests a sword from you, but you refuse.",,,a-148,a-148,2,2,2,2
-s-080,crown,u-050,u-051,1795470251074,10,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-626,a-626,2,2,2,2
+s-080,crown,u-050,u-051,1795470112919,1,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470120102,2,GAME_MASTER,PASS,,,,,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470130182,3,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470161416,4,GAME_MASTER,FAIL,"give(Adventurer, Coin, Guard)","The player offers a coin to the guard, but the guard refuses.",,,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470169841,5,GAME_MASTER,PASS,,,,,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470197607,6,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-218,a-218,2,2,2,2
+s-080,crown,u-050,u-051,1795470207089,7,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to the player.,The guard gives a sword to you.,a-220,a-220,2,2,2,2
+s-080,crown,u-050,u-051,1795470225601,8,GAME_MASTER,PROPOSE,"give(Adventurer, Sword, Guard)",The guard requests a sword from the player.,,,a-220,a-220,2,2,2,2
+s-080,crown,u-050,u-051,1795470235668,9,PLAYER,FAIL,"give(Adventurer, Sword, Guard)","The guard requests a sword from you, but you refuse.",,,a-220,a-220,2,2,2,2
+s-080,crown,u-050,u-051,1795470251074,10,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks the player.,The guard attacks you.,a-871,a-871,2,2,2,2

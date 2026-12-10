@@ -1,105 +1,105 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
 s-031,crown,u-023,u-024,1795462939495,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,3,3,3,3
-s-031,crown,u-023,u-024,1795462960125,1,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463019262,2,GAME_MASTER,PASS,,,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463033819,3,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463059675,4,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-474,a-474,3,3,3,3
-s-031,crown,u-023,u-024,1795463090171,5,GAME_MASTER,PASS,,,,,a-474,a-474,3,3,3,3
-s-031,crown,u-023,u-024,1795463114193,6,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-474,a-474,3,3,3,3
-s-031,crown,u-023,u-024,1795463138871,7,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463179199,8,GAME_MASTER,PASS,,,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463192554,9,PLAYER,PASS,,,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463254991,10,GAME_MASTER,PASS,,,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463265037,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-16,a-16,3,3,3,3
-s-031,crown,u-023,u-024,1795463288024,12,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,a-448,a-448,3,3,3,3
-s-031,crown,u-023,u-024,1795463346815,13,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-106,a-106,3,3,3,3
-s-031,crown,u-023,u-024,1795463373308,14,GAME_MASTER,PASS,,,,,a-106,a-106,3,3,3,3
-s-031,crown,u-023,u-024,1795463412255,15,PLAYER,PROPOSE,"take(Adventurer, Coin, Guard)",Rob a coin from the guard.,,,a-106,a-106,3,3,3,3
-s-031,crown,u-023,u-024,1795463434685,16,GAME_MASTER,SUCCEED,"take(Adventurer, Coin, Guard)",The player robs a coin from the guard.,The player robs a coin from the guard.,You rob a coin from the guard.,a-475,a-475,3,3,3,3
-s-031,crown,u-023,u-024,1795463494735,17,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,The guard attacks the guard.,a-476,a-476,3,3,3,3
-s-031,crown,u-023,u-024,1795463515039,18,GAME_MASTER,PASS,,,,,a-476,a-476,3,3,3,3
-s-031,crown,u-023,u-024,1795463545771,19,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-476,a-476,3,3,3,3
-s-031,crown,u-023,u-024,1795463572894,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,The player attacks the guard.,You attack the guard.,a-477,a-477,3,3,3,3
-s-031,crown,u-023,u-024,1795463594339,21,GAME_MASTER,PASS,,,,,a-477,a-477,3,3,3,3
-s-031,crown,u-023,u-024,1795463636867,22,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-477,a-477,3,3,3,3
-s-031,crown,u-023,u-024,1795463661065,23,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-478,a-478,3,3,3,3
-s-031,crown,u-023,u-024,1795463689362,24,GAME_MASTER,PASS,,,,,a-478,a-478,3,2,3,3
-s-031,crown,u-023,u-024,1795463713652,25,PLAYER,PROPOSE,"trade(Adventurer, Sword, Heir, Coin)",Offer a sword to the heir for a coin.,,,a-478,a-478,3,2,3,3
-s-031,crown,u-023,u-024,1795463743643,26,GAME_MASTER,SUCCEED,"trade(Adventurer, Sword, Heir, Coin)",The player trades a sword to the heir for a coin.,The player trades a sword to the heir for a coin.,You trade a sword to the heir for a coin.,a-479,a-479,3,2,3,3
-s-031,crown,u-023,u-024,1795463759444,27,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-480,a-480,3,2,3,3
-s-031,crown,u-023,u-024,1795463762676,28,GAME_MASTER,PASS,,,,,a-480,a-480,3,2,3,3
-s-031,crown,u-023,u-024,1795463799184,29,PLAYER,PASS,,,,,a-480,a-480,3,2,3,3
-s-031,crown,u-023,u-024,1795463836291,30,GAME_MASTER,PASS,,,,,a-480,a-480,3,2,3,3
-s-031,crown,u-023,u-024,1795463846871,31,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-480,a-480,3,2,3,3
-s-031,crown,u-023,u-024,1795463873696,32,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-481,a-481,3,2,3,3
-s-031,crown,u-023,u-024,1795463881130,33,GAME_MASTER,PASS,,,,,a-481,a-481,3,2,2,3
-s-031,crown,u-023,u-024,1795463896752,34,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-481,a-481,3,2,2,3
-s-031,crown,u-023,u-024,1795463917794,35,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-480,a-480,3,2,2,3
-s-031,crown,u-023,u-024,1795463946243,36,GAME_MASTER,PASS,,,,,a-480,a-480,3,2,2,3
-s-031,crown,u-023,u-024,1795463959511,37,PLAYER,PROPOSE,"give(Adventurer, Coin, Heir)",Offer a coin to the heir.,,,a-480,a-480,3,2,2,3
-s-031,crown,u-023,u-024,1795463985149,38,GAME_MASTER,SUCCEED,"give(Adventurer, Coin, Heir)",The player gives a coin to the heir.,The player gives a coin to the heir.,You give a coin to the heir.,a-482,a-482,3,2,2,3
-s-031,crown,u-023,u-024,1795464029461,39,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,The heir drops a coin on the ground.,a-483,a-483,3,2,2,3
-s-031,crown,u-023,u-024,1795464036714,40,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-484,a-484,3,2,2,3
-s-031,crown,u-023,u-024,1795464040929,41,GAME_MASTER,PASS,,,,,a-484,a-484,3,2,2,3
-s-031,crown,u-023,u-024,1795464072487,42,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-484,a-484,3,2,2,3
-s-031,crown,u-023,u-024,1795464120700,43,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-485,a-485,3,2,2,3
-s-031,crown,u-023,u-024,1795464127464,44,GAME_MASTER,PASS,,,,,a-485,a-485,3,2,3,3
-s-031,crown,u-023,u-024,1795464140334,45,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-485,a-485,3,2,3,3
-s-031,crown,u-023,u-024,1795464149429,46,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-484,a-484,3,2,3,3
-s-031,crown,u-023,u-024,1795464159480,47,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Heir, Sword)",The heir offers a sword to the player for a coin.,,,a-484,a-484,3,2,3,3
-s-031,crown,u-023,u-024,1795464172709,48,PLAYER,SUCCEED,"trade(Adventurer, Coin, Heir, Sword)",You trade a coin to the heir for a sword.,The player trades a coin to the heir for a sword.,You trade a coin to the heir for a sword.,a-486,a-486,3,2,3,3
-s-031,crown,u-023,u-024,1795464177084,49,GAME_MASTER,PASS,,,,,a-486,a-486,3,2,3,3
-s-031,crown,u-023,u-024,1795464200634,50,PLAYER,PROPOSE,"give(Heir, Coin, Adventurer)",Request a coin from the heir.,,,a-486,a-486,3,2,3,3
-s-031,crown,u-023,u-024,1795464225595,51,GAME_MASTER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to the player.,The heir gives a coin to the player.,The heir gives a coin to you.,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464232611,52,GAME_MASTER,PASS,,,,,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464242248,53,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464245687,54,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464277437,55,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464308730,56,GAME_MASTER,PASS,,,,,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464332031,57,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464373091,58,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. The heir has a coin.,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464406087,59,GAME_MASTER,PASS,,,,,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464426535,60,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464446243,61,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464469402,62,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464498798,63,GAME_MASTER,PASS,,,,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464504734,64,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464513596,65,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. A coin is on the ground at the town square.,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464522310,66,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464525131,67,GAME_MASTER,PASS,,,,,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464543025,68,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-490,a-490,3,2,3,3
-s-031,crown,u-023,u-024,1795464547316,69,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464552073,70,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464554525,71,GAME_MASTER,PASS,,,,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464588300,72,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464591492,73,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. A coin is on the ground at the town square.,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464597652,74,GAME_MASTER,PASS,,,,,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464605375,75,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-487,a-487,3,2,3,3
-s-031,crown,u-023,u-024,1795464633998,76,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-488,a-488,3,2,3,3
-s-031,crown,u-023,u-024,1795464664725,77,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,,a-489,a-489,3,2,3,3
-s-031,crown,u-023,u-024,1795464683234,78,GAME_MASTER,PASS,,,,,a-489,a-489,3,3,3,3
-s-031,crown,u-023,u-024,1795464698640,79,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-489,a-489,3,3,3,3
-s-031,crown,u-023,u-024,1795464706816,80,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. The heir has a coin.,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464709919,81,GAME_MASTER,PASS,,,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464714441,82,PLAYER,PASS,,,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464724060,83,GAME_MASTER,PASS,,,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464727266,84,PLAYER,PASS,,,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464732684,85,GAME_MASTER,PASS,,,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464750679,86,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-490,a-490,3,3,3,3
-s-031,crown,u-023,u-024,1795464772783,87,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-491,a-491,3,3,3,3
-s-031,crown,u-023,u-024,1795464784015,88,GAME_MASTER,PASS,,,,,a-491,a-491,3,3,3,3
-s-031,crown,u-023,u-024,1795464797803,89,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-491,a-491,3,3,3,3
-s-031,crown,u-023,u-024,1795464805561,90,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-492,a-492,3,3,3,3
-s-031,crown,u-023,u-024,1795464853387,91,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-493,a-493,3,3,3,3
-s-031,crown,u-023,u-024,1795464882038,92,GAME_MASTER,PASS,,,,,a-493,a-493,3,3,3,3
-s-031,crown,u-023,u-024,1795464897432,93,PLAYER,PASS,,,,,a-493,a-493,3,3,3,3
-s-031,crown,u-023,u-024,1795464923639,94,GAME_MASTER,PASS,,,,,a-493,a-493,3,3,3,3
-s-031,crown,u-023,u-024,1795464928142,95,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-493,a-493,3,3,3,3
-s-031,crown,u-023,u-024,1795464955741,96,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-494,a-494,3,3,3,3
-s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-494,a-494,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-495,a-495,3,3,-1,-1
+s-031,crown,u-023,u-024,1795462960125,1,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463019262,2,GAME_MASTER,PASS,,,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463033819,3,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463059675,4,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-666,a-666,3,3,3,3
+s-031,crown,u-023,u-024,1795463090171,5,GAME_MASTER,PASS,,,,,a-666,a-666,3,3,3,3
+s-031,crown,u-023,u-024,1795463114193,6,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-666,a-666,3,3,3,3
+s-031,crown,u-023,u-024,1795463138871,7,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463179199,8,GAME_MASTER,PASS,,,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463192554,9,PLAYER,PASS,,,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463254991,10,GAME_MASTER,PASS,,,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463265037,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-21,a-21,3,3,3,3
+s-031,crown,u-023,u-024,1795463288024,12,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,a-147,a-147,3,3,3,3
+s-031,crown,u-023,u-024,1795463346815,13,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,,a-146,a-147,3,3,3,3
+s-031,crown,u-023,u-024,1795463373308,14,GAME_MASTER,PASS,,,,,a-146,a-147,3,3,3,3
+s-031,crown,u-023,u-024,1795463412255,15,PLAYER,PROPOSE,"take(Adventurer, Coin, Guard)",Rob a coin from the guard.,,,a-146,a-147,3,3,3,3
+s-031,crown,u-023,u-024,1795463434685,16,GAME_MASTER,SUCCEED,"take(Adventurer, Coin, Guard)",The player robs a coin from the guard.,The player robs a coin from the guard.,You rob a coin from the guard.,a-667,a-668,3,3,3,3
+s-031,crown,u-023,u-024,1795463494735,17,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,The guard attacks the guard.,a-669,a-670,3,3,3,3
+s-031,crown,u-023,u-024,1795463515039,18,GAME_MASTER,PASS,,,,,a-669,a-670,3,3,3,3
+s-031,crown,u-023,u-024,1795463545771,19,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-669,a-670,3,3,3,3
+s-031,crown,u-023,u-024,1795463572894,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,The player attacks the guard.,You attack the guard.,a-671,a-672,3,3,3,3
+s-031,crown,u-023,u-024,1795463594339,21,GAME_MASTER,PASS,,,,,a-671,a-672,3,3,3,3
+s-031,crown,u-023,u-024,1795463636867,22,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-671,a-672,3,3,3,3
+s-031,crown,u-023,u-024,1795463661065,23,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-673,a-674,3,3,3,3
+s-031,crown,u-023,u-024,1795463689362,24,GAME_MASTER,PASS,,,,,a-673,a-674,3,2,3,3
+s-031,crown,u-023,u-024,1795463713652,25,PLAYER,PROPOSE,"trade(Adventurer, Sword, Heir, Coin)",Offer a sword to the heir for a coin.,,,a-673,a-674,3,2,3,3
+s-031,crown,u-023,u-024,1795463743643,26,GAME_MASTER,SUCCEED,"trade(Adventurer, Sword, Heir, Coin)",The player trades a sword to the heir for a coin.,The player trades a sword to the heir for a coin.,You trade a sword to the heir for a coin.,a-675,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463759444,27,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-677,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463762676,28,GAME_MASTER,PASS,,,,,a-677,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463799184,29,PLAYER,PASS,,,,,a-677,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463836291,30,GAME_MASTER,PASS,,,,,a-677,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463846871,31,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-677,a-676,3,2,3,3
+s-031,crown,u-023,u-024,1795463873696,32,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-678,a-679,3,2,3,3
+s-031,crown,u-023,u-024,1795463881130,33,GAME_MASTER,PASS,,,,,a-678,a-679,3,2,2,3
+s-031,crown,u-023,u-024,1795463896752,34,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-678,a-679,3,2,2,3
+s-031,crown,u-023,u-024,1795463917794,35,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-677,a-676,3,2,2,3
+s-031,crown,u-023,u-024,1795463946243,36,GAME_MASTER,PASS,,,,,a-677,a-676,3,2,2,3
+s-031,crown,u-023,u-024,1795463959511,37,PLAYER,PROPOSE,"give(Adventurer, Coin, Heir)",Offer a coin to the heir.,,,a-677,a-676,3,2,2,3
+s-031,crown,u-023,u-024,1795463985149,38,GAME_MASTER,SUCCEED,"give(Adventurer, Coin, Heir)",The player gives a coin to the heir.,The player gives a coin to the heir.,You give a coin to the heir.,a-680,a-681,3,2,2,3
+s-031,crown,u-023,u-024,1795464029461,39,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,The heir drops a coin on the ground.,a-682,a-683,3,2,2,3
+s-031,crown,u-023,u-024,1795464036714,40,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,The bandit attacks the bandit.,,a-684,a-683,3,2,2,3
+s-031,crown,u-023,u-024,1795464040929,41,GAME_MASTER,PASS,,,,,a-684,a-683,3,2,2,3
+s-031,crown,u-023,u-024,1795464072487,42,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-684,a-683,3,2,2,3
+s-031,crown,u-023,u-024,1795464120700,43,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-685,a-686,3,2,2,3
+s-031,crown,u-023,u-024,1795464127464,44,GAME_MASTER,PASS,,,,,a-685,a-686,3,2,3,3
+s-031,crown,u-023,u-024,1795464140334,45,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-685,a-686,3,2,3,3
+s-031,crown,u-023,u-024,1795464149429,46,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-684,a-683,3,2,3,3
+s-031,crown,u-023,u-024,1795464159480,47,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Heir, Sword)",The heir offers a sword to the player for a coin.,,,a-684,a-683,3,2,3,3
+s-031,crown,u-023,u-024,1795464172709,48,PLAYER,SUCCEED,"trade(Adventurer, Coin, Heir, Sword)",You trade a coin to the heir for a sword.,The player trades a coin to the heir for a sword.,You trade a coin to the heir for a sword.,a-687,a-688,3,2,3,3
+s-031,crown,u-023,u-024,1795464177084,49,GAME_MASTER,PASS,,,,,a-687,a-688,3,2,3,3
+s-031,crown,u-023,u-024,1795464200634,50,PLAYER,PROPOSE,"give(Heir, Coin, Adventurer)",Request a coin from the heir.,,,a-687,a-688,3,2,3,3
+s-031,crown,u-023,u-024,1795464225595,51,GAME_MASTER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to the player.,The heir gives a coin to the player.,The heir gives a coin to you.,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464232611,52,GAME_MASTER,PASS,,,,,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464242248,53,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464245687,54,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-691,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464277437,55,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,,a-693,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464308730,56,GAME_MASTER,PASS,,,,,a-693,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464332031,57,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-693,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464373091,58,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. The heir has a coin.,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464406087,59,GAME_MASTER,PASS,,,,,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464426535,60,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464446243,61,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-693,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464469402,62,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464498798,63,GAME_MASTER,PASS,,,,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464504734,64,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464513596,65,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. A coin is on the ground at the town square.,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464522310,66,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464525131,67,GAME_MASTER,PASS,,,,,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464543025,68,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-694,a-695,3,2,3,3
+s-031,crown,u-023,u-024,1795464547316,69,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-693,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464552073,70,GAME_MASTER,SUCCEED,"drop(Heir, Coin)",The heir drops a coin on the ground.,The heir drops a coin on the ground.,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464554525,71,GAME_MASTER,PASS,,,,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464588300,72,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-691,a-696,3,2,3,3
+s-031,crown,u-023,u-024,1795464591492,73,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. A coin is on the ground at the town square.,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464597652,74,GAME_MASTER,PASS,,,,,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464605375,75,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-689,a-690,3,2,3,3
+s-031,crown,u-023,u-024,1795464633998,76,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-691,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464664725,77,GAME_MASTER,SUCCEED,"pickup(Heir, Coin)",The heir picks up a coin from the ground.,The heir picks up a coin from the ground.,,a-693,a-692,3,2,3,3
+s-031,crown,u-023,u-024,1795464683234,78,GAME_MASTER,PASS,,,,,a-693,a-692,3,3,3,3
+s-031,crown,u-023,u-024,1795464698640,79,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-693,a-692,3,3,3,3
+s-031,crown,u-023,u-024,1795464706816,80,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square. The heir has a coin.,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464709919,81,GAME_MASTER,PASS,,,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464714441,82,PLAYER,PASS,,,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464724060,83,GAME_MASTER,PASS,,,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464727266,84,PLAYER,PASS,,,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464732684,85,GAME_MASTER,PASS,,,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464750679,86,PLAYER,PROPOSE,"attack(Adventurer, Heir)",Attack the heir.,,,a-694,a-695,3,3,3,3
+s-031,crown,u-023,u-024,1795464772783,87,GAME_MASTER,SUCCEED,"attack(Adventurer, Heir)",The player attacks the heir.,The player attacks the heir.,You attack the heir.,a-697,a-698,3,3,3,3
+s-031,crown,u-023,u-024,1795464784015,88,GAME_MASTER,PASS,,,,,a-697,a-698,3,3,3,3
+s-031,crown,u-023,u-024,1795464797803,89,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-697,a-698,3,3,3,3
+s-031,crown,u-023,u-024,1795464805561,90,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-699,a-700,3,3,3,3
+s-031,crown,u-023,u-024,1795464853387,91,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,The player falls terribly ill.,You fall terribly ill.,a-701,a-702,3,3,3,3
+s-031,crown,u-023,u-024,1795464882038,92,GAME_MASTER,PASS,,,,,a-701,a-702,3,3,3,3
+s-031,crown,u-023,u-024,1795464897432,93,PLAYER,PASS,,,,,a-701,a-702,3,3,3,3
+s-031,crown,u-023,u-024,1795464923639,94,GAME_MASTER,PASS,,,,,a-701,a-702,3,3,3,3
+s-031,crown,u-023,u-024,1795464928142,95,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-701,a-702,3,3,3,3
+s-031,crown,u-023,u-024,1795464955741,96,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-703,a-704,3,3,-1,-1
+s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-705,a-706,3,3,-1,-1

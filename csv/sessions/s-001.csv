@@ -19,24 +19,24 @@ s-001,crown,u-001,u-002,1795458292352,16,PLAYER,SUCCEED,"trade(Adventurer, HideP
 s-001,crown,u-001,u-002,1795458303124,17,GAME_MASTER,PASS,,,,,a-7,a-7,4,4,3,3
 s-001,crown,u-001,u-002,1795458310403,18,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-7,a-7,4,4,3,3
 s-001,crown,u-001,u-002,1795458315406,19,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,The player goes to the town square.,You go to the town square.,a-8,a-8,4,4,3,3
-s-001,crown,u-001,u-002,1795458333452,20,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-9,a-9,4,4,3,3
-s-001,crown,u-001,u-002,1795458342511,21,GAME_MASTER,PROPOSE,"give(Adventurer, Crown, Alchemist)",The alchemist requests the crown from the player.,,,a-9,a-9,4,4,3,3
-s-001,crown,u-001,u-002,1795458353858,22,PLAYER,FAIL,"give(Adventurer, Crown, Alchemist)","The alchemist requests the crown from you, but you refuse.",,,a-9,a-9,4,4,3,3
-s-001,crown,u-001,u-002,1795458364715,23,GAME_MASTER,PASS,,,,,a-9,a-9,4,4,3,3
-s-001,crown,u-001,u-002,1795458392386,24,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-9,a-9,4,4,3,3
-s-001,crown,u-001,u-002,1795458397095,25,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-10,a-10,4,4,3,3
-s-001,crown,u-001,u-002,1795458408454,26,GAME_MASTER,PROPOSE,"give(Adventurer, Crown, Heir)",The heir requests the crown from the player.,,,a-10,a-10,4,4,3,3
-s-001,crown,u-001,u-002,1795458437562,27,PLAYER,SUCCEED,"give(Adventurer, Crown, Heir)",You give the crown to the heir.,The player gives the crown to the heir.,You give the crown to the heir.,a-11,a-11,4,4,3,3
-s-001,crown,u-001,u-002,1795458443613,28,GAME_MASTER,PASS,,,,,a-11,a-11,4,4,3,3
-s-001,crown,u-001,u-002,1795458457398,29,PLAYER,PROPOSE,"give(Heir, Coin, Adventurer)",Request a coin from the heir.,,,a-11,a-11,4,4,3,3
-s-001,crown,u-001,u-002,1795458463039,30,GAME_MASTER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to the player.,The heir gives a coin to the player.,The heir gives a coin to you.,a-12,a-12,4,4,3,3
-s-001,crown,u-001,u-002,1795458480619,31,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458483831,32,GAME_MASTER,PASS,,,,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458498487,33,PLAYER,PASS,,,,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458504401,34,GAME_MASTER,PASS,,,,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458518357,35,PLAYER,PASS,,,,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458545349,36,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Heir, Crown)",The heir offers the crown to the player for a coin.,,,a-13,a-13,4,4,3,3
-s-001,crown,u-001,u-002,1795458570844,37,PLAYER,SUCCEED,"trade(Adventurer, Coin, Heir, Crown)",You trade a coin to the heir for the crown.,The player trades a coin to the heir for the crown.,You trade a coin to the heir for the crown.,a-14,a-14,4,4,3,3
-s-001,crown,u-001,u-002,1795458577464,38,GAME_MASTER,PASS,,,,,a-14,a-14,3,4,3,3
-s-001,crown,u-001,u-002,1795458590139,39,PLAYER,PROPOSE,enthrone(Adventurer),Become the monarch.,,,a-14,a-14,3,4,3,3
-s-001,crown,u-001,u-002,1795458595009,40,GAME_MASTER,SUCCEED,enthrone(Adventurer),The player is crowned the new monarch.,The player is crowned the new monarch.,You are crowned the new monarch.,a-15,a-15,3,4,3,3
+s-001,crown,u-001,u-002,1795458333452,20,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-9,a-8,4,4,3,3
+s-001,crown,u-001,u-002,1795458342511,21,GAME_MASTER,PROPOSE,"give(Adventurer, Crown, Alchemist)",The alchemist requests the crown from the player.,,,a-9,a-8,4,4,3,3
+s-001,crown,u-001,u-002,1795458353858,22,PLAYER,FAIL,"give(Adventurer, Crown, Alchemist)","The alchemist requests the crown from you, but you refuse.",,,a-9,a-8,4,4,3,3
+s-001,crown,u-001,u-002,1795458364715,23,GAME_MASTER,PASS,,,,,a-9,a-8,4,4,3,3
+s-001,crown,u-001,u-002,1795458392386,24,PLAYER,PROPOSE,"walk(Adventurer, Palace)",Go to the palace.,,,a-9,a-8,4,4,3,3
+s-001,crown,u-001,u-002,1795458397095,25,GAME_MASTER,SUCCEED,"walk(Adventurer, Palace)",The player goes to the palace.,The player goes to the palace.,You go to the palace.,a-10,a-11,4,4,3,3
+s-001,crown,u-001,u-002,1795458408454,26,GAME_MASTER,PROPOSE,"give(Adventurer, Crown, Heir)",The heir requests the crown from the player.,,,a-10,a-11,4,4,3,3
+s-001,crown,u-001,u-002,1795458437562,27,PLAYER,SUCCEED,"give(Adventurer, Crown, Heir)",You give the crown to the heir.,The player gives the crown to the heir.,You give the crown to the heir.,a-12,a-13,4,4,3,3
+s-001,crown,u-001,u-002,1795458443613,28,GAME_MASTER,PASS,,,,,a-12,a-13,4,4,3,3
+s-001,crown,u-001,u-002,1795458457398,29,PLAYER,PROPOSE,"give(Heir, Coin, Adventurer)",Request a coin from the heir.,,,a-12,a-13,4,4,3,3
+s-001,crown,u-001,u-002,1795458463039,30,GAME_MASTER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to the player.,The heir gives a coin to the player.,The heir gives a coin to you.,a-14,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458480619,31,GAME_MASTER,SUCCEED,"attack(Guard, Guard)",The guard attacks the guard.,The guard attacks the guard.,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458483831,32,GAME_MASTER,PASS,,,,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458498487,33,PLAYER,PASS,,,,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458504401,34,GAME_MASTER,PASS,,,,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458518357,35,PLAYER,PASS,,,,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458545349,36,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Heir, Crown)",The heir offers the crown to the player for a coin.,,,a-16,a-15,4,4,3,3
+s-001,crown,u-001,u-002,1795458570844,37,PLAYER,SUCCEED,"trade(Adventurer, Coin, Heir, Crown)",You trade a coin to the heir for the crown.,The player trades a coin to the heir for the crown.,You trade a coin to the heir for the crown.,a-17,a-18,4,4,3,3
+s-001,crown,u-001,u-002,1795458577464,38,GAME_MASTER,PASS,,,,,a-17,a-18,3,4,3,3
+s-001,crown,u-001,u-002,1795458590139,39,PLAYER,PROPOSE,enthrone(Adventurer),Become the monarch.,,,a-17,a-18,3,4,3,3
+s-001,crown,u-001,u-002,1795458595009,40,GAME_MASTER,SUCCEED,enthrone(Adventurer),The player is crowned the new monarch.,The player is crowned the new monarch.,You are crowned the new monarch.,a-19,a-20,3,4,3,3
