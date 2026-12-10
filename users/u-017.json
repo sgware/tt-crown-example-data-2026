@@ -18,7 +18,7 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "GAME_MASTER",
+            "role": "PLAYER",
             "partner": {
                 "name": "web",
                 "title": "Human",
@@ -30,8 +30,8 @@
             "complete": true,
             "result": "Trumpets sound throughout the land to announce the coronation of the heir."
         },
-        "s-026": {
-            "id": "s-026",
+        "s-025": {
+            "id": "s-025",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -47,17 +47,17 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "PLAYER",
+            "role": "GAME_MASTER",
             "partner": {
                 "name": "web",
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795461040733,
-            "end": 1795462623058,
-            "duration": 1582325,
+            "start": 1795460908842,
+            "end": 1795461613583,
+            "duration": 704741,
             "complete": true,
-            "result": "The player's journey has come to a tragic end."
+            "result": "Trumpets sound throughout the land to announce the coronation of the player."
         }
     }
 }

@@ -8,7 +8,11 @@ This data is intended to be used in the creation of agents for [INCH](https://sg
 
 Raw JSON data for each user can be found in [`users/`](users/). Each user has a unique user ID beginning with `u-` followed by three digits. This user data includes information about which sessions each user participated in, their role in each session, as well as some additional session data.
 
-Raw JSON data for each session can be found in [`sessions/`](sessions/). Each session has a unique session ID beginning with `s-` followed by three digits. These files are quite large and contain lots of information, so clean versions containing relevant information for creating agents can be found in [`sessions/`](sessions/).
+Users are assigned IDs based on the earliest session they began, with ties broken by the game master getting the first ID. The first user to start a session as game master gets the ID `u-001` and the user who was the player for that session gets the ID `u-002`. Then users are assigned IDs in sequence based on when they started their first session and possibly their role.
+
+Raw JSON data for each session can be found in [`sessions/`](sessions/). Each session has a unique session ID beginning with `s-` followed by three digits. These files are quite large and contain lots of information, so clean versions containing relevant information for creating agents can be found in [`csv/sessions/`](csv/sessions/).
+
+Session IDs are assigned in sequence based on when they began. So the first session to start gets the ID `s-001`, the next session gets the ID `s-002`, and so on.
 
 ## CSV Data
 
