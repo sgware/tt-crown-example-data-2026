@@ -161,7 +161,7 @@ for s_id, s in sorted(data.items()):
         gm_state_id = get_state_entry(e['actual'])
 
         # The Player's perceived state
-        player_state_id = get_state_entry(e['actual'])
+        player_state_id = get_state_entry(e['perceived'])
 
         # User reports
         player_structure = -1
