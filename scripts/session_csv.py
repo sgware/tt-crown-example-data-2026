@@ -19,7 +19,7 @@ for v in dummy['world']['variables']:
     player_vars.append(f"player_{v['name']}")
 
 # CSV Header
-header = ["session_id", "world", "player_id", "game_master_id", "timestamp",
+header = ["session_id", "world", "game_master_id", "player_id", "timestamp",
         "turn_number", "turn_actor", "turn_type", "action", "turn_desc", "player_turn_desc",
         "gm_turn_desc", *gm_vars, *player_vars,
         "player_structure", "player_agency", "gm_structure", "gm_agency"]
@@ -126,7 +126,7 @@ for s_id, s in data.items():
                 idx += 1
 
         # The completed entry for this event
-        entry = [s_id, world, playerID, gmID, timestamp, 
+        entry = [s_id, world, gmID, playerID, timestamp, 
                 turn_number, turn_actor, turn_type, action, turn_desc, player_turn_desc, 
                 gm_turn_desc, *gm_assignments, *player_assignments,
                 player_structure, player_agency, gm_structure, gm_agency]
