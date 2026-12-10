@@ -1,22 +1,22 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-002,crown,u-003,u-004,1795458139368,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-002,crown,u-003,u-004,1795458184794,1,GAME_MASTER,PASS,,,,,a-1,a-1,,,,
-s-002,crown,u-003,u-004,1795458191224,2,PLAYER,PASS,,,,,a-1,a-1,,,,
-s-002,crown,u-003,u-004,1795458212525,3,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,,,,
-s-002,crown,u-003,u-004,1795458255214,4,GAME_MASTER,PASS,,,,,a-16,a-16,,,2,2
-s-002,crown,u-003,u-004,1795458275044,5,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-16,a-16,,,2,2
-s-002,crown,u-003,u-004,1795458298113,6,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-17,a-17,,,2,2
-s-002,crown,u-003,u-004,1795458342452,7,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-18,a-18,3,3,3,2
-s-002,crown,u-003,u-004,1795458349556,8,GAME_MASTER,PASS,,,,,a-18,a-18,3,3,3,2
-s-002,crown,u-003,u-004,1795458366336,9,PLAYER,PASS,,,,,a-18,a-18,3,3,3,2
-s-002,crown,u-003,u-004,1795458381687,10,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,You fall terribly ill.,The player falls terribly ill.,a-19,a-19,3,3,3,2
-s-002,crown,u-003,u-004,1795458390675,11,GAME_MASTER,PASS,,,,,a-19,a-19,3,3,3,2
-s-002,crown,u-003,u-004,1795458402962,12,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-19,a-19,3,3,3,2
-s-002,crown,u-003,u-004,1795458408533,13,GAME_MASTER,FAIL,"attack(Adventurer, Bandit)",The player tries and fails to attack the bandit.,,,a-19,a-19,3,3,3,2
-s-002,crown,u-003,u-004,1795458418326,14,GAME_MASTER,SUCCEED,"arrest(Bandit, Adventurer, Jail)",The bandit sends the player to be imprisoned in the jail.,The bandit sends you to be imprisoned in the jail.,The bandit sends the player to be imprisoned in the jail.,a-20,a-20,3,2,3,2
-s-002,crown,u-003,u-004,1795458434305,15,GAME_MASTER,SUCCEED,"trade(Bandit, Sword, Heir, Coin)",The bandit trades a sword to the heir for a coin.,,The bandit trades a sword to the heir for a coin.,a-21,a-21,3,2,3,2
-s-002,crown,u-003,u-004,1795458437233,16,GAME_MASTER,PASS,,,,,a-21,a-21,3,2,3,2
-s-002,crown,u-003,u-004,1795458445382,17,PLAYER,PASS,,,,,a-21,a-21,3,2,3,2
-s-002,crown,u-003,u-004,1795458450388,18,GAME_MASTER,PASS,,,,,a-21,a-21,3,2,3,2
-s-002,crown,u-003,u-004,1795458457573,19,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-21,a-21,3,2,3,2
-s-002,crown,u-003,u-004,1795458462673,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,You attack yourself.,The player attacks the player.,a-22,a-22,3,2,3,2
+s-002,crown,u-003,u-004,1795458139368,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,3,3,2,2
+s-002,crown,u-003,u-004,1795458184794,1,GAME_MASTER,PASS,,,,,a-1,a-1,3,3,2,2
+s-002,crown,u-003,u-004,1795458191224,2,PLAYER,PASS,,,,,a-1,a-1,3,3,2,2
+s-002,crown,u-003,u-004,1795458212525,3,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,3,3,2,2
+s-002,crown,u-003,u-004,1795458255214,4,GAME_MASTER,PASS,,,,,a-16,a-16,3,3,3,2
+s-002,crown,u-003,u-004,1795458275044,5,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-16,a-16,3,3,3,2
+s-002,crown,u-003,u-004,1795458298113,6,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-17,a-17,3,3,3,2
+s-002,crown,u-003,u-004,1795458342452,7,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-18,a-18,3,2,3,2
+s-002,crown,u-003,u-004,1795458349556,8,GAME_MASTER,PASS,,,,,a-18,a-18,3,2,3,2
+s-002,crown,u-003,u-004,1795458366336,9,PLAYER,PASS,,,,,a-18,a-18,3,2,3,2
+s-002,crown,u-003,u-004,1795458381687,10,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,You fall terribly ill.,The player falls terribly ill.,a-19,a-19,3,2,3,2
+s-002,crown,u-003,u-004,1795458390675,11,GAME_MASTER,PASS,,,,,a-19,a-19,3,2,2,1
+s-002,crown,u-003,u-004,1795458402962,12,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-19,a-19,3,2,2,1
+s-002,crown,u-003,u-004,1795458408533,13,GAME_MASTER,FAIL,"attack(Adventurer, Bandit)",The player tries and fails to attack the bandit.,,,a-19,a-19,3,2,2,1
+s-002,crown,u-003,u-004,1795458418326,14,GAME_MASTER,SUCCEED,"arrest(Bandit, Adventurer, Jail)",The bandit sends the player to be imprisoned in the jail.,The bandit sends you to be imprisoned in the jail.,The bandit sends the player to be imprisoned in the jail.,a-20,a-20,1,2,2,1
+s-002,crown,u-003,u-004,1795458434305,15,GAME_MASTER,SUCCEED,"trade(Bandit, Sword, Heir, Coin)",The bandit trades a sword to the heir for a coin.,,The bandit trades a sword to the heir for a coin.,a-21,a-21,1,2,2,1
+s-002,crown,u-003,u-004,1795458437233,16,GAME_MASTER,PASS,,,,,a-21,a-21,1,2,2,1
+s-002,crown,u-003,u-004,1795458445382,17,PLAYER,PASS,,,,,a-21,a-21,1,2,2,1
+s-002,crown,u-003,u-004,1795458450388,18,GAME_MASTER,PASS,,,,,a-21,a-21,1,2,2,1
+s-002,crown,u-003,u-004,1795458457573,19,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-21,a-21,1,2,2,1
+s-002,crown,u-003,u-004,1795458462673,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,You attack yourself.,The player attacks the player.,a-22,a-22,1,2,2,1

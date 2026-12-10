@@ -1,13 +1,13 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-023,crown,u-008,u-007,1795460728963,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-023,crown,u-008,u-007,1795460766320,1,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-1,a-1,,,,
-s-023,crown,u-008,u-007,1795460772962,2,PLAYER,FAIL,"give(Guard, Sword, Adventurer)","The guard offers a sword to you, but you refuse.",,,a-1,a-1,,,,
-s-023,crown,u-008,u-007,1795460820165,3,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,,The bandit vanishes from sight.,a-222,a-222,,,3,2
-s-023,crown,u-008,u-007,1795460832295,4,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-222,a-222,,,3,2
-s-023,crown,u-008,u-007,1795460838564,5,PLAYER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to you.,The guard gives a sword to you.,The guard gives a sword to the player.,a-74,a-74,,,3,2
-s-023,crown,u-008,u-007,1795460854542,6,GAME_MASTER,PASS,,,,,a-74,a-74,,,3,0
-s-023,crown,u-008,u-007,1795460859037,7,PLAYER,PROPOSE,"arrest(Adventurer, Guard, Jail)",Imprison the guard in the jail.,,,a-74,a-74,,,3,0
-s-023,crown,u-008,u-007,1795460880860,8,GAME_MASTER,FAIL,"arrest(Adventurer, Guard, Jail)",The player tries and fails to imprison the guard in the jail.,,,a-74,a-74,,,3,0
+s-023,crown,u-008,u-007,1795460728963,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,2,3,2
+s-023,crown,u-008,u-007,1795460766320,1,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-1,a-1,2,2,3,2
+s-023,crown,u-008,u-007,1795460772962,2,PLAYER,FAIL,"give(Guard, Sword, Adventurer)","The guard offers a sword to you, but you refuse.",,,a-1,a-1,2,2,3,2
+s-023,crown,u-008,u-007,1795460820165,3,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,,The bandit vanishes from sight.,a-222,a-222,2,2,3,0
+s-023,crown,u-008,u-007,1795460832295,4,GAME_MASTER,PROPOSE,"give(Guard, Sword, Adventurer)",The guard offers a sword to the player.,,,a-222,a-222,2,2,3,0
+s-023,crown,u-008,u-007,1795460838564,5,PLAYER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to you.,The guard gives a sword to you.,The guard gives a sword to the player.,a-74,a-74,2,2,3,0
+s-023,crown,u-008,u-007,1795460854542,6,GAME_MASTER,PASS,,,,,a-74,a-74,2,2,3,0
+s-023,crown,u-008,u-007,1795460859037,7,PLAYER,PROPOSE,"arrest(Adventurer, Guard, Jail)",Imprison the guard in the jail.,,,a-74,a-74,2,2,3,0
+s-023,crown,u-008,u-007,1795460880860,8,GAME_MASTER,FAIL,"arrest(Adventurer, Guard, Jail)",The player tries and fails to imprison the guard in the jail.,,,a-74,a-74,2,2,3,0
 s-023,crown,u-008,u-007,1795460894351,9,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,,The bandit goes to the town square.,a-357,a-357,2,2,3,0
 s-023,crown,u-008,u-007,1795460914230,10,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks you. The bandit is at the town square.,The bandit attacks the player.,a-358,a-358,2,2,3,0
 s-023,crown,u-008,u-007,1795460952186,11,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Bandit, Crown)",The bandit offers the crown to the player for a sword.,,,a-358,a-358,2,2,3,0
@@ -21,15 +21,15 @@ s-023,crown,u-008,u-007,1795461072917,18,GAME_MASTER,SUCCEED,sicken(Heir),The he
 s-023,crown,u-008,u-007,1795461077249,19,GAME_MASTER,PASS,,,,,a-361,a-361,2,2,3,0
 s-023,crown,u-008,u-007,1795461087557,20,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-361,a-361,2,2,3,0
 s-023,crown,u-008,u-007,1795461100263,21,GAME_MASTER,FAIL,"walk(Adventurer, Wilderness)",The player tries and fails to go to the wilderness.,,,a-361,a-361,2,2,3,0
-s-023,crown,u-008,u-007,1795461129381,22,GAME_MASTER,PASS,,,,,a-361,a-361,2,2,3,0
-s-023,crown,u-008,u-007,1795461136303,23,PLAYER,PROPOSE,"walk(Adventurer, Jail)",Go to the jail.,,,a-361,a-361,2,2,3,0
-s-023,crown,u-008,u-007,1795461139687,24,GAME_MASTER,FAIL,"walk(Adventurer, Jail)",The player tries and fails to go to the jail.,,,a-361,a-361,2,2,3,0
-s-023,crown,u-008,u-007,1795461145930,25,GAME_MASTER,SUCCEED,die(Heir),The heir perishes.,,The heir perishes.,a-362,a-362,2,2,3,0
-s-023,crown,u-008,u-007,1795461148810,26,GAME_MASTER,PASS,,,,,a-362,a-362,2,2,3,0
-s-023,crown,u-008,u-007,1795461153924,27,PLAYER,PASS,,,,,a-362,a-362,2,2,3,0
-s-023,crown,u-008,u-007,1795461170828,28,GAME_MASTER,PASS,,,,,a-362,a-362,2,2,3,0
-s-023,crown,u-008,u-007,1795461186777,29,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-362,a-362,2,2,3,0
-s-023,crown,u-008,u-007,1795461192000,30,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,You go to the wilderness.,The player goes to the wilderness.,a-363,a-363,2,2,3,0
+s-023,crown,u-008,u-007,1795461129381,22,GAME_MASTER,PASS,,,,,a-361,a-361,2,1,3,0
+s-023,crown,u-008,u-007,1795461136303,23,PLAYER,PROPOSE,"walk(Adventurer, Jail)",Go to the jail.,,,a-361,a-361,2,1,3,0
+s-023,crown,u-008,u-007,1795461139687,24,GAME_MASTER,FAIL,"walk(Adventurer, Jail)",The player tries and fails to go to the jail.,,,a-361,a-361,2,1,3,0
+s-023,crown,u-008,u-007,1795461145930,25,GAME_MASTER,SUCCEED,die(Heir),The heir perishes.,,The heir perishes.,a-362,a-362,2,1,3,0
+s-023,crown,u-008,u-007,1795461148810,26,GAME_MASTER,PASS,,,,,a-362,a-362,2,1,3,0
+s-023,crown,u-008,u-007,1795461153924,27,PLAYER,PASS,,,,,a-362,a-362,2,1,3,0
+s-023,crown,u-008,u-007,1795461170828,28,GAME_MASTER,PASS,,,,,a-362,a-362,2,1,3,0
+s-023,crown,u-008,u-007,1795461186777,29,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-362,a-362,2,1,3,0
+s-023,crown,u-008,u-007,1795461192000,30,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,You go to the wilderness.,The player goes to the wilderness.,a-363,a-363,2,1,3,0
 s-023,crown,u-008,u-007,1795461218288,31,GAME_MASTER,PASS,,,,,a-363,a-363,2,1,3,0
 s-023,crown,u-008,u-007,1795461226098,32,PLAYER,PROPOSE,"drop(Adventurer, Crown)",Drop the crown.,,,a-363,a-363,2,1,3,0
 s-023,crown,u-008,u-007,1795461231615,33,GAME_MASTER,FAIL,"drop(Adventurer, Crown)",The player tries and fails to drop the crown.,,,a-363,a-363,2,1,3,0

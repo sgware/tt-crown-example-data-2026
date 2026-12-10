@@ -1,16 +1,16 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-066,crown,u-047,u-031,1795467036983,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-066,crown,u-047,u-031,1795467046563,1,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-1,a-1,,,,
-s-066,crown,u-047,u-031,1795467048816,2,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,You give a coin to the guard.,The player gives a coin to the guard.,a-290,a-290,,,,
-s-066,crown,u-047,u-031,1795467052681,3,GAME_MASTER,PASS,,,,,a-290,a-290,,,2,2
-s-066,crown,u-047,u-031,1795467056791,4,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-290,a-290,,,2,2
-s-066,crown,u-047,u-031,1795467062324,5,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-291,a-291,,,2,2
-s-066,crown,u-047,u-031,1795467066036,6,GAME_MASTER,PASS,,,,,a-291,a-291,,,2,2
-s-066,crown,u-047,u-031,1795467085227,7,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-291,a-291,2,2,2,2
-s-066,crown,u-047,u-031,1795467091152,8,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,You go to the wilderness.,The player goes to the wilderness.,a-922,a-922,2,2,2,2
-s-066,crown,u-047,u-031,1795467094966,9,GAME_MASTER,PASS,,,,,a-922,a-922,2,2,2,2
-s-066,crown,u-047,u-031,1795467127317,10,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-922,a-922,2,2,2,2
-s-066,crown,u-047,u-031,1795467131074,11,GAME_MASTER,SUCCEED,"attack(Adventurer, Bandit)",The player attacks the bandit.,You attack the bandit.,The player attacks the bandit.,a-923,a-923,2,2,2,2
+s-066,crown,u-047,u-031,1795467036983,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,2,2,2
+s-066,crown,u-047,u-031,1795467046563,1,GAME_MASTER,PROPOSE,"give(Adventurer, Coin, Guard)",The guard requests a coin from the player.,,,a-1,a-1,2,2,2,2
+s-066,crown,u-047,u-031,1795467048816,2,PLAYER,SUCCEED,"give(Adventurer, Coin, Guard)",You give a coin to the guard.,You give a coin to the guard.,The player gives a coin to the guard.,a-290,a-290,2,2,2,2
+s-066,crown,u-047,u-031,1795467052681,3,GAME_MASTER,PASS,,,,,a-290,a-290,2,2,3,3
+s-066,crown,u-047,u-031,1795467056791,4,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-290,a-290,2,2,3,3
+s-066,crown,u-047,u-031,1795467062324,5,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-291,a-291,2,2,3,3
+s-066,crown,u-047,u-031,1795467066036,6,GAME_MASTER,PASS,,,,,a-291,a-291,2,2,3,3
+s-066,crown,u-047,u-031,1795467085227,7,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-291,a-291,2,2,3,3
+s-066,crown,u-047,u-031,1795467091152,8,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,You go to the wilderness.,The player goes to the wilderness.,a-922,a-922,2,2,3,3
+s-066,crown,u-047,u-031,1795467094966,9,GAME_MASTER,PASS,,,,,a-922,a-922,2,2,3,3
+s-066,crown,u-047,u-031,1795467127317,10,PLAYER,PROPOSE,"attack(Adventurer, Bandit)",Attack the bandit.,,,a-922,a-922,2,2,3,3
+s-066,crown,u-047,u-031,1795467131074,11,GAME_MASTER,SUCCEED,"attack(Adventurer, Bandit)",The player attacks the bandit.,You attack the bandit.,The player attacks the bandit.,a-923,a-923,2,2,3,3
 s-066,crown,u-047,u-031,1795467163508,12,GAME_MASTER,PASS,,,,,a-923,a-923,2,2,3,3
 s-066,crown,u-047,u-031,1795467182225,13,PLAYER,PROPOSE,"give(Bandit, Crown, Adventurer)",Request the crown from the bandit.,,,a-923,a-923,2,2,3,3
 s-066,crown,u-047,u-031,1795467189277,14,GAME_MASTER,SUCCEED,"give(Bandit, Crown, Adventurer)",The bandit gives the crown to the player.,The bandit gives the crown to you.,The bandit gives the crown to the player.,a-924,a-924,2,2,3,3

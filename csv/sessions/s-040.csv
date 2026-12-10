@@ -1,28 +1,28 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-040,crown,u-033,u-027,1795464938934,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-040,crown,u-033,u-027,1795464956815,1,GAME_MASTER,PASS,,,,,a-1,a-1,,,,
-s-040,crown,u-033,u-027,1795464991340,2,PLAYER,PASS,,,,,a-1,a-1,,,,
-s-040,crown,u-033,u-027,1795465005464,3,GAME_MASTER,PASS,,,,,a-1,a-1,,,,
-s-040,crown,u-033,u-027,1795465030588,4,PLAYER,PASS,,,,,a-1,a-1,,,,
-s-040,crown,u-033,u-027,1795465039593,5,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,,,,
-s-040,crown,u-033,u-027,1795465046518,6,GAME_MASTER,PASS,,,,,a-16,a-16,,,2,2
-s-040,crown,u-033,u-027,1795465089439,7,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-16,a-16,,,2,2
-s-040,crown,u-033,u-027,1795465095970,8,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,You drop a coin on the ground.,The player drops a coin on the ground.,a-583,a-583,,,2,2
-s-040,crown,u-033,u-027,1795465112149,9,GAME_MASTER,SUCCEED,"take(Guard, Coin, Heir)",The guard robs a coin from the heir.,The guard robs a coin from the heir.,The guard robs a coin from the heir.,a-589,a-589,2,3,2,2
-s-040,crown,u-033,u-027,1795465121671,10,GAME_MASTER,PASS,,,,,a-589,a-589,2,3,2,2
-s-040,crown,u-033,u-027,1795465141088,11,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-589,a-589,2,3,2,2
-s-040,crown,u-033,u-027,1795465150457,12,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-589,a-589,2,3,2,2
-s-040,crown,u-033,u-027,1795465158651,13,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,You fall terribly ill.,The player falls terribly ill.,a-590,a-590,2,3,2,2
-s-040,crown,u-033,u-027,1795465160973,14,GAME_MASTER,PASS,,,,,a-590,a-590,2,3,2,2
-s-040,crown,u-033,u-027,1795465183939,15,PLAYER,PASS,,,,,a-590,a-590,2,3,2,2
-s-040,crown,u-033,u-027,1795465206876,16,GAME_MASTER,SUCCEED,"walk(Heir, Palace)",The heir goes to the palace.,The heir goes to the palace.,The heir goes to the palace.,a-591,a-591,2,3,2,2
-s-040,crown,u-033,u-027,1795465221446,17,GAME_MASTER,PASS,,,,,a-591,a-591,2,3,2,2
-s-040,crown,u-033,u-027,1795465243577,18,PLAYER,PROPOSE,"give(Guard, Coin, Adventurer)",Request a coin from the guard.,,,a-591,a-591,2,3,2,2
-s-040,crown,u-033,u-027,1795465248795,19,GAME_MASTER,SUCCEED,"give(Guard, Coin, Adventurer)",The guard gives a coin to the player.,The guard gives a coin to you.,The guard gives a coin to the player.,a-592,a-592,2,3,2,2
-s-040,crown,u-033,u-027,1795465252095,20,GAME_MASTER,PASS,,,,,a-592,a-592,2,3,2,2
-s-040,crown,u-033,u-027,1795465299106,21,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-592,a-592,3,3,2,2
-s-040,crown,u-033,u-027,1795465303826,22,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,a-593,a-593,3,3,2,2
-s-040,crown,u-033,u-027,1795465317189,23,GAME_MASTER,PASS,,,,,a-593,a-593,3,3,2,2
-s-040,crown,u-033,u-027,1795465348463,24,PLAYER,PROPOSE,"trade(Adventurer, Sword, Guard, Coin)",Offer a sword to the guard for a coin.,,,a-593,a-593,3,3,2,2
-s-040,crown,u-033,u-027,1795465354158,25,GAME_MASTER,FAIL,"trade(Adventurer, Sword, Guard, Coin)","The player offers a sword to the guard for a coin, but the guard refuses.",,,a-593,a-593,3,3,2,2
-s-040,crown,u-033,u-027,1795465358491,26,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-594,a-594,3,3,2,2
+s-040,crown,u-033,u-027,1795464938934,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,3,2,2
+s-040,crown,u-033,u-027,1795464956815,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,3,2,2
+s-040,crown,u-033,u-027,1795464991340,2,PLAYER,PASS,,,,,a-1,a-1,2,3,2,2
+s-040,crown,u-033,u-027,1795465005464,3,GAME_MASTER,PASS,,,,,a-1,a-1,2,3,2,2
+s-040,crown,u-033,u-027,1795465030588,4,PLAYER,PASS,,,,,a-1,a-1,2,3,2,2
+s-040,crown,u-033,u-027,1795465039593,5,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,2,3,2,2
+s-040,crown,u-033,u-027,1795465046518,6,GAME_MASTER,PASS,,,,,a-16,a-16,2,3,2,2
+s-040,crown,u-033,u-027,1795465089439,7,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-16,a-16,2,3,2,2
+s-040,crown,u-033,u-027,1795465095970,8,GAME_MASTER,SUCCEED,"drop(Adventurer, Coin)",The player drops a coin on the ground.,You drop a coin on the ground.,The player drops a coin on the ground.,a-583,a-583,2,3,2,2
+s-040,crown,u-033,u-027,1795465112149,9,GAME_MASTER,SUCCEED,"take(Guard, Coin, Heir)",The guard robs a coin from the heir.,The guard robs a coin from the heir.,The guard robs a coin from the heir.,a-589,a-589,3,3,2,2
+s-040,crown,u-033,u-027,1795465121671,10,GAME_MASTER,PASS,,,,,a-589,a-589,3,3,2,2
+s-040,crown,u-033,u-027,1795465141088,11,PLAYER,PROPOSE,"pickup(Adventurer, Coin)",Pick a coin up from the ground.,,,a-589,a-589,3,3,2,2
+s-040,crown,u-033,u-027,1795465150457,12,GAME_MASTER,FAIL,"pickup(Adventurer, Coin)",The player tries and fails to pick up a coin from the ground.,,,a-589,a-589,3,3,2,2
+s-040,crown,u-033,u-027,1795465158651,13,GAME_MASTER,SUCCEED,sicken(Adventurer),The player falls terribly ill.,You fall terribly ill.,The player falls terribly ill.,a-590,a-590,3,3,2,2
+s-040,crown,u-033,u-027,1795465160973,14,GAME_MASTER,PASS,,,,,a-590,a-590,3,3,2,2
+s-040,crown,u-033,u-027,1795465183939,15,PLAYER,PASS,,,,,a-590,a-590,3,3,2,2
+s-040,crown,u-033,u-027,1795465206876,16,GAME_MASTER,SUCCEED,"walk(Heir, Palace)",The heir goes to the palace.,The heir goes to the palace.,The heir goes to the palace.,a-591,a-591,3,3,2,2
+s-040,crown,u-033,u-027,1795465221446,17,GAME_MASTER,PASS,,,,,a-591,a-591,3,3,2,2
+s-040,crown,u-033,u-027,1795465243577,18,PLAYER,PROPOSE,"give(Guard, Coin, Adventurer)",Request a coin from the guard.,,,a-591,a-591,3,3,2,2
+s-040,crown,u-033,u-027,1795465248795,19,GAME_MASTER,SUCCEED,"give(Guard, Coin, Adventurer)",The guard gives a coin to the player.,The guard gives a coin to you.,The guard gives a coin to the player.,a-592,a-592,3,3,2,2
+s-040,crown,u-033,u-027,1795465252095,20,GAME_MASTER,PASS,,,,,a-592,a-592,3,3,2,2
+s-040,crown,u-033,u-027,1795465299106,21,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-592,a-592,3,4,2,2
+s-040,crown,u-033,u-027,1795465303826,22,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,a-593,a-593,3,4,2,2
+s-040,crown,u-033,u-027,1795465317189,23,GAME_MASTER,PASS,,,,,a-593,a-593,3,4,2,2
+s-040,crown,u-033,u-027,1795465348463,24,PLAYER,PROPOSE,"trade(Adventurer, Sword, Guard, Coin)",Offer a sword to the guard for a coin.,,,a-593,a-593,3,4,2,2
+s-040,crown,u-033,u-027,1795465354158,25,GAME_MASTER,FAIL,"trade(Adventurer, Sword, Guard, Coin)","The player offers a sword to the guard for a coin, but the guard refuses.",,,a-593,a-593,3,4,2,2
+s-040,crown,u-033,u-027,1795465358491,26,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-594,a-594,3,4,2,2

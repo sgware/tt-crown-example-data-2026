@@ -164,25 +164,28 @@ for s_id, s in sorted(data.items()):
         player_state_id = get_state_entry(e['actual'])
 
         # User reports
-        player_structure = None
-        player_agency = None
-        gm_structure = None
-        gm_agency = None
-        # We update each report with the most recent report BEFORE the timestamp
+        player_structure = -1
+        player_agency = -1
+        gm_structure = -1
+        gm_agency = -1
+        # We update each report with the most recent report AFTER the timestamp
         # of the event
-        if len(reports) > 0 and timestamp >= reports[0]['time']:
-            idx = 0
-            while idx < len(reports) and reports[idx]['time'] <= timestamp:
-                r = reports[idx]
-                if r['role'] == "PLAYER" and r['item'] == "structure":
-                    player_structure = int(r['value'])
-                if r['role'] == "PLAYER" and r['item'] == "agency":
-                    player_agency = int(r['value'])
-                if r['role'] == "GAME_MASTER" and r['item'] == "structure":
-                    gm_structure = int(r['value'])
-                if r['role'] == "GAME_MASTER" and r['item'] == "agency":
-                    gm_agency = int(r['value'])
-                idx += 1
+        # So, a report goes for the story the user has seen so far
+        if len(reports) == 0:
+            print(f"!!! Session {s_id} has no reports!")
+            exit()
+        report_idx = len(reports) - 1
+        while report_idx >= 0 and reports[report_idx]['time'] >= timestamp:
+            r = reports[report_idx]
+            if r['role'] == "PLAYER" and r['item'] == "structure":
+                player_structure = int(r['value'])
+            if r['role'] == "PLAYER" and r['item'] == "agency":
+                player_agency = int(r['value'])
+            if r['role'] == "GAME_MASTER" and r['item'] == "structure":
+                gm_structure = int(r['value'])
+            if r['role'] == "GAME_MASTER" and r['item'] == "agency":
+                gm_agency = int(r['value'])
+            report_idx -= 1
 
         # The completed entry for this event
         entry = [s_id, world, gmID, playerID, timestamp, 

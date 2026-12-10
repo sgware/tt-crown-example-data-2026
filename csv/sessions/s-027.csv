@@ -1,18 +1,18 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-027,crown,u-014,u-020,1795461409304,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-027,crown,u-014,u-020,1795461442318,1,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-426,a-426,,,,
-s-027,crown,u-014,u-020,1795461449593,2,GAME_MASTER,PASS,,,,,a-426,a-426,,,2,2
-s-027,crown,u-014,u-020,1795461462224,3,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-426,a-426,,,2,2
-s-027,crown,u-014,u-020,1795461467556,4,GAME_MASTER,FAIL,"drop(Adventurer, Coin)",The player tries and fails to drop a coin.,,,a-426,a-426,,,2,2
-s-027,crown,u-014,u-020,1795461477261,5,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-427,a-427,,,2,2
-s-027,crown,u-014,u-020,1795461480349,6,GAME_MASTER,PASS,,,,,a-427,a-427,,,2,2
-s-027,crown,u-014,u-020,1795461495660,7,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-427,a-427,4,3,2,2
-s-027,crown,u-014,u-020,1795461509433,8,GAME_MASTER,FAIL,"give(Adventurer, Coin, Guard)","The player offers a coin to the guard, but the guard refuses.",,,a-427,a-427,4,3,2,2
-s-027,crown,u-014,u-020,1795461522666,9,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-428,a-428,4,3,3,3
-s-027,crown,u-014,u-020,1795461552400,10,GAME_MASTER,PASS,,,,,a-428,a-428,4,3,3,3
-s-027,crown,u-014,u-020,1795461561803,11,PLAYER,PROPOSE,"give(Bandit, Crown, Adventurer)",Request the crown from the bandit.,,,a-428,a-428,4,3,3,3
-s-027,crown,u-014,u-020,1795461566945,12,GAME_MASTER,FAIL,"give(Bandit, Crown, Adventurer)","The player requests the crown from the bandit, but the bandit refuses.",,,a-428,a-428,4,3,3,3
-s-027,crown,u-014,u-020,1795461573221,13,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,a-429,a-429,4,3,3,3
+s-027,crown,u-014,u-020,1795461409304,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,4,3,2,2
+s-027,crown,u-014,u-020,1795461442318,1,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-426,a-426,4,3,2,2
+s-027,crown,u-014,u-020,1795461449593,2,GAME_MASTER,PASS,,,,,a-426,a-426,4,3,3,3
+s-027,crown,u-014,u-020,1795461462224,3,PLAYER,PROPOSE,"drop(Adventurer, Coin)",Drop a coin.,,,a-426,a-426,4,3,3,3
+s-027,crown,u-014,u-020,1795461467556,4,GAME_MASTER,FAIL,"drop(Adventurer, Coin)",The player tries and fails to drop a coin.,,,a-426,a-426,4,3,3,3
+s-027,crown,u-014,u-020,1795461477261,5,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-427,a-427,4,3,3,3
+s-027,crown,u-014,u-020,1795461480349,6,GAME_MASTER,PASS,,,,,a-427,a-427,4,3,3,3
+s-027,crown,u-014,u-020,1795461495660,7,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-427,a-427,4,4,3,3
+s-027,crown,u-014,u-020,1795461509433,8,GAME_MASTER,FAIL,"give(Adventurer, Coin, Guard)","The player offers a coin to the guard, but the guard refuses.",,,a-427,a-427,4,4,3,3
+s-027,crown,u-014,u-020,1795461522666,9,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-428,a-428,4,4,3,3
+s-027,crown,u-014,u-020,1795461552400,10,GAME_MASTER,PASS,,,,,a-428,a-428,4,4,3,3
+s-027,crown,u-014,u-020,1795461561803,11,PLAYER,PROPOSE,"give(Bandit, Crown, Adventurer)",Request the crown from the bandit.,,,a-428,a-428,4,4,3,3
+s-027,crown,u-014,u-020,1795461566945,12,GAME_MASTER,FAIL,"give(Bandit, Crown, Adventurer)","The player requests the crown from the bandit, but the bandit refuses.",,,a-428,a-428,4,4,3,3
+s-027,crown,u-014,u-020,1795461573221,13,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,The bandit drops the crown on the ground.,a-429,a-429,4,4,3,3
 s-027,crown,u-014,u-020,1795461576732,14,GAME_MASTER,PASS,,,,,a-429,a-429,4,4,3,3
 s-027,crown,u-014,u-020,1795461598044,15,PLAYER,PROPOSE,"pickup(Adventurer, Crown)",Pick the crown up from the ground.,,,a-429,a-429,4,4,3,3
 s-027,crown,u-014,u-020,1795461608292,16,GAME_MASTER,SUCCEED,"pickup(Adventurer, Crown)",The player picks up the crown from the ground.,You pick up the crown from the ground.,The player picks up the crown from the ground.,a-430,a-430,4,4,3,3

@@ -1,18 +1,18 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-044,crown,u-037,u-038,1795465074054,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-044,crown,u-037,u-038,1795465088622,1,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-627,a-627,,,,
-s-044,crown,u-037,u-038,1795465116694,2,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-628,a-628,,,2,2
-s-044,crown,u-037,u-038,1795465125987,3,GAME_MASTER,SUCCEED,"drop(Bandit, Sword)",The bandit drops a sword on the ground.,,The bandit drops a sword on the ground.,a-629,a-629,,,2,2
-s-044,crown,u-037,u-038,1795465137653,4,GAME_MASTER,PROPOSE,"give(Heir, Coin, Adventurer)",The heir offers a coin to the player.,,,a-629,a-629,,,2,2
-s-044,crown,u-037,u-038,1795465142513,5,PLAYER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to you.,The heir gives a coin to you.,The heir gives a coin to the player.,a-630,a-630,,,2,2
-s-044,crown,u-037,u-038,1795465157773,6,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,,The alchemist vanishes from sight.,a-631,a-631,,,2,2
-s-044,crown,u-037,u-038,1795465175094,7,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,,The bandit vanishes from sight.,a-632,a-632,,,3,2
-s-044,crown,u-037,u-038,1795465180840,8,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,,The bandit drops the crown on the ground.,a-633,a-633,,,3,2
-s-044,crown,u-037,u-038,1795465187671,9,GAME_MASTER,SUCCEED,"pickup(Guard, Sword)",The guard picks up a sword from the ground.,The guard picks up a sword from the ground.,The guard picks up a sword from the ground.,a-634,a-634,,,3,2
-s-044,crown,u-037,u-038,1795465189406,10,GAME_MASTER,PASS,,,,,a-634,a-634,,,3,2
-s-044,crown,u-037,u-038,1795465214626,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-634,a-634,,,3,2
-s-044,crown,u-037,u-038,1795465246870,12,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,a-635,a-635,,,3,2
-s-044,crown,u-037,u-038,1795465255024,13,GAME_MASTER,PASS,,,,,a-635,a-635,,,4,3
+s-044,crown,u-037,u-038,1795465074054,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,1,2,2,2
+s-044,crown,u-037,u-038,1795465088622,1,GAME_MASTER,SUCCEED,"drop(Guard, Sword)",The guard drops a sword on the ground.,The guard drops a sword on the ground.,The guard drops a sword on the ground.,a-627,a-627,1,2,2,2
+s-044,crown,u-037,u-038,1795465116694,2,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-628,a-628,1,2,3,2
+s-044,crown,u-037,u-038,1795465125987,3,GAME_MASTER,SUCCEED,"drop(Bandit, Sword)",The bandit drops a sword on the ground.,,The bandit drops a sword on the ground.,a-629,a-629,1,2,3,2
+s-044,crown,u-037,u-038,1795465137653,4,GAME_MASTER,PROPOSE,"give(Heir, Coin, Adventurer)",The heir offers a coin to the player.,,,a-629,a-629,1,2,3,2
+s-044,crown,u-037,u-038,1795465142513,5,PLAYER,SUCCEED,"give(Heir, Coin, Adventurer)",The heir gives a coin to you.,The heir gives a coin to you.,The heir gives a coin to the player.,a-630,a-630,1,2,3,2
+s-044,crown,u-037,u-038,1795465157773,6,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,,The alchemist vanishes from sight.,a-631,a-631,1,2,3,2
+s-044,crown,u-037,u-038,1795465175094,7,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,,The bandit vanishes from sight.,a-632,a-632,1,2,4,3
+s-044,crown,u-037,u-038,1795465180840,8,GAME_MASTER,SUCCEED,"drop(Bandit, Crown)",The bandit drops the crown on the ground.,,The bandit drops the crown on the ground.,a-633,a-633,1,2,4,3
+s-044,crown,u-037,u-038,1795465187671,9,GAME_MASTER,SUCCEED,"pickup(Guard, Sword)",The guard picks up a sword from the ground.,The guard picks up a sword from the ground.,The guard picks up a sword from the ground.,a-634,a-634,1,2,4,3
+s-044,crown,u-037,u-038,1795465189406,10,GAME_MASTER,PASS,,,,,a-634,a-634,1,2,4,3
+s-044,crown,u-037,u-038,1795465214626,11,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-634,a-634,1,2,4,3
+s-044,crown,u-037,u-038,1795465246870,12,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,a-635,a-635,1,2,4,3
+s-044,crown,u-037,u-038,1795465255024,13,GAME_MASTER,PASS,,,,,a-635,a-635,1,2,4,3
 s-044,crown,u-037,u-038,1795465284634,14,PLAYER,PROPOSE,"walk(Adventurer, Wilderness)",Go to the wilderness.,,,a-635,a-635,1,2,4,3
 s-044,crown,u-037,u-038,1795465313822,15,GAME_MASTER,SUCCEED,"walk(Adventurer, Wilderness)",The player goes to the wilderness.,You go to the wilderness. The crown is on the ground at the wilderness.,The player goes to the wilderness.,a-636,a-636,1,2,4,3
 s-044,crown,u-037,u-038,1795465320451,16,GAME_MASTER,PASS,,,,,a-636,a-636,1,2,4,3
@@ -26,12 +26,12 @@ s-044,crown,u-037,u-038,1795465401507,23,PLAYER,PROPOSE,"pickup(Adventurer, Crow
 s-044,crown,u-037,u-038,1795465432015,24,GAME_MASTER,SUCCEED,"pickup(Adventurer, Crown)",The player picks up the crown from the ground.,You pick up the crown from the ground.,The player picks up the crown from the ground.,a-641,a-641,1,2,4,3
 s-044,crown,u-037,u-038,1795465438353,25,GAME_MASTER,SUCCEED,grow(Wilderness),A flower grows at the wilderness.,A flower grows at the wilderness.,A flower grows at the wilderness.,a-642,a-642,1,2,4,3
 s-044,crown,u-037,u-038,1795465446370,26,GAME_MASTER,SUCCEED,"walk(Guard, Wilderness)",The guard goes to the wilderness.,The guard goes to the wilderness.,The guard goes to the wilderness.,a-643,a-643,1,2,4,3
-s-044,crown,u-037,u-038,1795465452131,27,GAME_MASTER,SUCCEED,"pickup(Bandit, Flower)",The bandit picks up a flower from the ground.,,The bandit picks up a flower from the ground.,a-644,a-644,1,2,4,3
-s-044,crown,u-037,u-038,1795465467675,28,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-645,a-645,1,2,4,3
-s-044,crown,u-037,u-038,1795465473963,29,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Guard, Coin)",The guard offers a coin to the player for a sword.,,,a-645,a-645,1,2,4,3
-s-044,crown,u-037,u-038,1795465496744,30,PLAYER,FAIL,"trade(Adventurer, Sword, Guard, Coin)","The guard offers a coin to you for a sword, but you refuse.",,,a-645,a-645,1,2,4,3
-s-044,crown,u-037,u-038,1795465503375,31,GAME_MASTER,SUCCEED,"drop(Bandit, Coin)",The bandit drops a coin on the ground.,,The bandit drops a coin on the ground.,a-646,a-646,1,2,4,3
-s-044,crown,u-037,u-038,1795465509275,32,GAME_MASTER,FAIL,"attack(Guard, Adventurer)",The guard tries and fails to attack the player.,,,a-646,a-646,1,2,4,3
+s-044,crown,u-037,u-038,1795465452131,27,GAME_MASTER,SUCCEED,"pickup(Bandit, Flower)",The bandit picks up a flower from the ground.,,The bandit picks up a flower from the ground.,a-644,a-644,1,2,3,2
+s-044,crown,u-037,u-038,1795465467675,28,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-645,a-645,1,2,3,2
+s-044,crown,u-037,u-038,1795465473963,29,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Guard, Coin)",The guard offers a coin to the player for a sword.,,,a-645,a-645,1,2,3,2
+s-044,crown,u-037,u-038,1795465496744,30,PLAYER,FAIL,"trade(Adventurer, Sword, Guard, Coin)","The guard offers a coin to you for a sword, but you refuse.",,,a-645,a-645,1,2,3,2
+s-044,crown,u-037,u-038,1795465503375,31,GAME_MASTER,SUCCEED,"drop(Bandit, Coin)",The bandit drops a coin on the ground.,,The bandit drops a coin on the ground.,a-646,a-646,1,2,3,2
+s-044,crown,u-037,u-038,1795465509275,32,GAME_MASTER,FAIL,"attack(Guard, Adventurer)",The guard tries and fails to attack the player.,,,a-646,a-646,1,2,3,2
 s-044,crown,u-037,u-038,1795465518689,33,GAME_MASTER,PROPOSE,"trade(Adventurer, Sword, Guard, Coin)",The guard offers a coin to the player for a sword.,,,a-646,a-646,1,2,3,2
 s-044,crown,u-037,u-038,1795465525923,34,PLAYER,FAIL,"trade(Adventurer, Sword, Guard, Coin)","The guard offers a coin to you for a sword, but you refuse.",,,a-646,a-646,1,2,3,2
 s-044,crown,u-037,u-038,1795465539668,35,GAME_MASTER,SUCCEED,"take(Bandit, Coin, Guard)",The bandit robs a coin from the guard.,,The bandit robs a coin from the guard.,a-647,a-647,1,2,3,2

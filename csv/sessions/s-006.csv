@@ -1,22 +1,22 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-006,crown,u-001,u-010,1795458686895,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-006,crown,u-001,u-010,1795458692385,1,GAME_MASTER,PASS,,,,,a-1,a-1,,,,
-s-006,crown,u-001,u-010,1795458696368,2,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1,a-1,,,,
-s-006,crown,u-001,u-010,1795458701798,3,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-23,a-23,,,,
-s-006,crown,u-001,u-010,1795458715409,4,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,,The bandit attacks the bandit.,a-46,a-46,2,2,2,2
-s-006,crown,u-001,u-010,1795458740346,5,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,,The alchemist lays an injurious curse on the alchemist.,a-47,a-47,2,2,2,2
-s-006,crown,u-001,u-010,1795458742290,6,GAME_MASTER,PASS,,,,,a-47,a-47,2,2,2,2
-s-006,crown,u-001,u-010,1795458745365,7,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-47,a-47,2,2,2,2
-s-006,crown,u-001,u-010,1795458749438,8,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,You attack the guard.,The player attacks the guard.,a-48,a-48,2,2,2,2
-s-006,crown,u-001,u-010,1795458755068,9,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-49,a-49,2,2,2,2
-s-006,crown,u-001,u-010,1795458757375,10,GAME_MASTER,PASS,,,,,a-49,a-49,2,2,2,2
-s-006,crown,u-001,u-010,1795458760084,11,PLAYER,PROPOSE,"arrest(Adventurer, Guard, Jail)",Imprison the guard in the jail.,,,a-49,a-49,2,2,2,2
-s-006,crown,u-001,u-010,1795458768967,12,GAME_MASTER,SUCCEED,"arrest(Adventurer, Guard, Jail)",The player sends the guard to be imprisoned in the jail.,You send the guard to be imprisoned in the jail.,The player sends the guard to be imprisoned in the jail.,a-50,a-50,2,2,2,2
-s-006,crown,u-001,u-010,1795458776243,13,GAME_MASTER,PASS,,,,,a-50,a-50,2,2,3,3
-s-006,crown,u-001,u-010,1795458781284,14,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-50,a-50,2,2,3,3
-s-006,crown,u-001,u-010,1795458786936,15,GAME_MASTER,FAIL,"attack(Adventurer, Adventurer)",The player tries and fails to attack the player.,,,a-50,a-50,2,2,3,3
-s-006,crown,u-001,u-010,1795458795505,16,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,,The alchemist vanishes from sight.,a-51,a-51,2,2,3,3
-s-006,crown,u-001,u-010,1795458807568,17,GAME_MASTER,SUCCEED,jailbreak(Jail),The locks on the jail come undone.,,The locks on the jail come undone.,a-52,a-52,2,2,3,3
-s-006,crown,u-001,u-010,1795458809965,18,GAME_MASTER,PASS,,,,,a-52,a-52,2,2,3,3
-s-006,crown,u-001,u-010,1795458813314,19,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-52,a-52,2,2,3,3
-s-006,crown,u-001,u-010,1795458817555,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,You attack yourself.,The player attacks the player.,a-53,a-53,2,2,3,3
+s-006,crown,u-001,u-010,1795458686895,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,2,2,2
+s-006,crown,u-001,u-010,1795458692385,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,2,2,2
+s-006,crown,u-001,u-010,1795458696368,2,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1,a-1,2,2,2,2
+s-006,crown,u-001,u-010,1795458701798,3,GAME_MASTER,SUCCEED,"give(Guard, Sword, Adventurer)",The guard gives a sword to the player.,The guard gives a sword to you.,The guard gives a sword to the player.,a-23,a-23,2,2,2,2
+s-006,crown,u-001,u-010,1795458715409,4,GAME_MASTER,SUCCEED,"attack(Bandit, Bandit)",The bandit attacks the bandit.,,The bandit attacks the bandit.,a-46,a-46,2,2,3,3
+s-006,crown,u-001,u-010,1795458740346,5,GAME_MASTER,SUCCEED,"curse(Alchemist, Alchemist)",The alchemist lays an injurious curse on the alchemist.,,The alchemist lays an injurious curse on the alchemist.,a-47,a-47,2,2,3,3
+s-006,crown,u-001,u-010,1795458742290,6,GAME_MASTER,PASS,,,,,a-47,a-47,2,2,3,3
+s-006,crown,u-001,u-010,1795458745365,7,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-47,a-47,2,2,3,3
+s-006,crown,u-001,u-010,1795458749438,8,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,You attack the guard.,The player attacks the guard.,a-48,a-48,2,2,3,3
+s-006,crown,u-001,u-010,1795458755068,9,GAME_MASTER,SUCCEED,"attack(Guard, Adventurer)",The guard attacks the player.,The guard attacks you.,The guard attacks the player.,a-49,a-49,2,2,3,3
+s-006,crown,u-001,u-010,1795458757375,10,GAME_MASTER,PASS,,,,,a-49,a-49,2,2,3,3
+s-006,crown,u-001,u-010,1795458760084,11,PLAYER,PROPOSE,"arrest(Adventurer, Guard, Jail)",Imprison the guard in the jail.,,,a-49,a-49,2,2,3,3
+s-006,crown,u-001,u-010,1795458768967,12,GAME_MASTER,SUCCEED,"arrest(Adventurer, Guard, Jail)",The player sends the guard to be imprisoned in the jail.,You send the guard to be imprisoned in the jail.,The player sends the guard to be imprisoned in the jail.,a-50,a-50,2,2,3,3
+s-006,crown,u-001,u-010,1795458776243,13,GAME_MASTER,PASS,,,,,a-50,a-50,2,3,3,3
+s-006,crown,u-001,u-010,1795458781284,14,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-50,a-50,2,3,3,3
+s-006,crown,u-001,u-010,1795458786936,15,GAME_MASTER,FAIL,"attack(Adventurer, Adventurer)",The player tries and fails to attack the player.,,,a-50,a-50,2,3,3,3
+s-006,crown,u-001,u-010,1795458795505,16,GAME_MASTER,SUCCEED,hide(Alchemist),The alchemist vanishes from sight.,,The alchemist vanishes from sight.,a-51,a-51,2,3,3,3
+s-006,crown,u-001,u-010,1795458807568,17,GAME_MASTER,SUCCEED,jailbreak(Jail),The locks on the jail come undone.,,The locks on the jail come undone.,a-52,a-52,2,3,3,3
+s-006,crown,u-001,u-010,1795458809965,18,GAME_MASTER,PASS,,,,,a-52,a-52,2,3,3,3
+s-006,crown,u-001,u-010,1795458813314,19,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-52,a-52,2,3,3,3
+s-006,crown,u-001,u-010,1795458817555,20,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,You attack yourself.,The player attacks the player.,a-53,a-53,2,3,3,3

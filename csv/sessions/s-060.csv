@@ -1,26 +1,26 @@
 session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-060,crown,u-034,u-035,1795466104194,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,,,,
-s-060,crown,u-034,u-035,1795466119521,1,GAME_MASTER,PASS,,,,,a-1,a-1,,,,
-s-060,crown,u-034,u-035,1795466122470,2,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-1,a-1,,,,
-s-060,crown,u-034,u-035,1795466128430,3,GAME_MASTER,SUCCEED,"give(Adventurer, Coin, Guard)",The player gives a coin to the guard.,You give a coin to the guard.,The player gives a coin to the guard.,a-290,a-290,,,,
-s-060,crown,u-034,u-035,1795466138288,4,GAME_MASTER,SUCCEED,"arrest(Guard, Adventurer, Jail)",The guard sends the player to be imprisoned in the jail.,The guard sends you to be imprisoned in the jail.,The guard sends the player to be imprisoned in the jail.,a-823,a-823,2,2,2,2
-s-060,crown,u-034,u-035,1795466140469,5,GAME_MASTER,PASS,,,,,a-823,a-823,2,2,2,2
-s-060,crown,u-034,u-035,1795466158422,6,PLAYER,PASS,,,,,a-823,a-823,2,2,2,2
-s-060,crown,u-034,u-035,1795466183788,7,GAME_MASTER,SUCCEED,"walk(Guard, Palace)",The guard goes to the palace.,,The guard goes to the palace.,a-824,a-824,2,2,2,2
-s-060,crown,u-034,u-035,1795466197972,8,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,,The alchemist goes to the town square.,a-825,a-825,2,2,2,2
-s-060,crown,u-034,u-035,1795466209726,9,GAME_MASTER,SUCCEED,"release(Alchemist, Jail)",The alchemist unlocks the jail.,The alchemist unlocks the jail.,The alchemist unlocks the jail.,a-826,a-826,2,2,2,3
-s-060,crown,u-034,u-035,1795466211202,10,GAME_MASTER,PASS,,,,,a-826,a-826,2,2,2,3
-s-060,crown,u-034,u-035,1795466220189,11,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-826,a-826,2,2,2,3
-s-060,crown,u-034,u-035,1795466229147,12,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,You go to the town square. The alchemist is at the town square.,The player goes to the town square.,a-827,a-827,2,2,2,3
-s-060,crown,u-034,u-035,1795466259580,13,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-828,a-828,2,2,2,3
-s-060,crown,u-034,u-035,1795466266069,14,GAME_MASTER,PASS,,,,,a-828,a-828,2,2,4,3
-s-060,crown,u-034,u-035,1795466277130,15,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-828,a-828,2,2,4,3
-s-060,crown,u-034,u-035,1795466282680,16,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,The alchemist gives a potion of cursing to the player.,a-829,a-829,2,2,4,3
-s-060,crown,u-034,u-035,1795466288863,17,GAME_MASTER,SUCCEED,"walk(Guard, TownSquare)",The guard goes to the town square.,The guard goes to the town square.,The guard goes to the town square.,a-830,a-830,2,2,4,3
-s-060,crown,u-034,u-035,1795466290354,18,GAME_MASTER,PASS,,,,,a-830,a-830,2,2,4,3
-s-060,crown,u-034,u-035,1795466298966,19,PLAYER,PROPOSE,"drop(Adventurer, CursePotion)",Drop a potion of cursing.,,,a-830,a-830,2,2,4,3
-s-060,crown,u-034,u-035,1795466303377,20,GAME_MASTER,SUCCEED,"drop(Adventurer, CursePotion)",The player drops a potion of cursing on the ground.,You drop a potion of cursing on the ground.,The player drops a potion of cursing on the ground.,a-831,a-831,2,2,4,3
-s-060,crown,u-034,u-035,1795466327263,21,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,The guard falls terribly ill.,a-832,a-832,2,2,4,3
+s-060,crown,u-034,u-035,1795466104194,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,2,2,2
+s-060,crown,u-034,u-035,1795466119521,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,2,2,2
+s-060,crown,u-034,u-035,1795466122470,2,PLAYER,PROPOSE,"give(Adventurer, Coin, Guard)",Offer a coin to the guard.,,,a-1,a-1,2,2,2,2
+s-060,crown,u-034,u-035,1795466128430,3,GAME_MASTER,SUCCEED,"give(Adventurer, Coin, Guard)",The player gives a coin to the guard.,You give a coin to the guard.,The player gives a coin to the guard.,a-290,a-290,2,2,2,2
+s-060,crown,u-034,u-035,1795466138288,4,GAME_MASTER,SUCCEED,"arrest(Guard, Adventurer, Jail)",The guard sends the player to be imprisoned in the jail.,The guard sends you to be imprisoned in the jail.,The guard sends the player to be imprisoned in the jail.,a-823,a-823,2,2,2,3
+s-060,crown,u-034,u-035,1795466140469,5,GAME_MASTER,PASS,,,,,a-823,a-823,2,2,2,3
+s-060,crown,u-034,u-035,1795466158422,6,PLAYER,PASS,,,,,a-823,a-823,2,2,2,3
+s-060,crown,u-034,u-035,1795466183788,7,GAME_MASTER,SUCCEED,"walk(Guard, Palace)",The guard goes to the palace.,,The guard goes to the palace.,a-824,a-824,2,2,2,3
+s-060,crown,u-034,u-035,1795466197972,8,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,,The alchemist goes to the town square.,a-825,a-825,2,2,2,3
+s-060,crown,u-034,u-035,1795466209726,9,GAME_MASTER,SUCCEED,"release(Alchemist, Jail)",The alchemist unlocks the jail.,The alchemist unlocks the jail.,The alchemist unlocks the jail.,a-826,a-826,2,2,4,3
+s-060,crown,u-034,u-035,1795466211202,10,GAME_MASTER,PASS,,,,,a-826,a-826,2,2,4,3
+s-060,crown,u-034,u-035,1795466220189,11,PLAYER,PROPOSE,"walk(Adventurer, TownSquare)",Go to the town square.,,,a-826,a-826,2,2,4,3
+s-060,crown,u-034,u-035,1795466229147,12,GAME_MASTER,SUCCEED,"walk(Adventurer, TownSquare)",The player goes to the town square.,You go to the town square. The alchemist is at the town square.,The player goes to the town square.,a-827,a-827,2,2,4,3
+s-060,crown,u-034,u-035,1795466259580,13,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-828,a-828,2,2,4,3
+s-060,crown,u-034,u-035,1795466266069,14,GAME_MASTER,PASS,,,,,a-828,a-828,2,2,4,4
+s-060,crown,u-034,u-035,1795466277130,15,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-828,a-828,2,2,4,4
+s-060,crown,u-034,u-035,1795466282680,16,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,The alchemist gives a potion of cursing to the player.,a-829,a-829,2,2,4,4
+s-060,crown,u-034,u-035,1795466288863,17,GAME_MASTER,SUCCEED,"walk(Guard, TownSquare)",The guard goes to the town square.,The guard goes to the town square.,The guard goes to the town square.,a-830,a-830,2,2,4,4
+s-060,crown,u-034,u-035,1795466290354,18,GAME_MASTER,PASS,,,,,a-830,a-830,2,2,4,4
+s-060,crown,u-034,u-035,1795466298966,19,PLAYER,PROPOSE,"drop(Adventurer, CursePotion)",Drop a potion of cursing.,,,a-830,a-830,2,2,4,4
+s-060,crown,u-034,u-035,1795466303377,20,GAME_MASTER,SUCCEED,"drop(Adventurer, CursePotion)",The player drops a potion of cursing on the ground.,You drop a potion of cursing on the ground.,The player drops a potion of cursing on the ground.,a-831,a-831,2,2,4,4
+s-060,crown,u-034,u-035,1795466327263,21,GAME_MASTER,SUCCEED,sicken(Guard),The guard falls terribly ill.,The guard falls terribly ill.,The guard falls terribly ill.,a-832,a-832,2,2,4,4
 s-060,crown,u-034,u-035,1795466335969,22,GAME_MASTER,PASS,,,,,a-832,a-832,2,2,4,4
 s-060,crown,u-034,u-035,1795466361844,23,PLAYER,PROPOSE,"pickup(Adventurer, CursePotion)",Pick a potion of cursing up from the ground.,,,a-832,a-832,2,2,4,4
 s-060,crown,u-034,u-035,1795466365808,24,GAME_MASTER,FAIL,"pickup(Adventurer, CursePotion)",The player tries and fails to pick up a potion of cursing from the ground.,,,a-832,a-832,2,2,4,4
