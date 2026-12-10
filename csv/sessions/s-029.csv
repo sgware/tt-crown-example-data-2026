@@ -1,35 +1,35 @@
-session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-029,crown,u-014,u-022,1795461850456,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,3,3,2,2
-s-029,crown,u-014,u-022,1795461862902,1,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,3,3,2,2
-s-029,crown,u-014,u-022,1795461867165,2,GAME_MASTER,PASS,,,,,a-16,a-16,3,3,4,4
-s-029,crown,u-014,u-022,1795461901327,3,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-16,a-16,3,3,4,4
-s-029,crown,u-014,u-022,1795461905375,4,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,a-448,a-448,3,3,4,4
-s-029,crown,u-014,u-022,1795461916627,5,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-449,a-449,3,3,4,4
-s-029,crown,u-014,u-022,1795461918870,6,GAME_MASTER,PASS,,,,,a-449,a-449,3,3,4,4
-s-029,crown,u-014,u-022,1795461950570,7,PLAYER,PROPOSE,"give(Bandit, Crown, Adventurer)",Request the crown from the bandit.,,,a-449,a-449,3,3,4,4
-s-029,crown,u-014,u-022,1795461958763,8,GAME_MASTER,SUCCEED,"give(Bandit, Crown, Adventurer)",The bandit gives the crown to the player.,The bandit gives the crown to you.,The bandit gives the crown to the player.,a-450,a-450,3,3,4,4
-s-029,crown,u-014,u-022,1795461978186,9,GAME_MASTER,SUCCEED,"walk(Heir, Palace)",The heir goes to the palace.,The heir goes to the palace.,The heir goes to the palace.,a-451,a-451,3,3,4,4
-s-029,crown,u-014,u-022,1795461979361,10,GAME_MASTER,PASS,,,,,a-451,a-451,3,3,4,4
-s-029,crown,u-014,u-022,1795462027169,11,PLAYER,PROPOSE,"drop(Adventurer, Crown)",Drop the crown.,,,a-451,a-451,3,3,4,4
-s-029,crown,u-014,u-022,1795462031291,12,GAME_MASTER,FAIL,"drop(Adventurer, Crown)",The player tries and fails to drop the crown.,,,a-451,a-451,3,3,4,4
-s-029,crown,u-014,u-022,1795462039349,13,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks you.,The bandit attacks the player.,a-452,a-452,3,3,4,4
-s-029,crown,u-014,u-022,1795462041038,14,GAME_MASTER,PASS,,,,,a-452,a-452,3,3,4,4
-s-029,crown,u-014,u-022,1795462075732,15,PLAYER,PROPOSE,"arrest(Adventurer, Bandit, Jail)",Imprison the bandit in the jail.,,,a-452,a-452,3,3,4,4
-s-029,crown,u-014,u-022,1795462083418,16,GAME_MASTER,SUCCEED,"arrest(Adventurer, Bandit, Jail)",The player sends the bandit to be imprisoned in the jail.,You send the bandit to be imprisoned in the jail.,The player sends the bandit to be imprisoned in the jail.,a-453,a-453,3,3,4,4
-s-029,crown,u-014,u-022,1795462090345,17,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-454,a-454,3,3,4,4
-s-029,crown,u-014,u-022,1795462092432,18,GAME_MASTER,PASS,,,,,a-454,a-454,3,3,4,4
-s-029,crown,u-014,u-022,1795462100580,19,PLAYER,PROPOSE,"trade(Adventurer, Crown, Alchemist, CursePotion)",Offer the crown to the alchemist for a potion of cursing.,,,a-454,a-454,3,3,4,4
-s-029,crown,u-014,u-022,1795462107770,20,GAME_MASTER,FAIL,"trade(Adventurer, Crown, Alchemist, CursePotion)","The player offers the crown to the alchemist for a potion of cursing, but the alchemist refuses.",,,a-454,a-454,3,3,4,4
-s-029,crown,u-014,u-022,1795462117603,21,GAME_MASTER,SUCCEED,"drop(Guard, Coin)",The guard drops a coin on the ground.,The guard drops a coin on the ground.,The guard drops a coin on the ground.,a-455,a-455,3,3,4,4
-s-029,crown,u-014,u-022,1795462119136,22,GAME_MASTER,PASS,,,,,a-455,a-455,3,3,4,4
-s-029,crown,u-014,u-022,1795462135205,23,PLAYER,PASS,,,,,a-455,a-455,3,3,4,4
-s-029,crown,u-014,u-022,1795462148939,24,GAME_MASTER,SUCCEED,"drop(Alchemist, CursePotion)",The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,a-456,a-456,3,3,4,4
-s-029,crown,u-014,u-022,1795462150795,25,GAME_MASTER,PASS,,,,,a-456,a-456,3,3,4,4
-s-029,crown,u-014,u-022,1795462187533,26,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-456,a-456,3,3,4,4
-s-029,crown,u-014,u-022,1795462215108,27,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,You attack the guard.,The player attacks the guard.,a-457,a-457,3,3,4,4
-s-029,crown,u-014,u-022,1795462220632,28,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,,The bandit vanishes from sight.,a-458,a-458,3,3,4,4
-s-029,crown,u-014,u-022,1795462222314,29,GAME_MASTER,PASS,,,,,a-458,a-458,3,3,4,4
-s-029,crown,u-014,u-022,1795462232700,30,PLAYER,PROPOSE,"give(Adventurer, Crown, Alchemist)",Offer the crown to the alchemist.,,,a-458,a-458,3,3,4,4
-s-029,crown,u-014,u-022,1795462237887,31,GAME_MASTER,SUCCEED,"give(Adventurer, Crown, Alchemist)",The player gives the crown to the alchemist.,You give the crown to the alchemist.,The player gives the crown to the alchemist.,a-459,a-459,3,3,4,4
-s-029,crown,u-014,u-022,1795462246918,32,GAME_MASTER,SUCCEED,"walk(Alchemist, Palace)",The alchemist goes to the palace.,The alchemist goes to the palace.,The alchemist goes to the palace.,a-460,a-460,3,3,4,4
-s-029,crown,u-014,u-022,1795462250426,33,GAME_MASTER,SUCCEED,enthrone(Alchemist),The alchemist is crowned the new monarch.,,The alchemist is crowned the new monarch.,a-461,a-461,3,3,4,4
+session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
+s-029,crown,u-014,u-022,1795461850456,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,3,3
+s-029,crown,u-014,u-022,1795461862902,1,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-16,a-16,2,2,3,3
+s-029,crown,u-014,u-022,1795461867165,2,GAME_MASTER,PASS,,,,,a-16,a-16,4,4,3,3
+s-029,crown,u-014,u-022,1795461901327,3,PLAYER,PROPOSE,"trade(Adventurer, Coin, Guard, Sword)",Offer a coin to the guard for a sword.,,,a-16,a-16,4,4,3,3
+s-029,crown,u-014,u-022,1795461905375,4,GAME_MASTER,SUCCEED,"trade(Adventurer, Coin, Guard, Sword)",The player trades a coin to the guard for a sword.,The player trades a coin to the guard for a sword.,You trade a coin to the guard for a sword.,a-448,a-448,4,4,3,3
+s-029,crown,u-014,u-022,1795461916627,5,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-449,a-449,4,4,3,3
+s-029,crown,u-014,u-022,1795461918870,6,GAME_MASTER,PASS,,,,,a-449,a-449,4,4,3,3
+s-029,crown,u-014,u-022,1795461950570,7,PLAYER,PROPOSE,"give(Bandit, Crown, Adventurer)",Request the crown from the bandit.,,,a-449,a-449,4,4,3,3
+s-029,crown,u-014,u-022,1795461958763,8,GAME_MASTER,SUCCEED,"give(Bandit, Crown, Adventurer)",The bandit gives the crown to the player.,The bandit gives the crown to the player.,The bandit gives the crown to you.,a-450,a-450,4,4,3,3
+s-029,crown,u-014,u-022,1795461978186,9,GAME_MASTER,SUCCEED,"walk(Heir, Palace)",The heir goes to the palace.,The heir goes to the palace.,The heir goes to the palace.,a-451,a-451,4,4,3,3
+s-029,crown,u-014,u-022,1795461979361,10,GAME_MASTER,PASS,,,,,a-451,a-451,4,4,3,3
+s-029,crown,u-014,u-022,1795462027169,11,PLAYER,PROPOSE,"drop(Adventurer, Crown)",Drop the crown.,,,a-451,a-451,4,4,3,3
+s-029,crown,u-014,u-022,1795462031291,12,GAME_MASTER,FAIL,"drop(Adventurer, Crown)",The player tries and fails to drop the crown.,,,a-451,a-451,4,4,3,3
+s-029,crown,u-014,u-022,1795462039349,13,GAME_MASTER,SUCCEED,"attack(Bandit, Adventurer)",The bandit attacks the player.,The bandit attacks the player.,The bandit attacks you.,a-452,a-452,4,4,3,3
+s-029,crown,u-014,u-022,1795462041038,14,GAME_MASTER,PASS,,,,,a-452,a-452,4,4,3,3
+s-029,crown,u-014,u-022,1795462075732,15,PLAYER,PROPOSE,"arrest(Adventurer, Bandit, Jail)",Imprison the bandit in the jail.,,,a-452,a-452,4,4,3,3
+s-029,crown,u-014,u-022,1795462083418,16,GAME_MASTER,SUCCEED,"arrest(Adventurer, Bandit, Jail)",The player sends the bandit to be imprisoned in the jail.,The player sends the bandit to be imprisoned in the jail.,You send the bandit to be imprisoned in the jail.,a-453,a-453,4,4,3,3
+s-029,crown,u-014,u-022,1795462090345,17,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-454,a-454,4,4,3,3
+s-029,crown,u-014,u-022,1795462092432,18,GAME_MASTER,PASS,,,,,a-454,a-454,4,4,3,3
+s-029,crown,u-014,u-022,1795462100580,19,PLAYER,PROPOSE,"trade(Adventurer, Crown, Alchemist, CursePotion)",Offer the crown to the alchemist for a potion of cursing.,,,a-454,a-454,4,4,3,3
+s-029,crown,u-014,u-022,1795462107770,20,GAME_MASTER,FAIL,"trade(Adventurer, Crown, Alchemist, CursePotion)","The player offers the crown to the alchemist for a potion of cursing, but the alchemist refuses.",,,a-454,a-454,4,4,3,3
+s-029,crown,u-014,u-022,1795462117603,21,GAME_MASTER,SUCCEED,"drop(Guard, Coin)",The guard drops a coin on the ground.,The guard drops a coin on the ground.,The guard drops a coin on the ground.,a-455,a-455,4,4,3,3
+s-029,crown,u-014,u-022,1795462119136,22,GAME_MASTER,PASS,,,,,a-455,a-455,4,4,3,3
+s-029,crown,u-014,u-022,1795462135205,23,PLAYER,PASS,,,,,a-455,a-455,4,4,3,3
+s-029,crown,u-014,u-022,1795462148939,24,GAME_MASTER,SUCCEED,"drop(Alchemist, CursePotion)",The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,The alchemist drops a potion of cursing on the ground.,a-456,a-456,4,4,3,3
+s-029,crown,u-014,u-022,1795462150795,25,GAME_MASTER,PASS,,,,,a-456,a-456,4,4,3,3
+s-029,crown,u-014,u-022,1795462187533,26,PLAYER,PROPOSE,"attack(Adventurer, Guard)",Attack the guard.,,,a-456,a-456,4,4,3,3
+s-029,crown,u-014,u-022,1795462215108,27,GAME_MASTER,SUCCEED,"attack(Adventurer, Guard)",The player attacks the guard.,The player attacks the guard.,You attack the guard.,a-457,a-457,4,4,3,3
+s-029,crown,u-014,u-022,1795462220632,28,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,,a-458,a-458,4,4,3,3
+s-029,crown,u-014,u-022,1795462222314,29,GAME_MASTER,PASS,,,,,a-458,a-458,4,4,3,3
+s-029,crown,u-014,u-022,1795462232700,30,PLAYER,PROPOSE,"give(Adventurer, Crown, Alchemist)",Offer the crown to the alchemist.,,,a-458,a-458,4,4,3,3
+s-029,crown,u-014,u-022,1795462237887,31,GAME_MASTER,SUCCEED,"give(Adventurer, Crown, Alchemist)",The player gives the crown to the alchemist.,The player gives the crown to the alchemist.,You give the crown to the alchemist.,a-459,a-459,4,4,3,3
+s-029,crown,u-014,u-022,1795462246918,32,GAME_MASTER,SUCCEED,"walk(Alchemist, Palace)",The alchemist goes to the palace.,The alchemist goes to the palace.,The alchemist goes to the palace.,a-460,a-460,4,4,3,3
+s-029,crown,u-014,u-022,1795462250426,33,GAME_MASTER,SUCCEED,enthrone(Alchemist),The alchemist is crowned the new monarch.,The alchemist is crowned the new monarch.,,a-461,a-461,4,4,3,3

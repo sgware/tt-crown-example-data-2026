@@ -60,9 +60,9 @@ for v in dummy['world']['variables']:
 
 # CSV Header
 header = ["session_id", "world", "game_master_id", "player_id", "timestamp",
-        "turn_number", "turn_actor", "turn_type", "action", "turn_desc", "player_turn_desc",
-        "gm_turn_desc", "gm_state_id", "player_state_id",
-        "player_structure", "player_agency", "gm_structure", "gm_agency"]
+        "turn_number", "turn_actor", "turn_type", "action", "turn_desc", "gm_turn_desc",
+        "player_turn_desc", "gm_state_id", "player_state_id",
+        "gm_structure", "gm_agency", "player_structure", "player_agency"]
 
 # Load in who played what session
 with open("../csv/session_users.csv", newline="") as f:
@@ -189,9 +189,9 @@ for s_id, s in sorted(data.items()):
 
         # The completed entry for this event
         entry = [s_id, world, gmID, playerID, timestamp, 
-                turn_number, turn_actor, turn_type, action, turn_desc, player_turn_desc, 
-                gm_turn_desc, gm_state_id, player_state_id,
-                player_structure, player_agency, gm_structure, gm_agency]
+                turn_number, turn_actor, turn_type, action, turn_desc, gm_turn_desc, 
+                player_turn_desc, gm_state_id, player_state_id,
+                gm_structure, gm_agency, player_structure, player_agency]
         session_data.append(entry)
         out_data.append(entry)
 

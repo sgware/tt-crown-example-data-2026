@@ -1,51 +1,51 @@
-session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,player_turn_desc,gm_turn_desc,gm_state_id,player_state_id,player_structure,player_agency,gm_structure,gm_agency
-s-014,crown,u-002,u-010,1795459670271,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.",a-1,a-1,2,2,2,3
-s-014,crown,u-002,u-010,1795459695888,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,2,2,3
-s-014,crown,u-002,u-010,1795459698940,2,PLAYER,PASS,,,,,a-1,a-1,2,2,2,3
-s-014,crown,u-002,u-010,1795459709183,3,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-197,a-197,2,2,2,3
-s-014,crown,u-002,u-010,1795459714646,4,GAME_MASTER,PASS,,,,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459723295,5,PLAYER,PASS,,,,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459726108,6,GAME_MASTER,PASS,,,,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459733043,7,PLAYER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",Request a potion of hiding from the alchemist.,,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459746277,8,GAME_MASTER,FAIL,"give(Alchemist, HidePotion, Adventurer)","The player requests a potion of hiding from the alchemist, but the alchemist refuses.",,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459755278,9,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Alchemist, HidePotion)",The alchemist offers a potion of hiding to the player for a coin.,,,a-197,a-197,2,2,3,3
-s-014,crown,u-002,u-010,1795459765773,10,PLAYER,SUCCEED,"trade(Adventurer, Coin, Alchemist, HidePotion)",You trade a coin to the alchemist for a potion of hiding.,You trade a coin to the alchemist for a potion of hiding.,The player trades a coin to the alchemist for a potion of hiding.,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459775710,11,GAME_MASTER,PASS,,,,,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459780741,12,PLAYER,PASS,,,,,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459823713,13,GAME_MASTER,PASS,,,,,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459834505,14,PLAYER,PASS,,,,,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459862967,15,GAME_MASTER,PROPOSE,"trade(Adventurer, HidePotion, Guard, Sword)",The guard offers a sword to the player for a potion of hiding.,,,a-198,a-198,2,2,3,3
-s-014,crown,u-002,u-010,1795459865922,16,PLAYER,SUCCEED,"trade(Adventurer, HidePotion, Guard, Sword)",You trade a potion of hiding to the guard for a sword.,You trade a potion of hiding to the guard for a sword.,The player trades a potion of hiding to the guard for a sword.,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459886540,17,GAME_MASTER,PASS,,,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459899421,18,PLAYER,PASS,,,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459907066,19,GAME_MASTER,PASS,,,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459910888,20,PLAYER,PASS,,,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459939322,21,GAME_MASTER,PASS,,,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459944467,22,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-199,a-199,2,2,3,3
-s-014,crown,u-002,u-010,1795459955922,23,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,The alchemist gives a potion of cursing to the player.,a-200,a-200,2,2,3,3
-s-014,crown,u-002,u-010,1795459959443,24,GAME_MASTER,PASS,,,,,a-200,a-200,3,2,3,3
-s-014,crown,u-002,u-010,1795459961824,25,PLAYER,PASS,,,,,a-200,a-200,3,2,3,3
-s-014,crown,u-002,u-010,1795459964849,26,GAME_MASTER,PASS,,,,,a-200,a-200,3,2,3,3
-s-014,crown,u-002,u-010,1795459971159,27,PLAYER,PASS,,,,,a-200,a-200,3,2,3,3
-s-014,crown,u-002,u-010,1795460000409,28,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-201,a-201,3,2,3,3
-s-014,crown,u-002,u-010,1795460006509,29,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,The bandit vanishes from sight.,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460008988,30,GAME_MASTER,PASS,,,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460014963,31,PLAYER,PASS,,,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460017330,32,GAME_MASTER,PASS,,,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460030786,33,PLAYER,PASS,,,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460051963,34,GAME_MASTER,PASS,,,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460056739,35,PLAYER,PROPOSE,"trade(Adventurer, CursePotion, Alchemist, Coin)",Offer a potion of cursing to the alchemist for a coin.,,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460066644,36,GAME_MASTER,FAIL,"trade(Adventurer, CursePotion, Alchemist, Coin)","The player offers a potion of cursing to the alchemist for a coin, but the alchemist refuses.",,,a-202,a-202,3,2,3,3
-s-014,crown,u-002,u-010,1795460074714,37,GAME_MASTER,SUCCEED,"walk(Bandit, Palace)",The bandit goes to the palace.,,The bandit goes to the palace.,a-203,a-203,3,2,3,3
-s-014,crown,u-002,u-010,1795460084030,38,GAME_MASTER,SUCCEED,"attack(Bandit, Heir)",The bandit attacks the heir.,,The bandit attacks the heir.,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460085357,39,GAME_MASTER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460093442,40,PLAYER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460102094,41,GAME_MASTER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460110783,42,PLAYER,PROPOSE,"give(Adventurer, Sword, Alchemist)",Offer a sword to the alchemist.,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460139317,43,GAME_MASTER,FAIL,"give(Adventurer, Sword, Alchemist)","The player offers a sword to the alchemist, but the alchemist refuses.",,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460141557,44,GAME_MASTER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460144056,45,PLAYER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460146451,46,GAME_MASTER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460164450,47,PLAYER,PASS,,,,,a-204,a-204,3,2,3,3
-s-014,crown,u-002,u-010,1795460180055,48,GAME_MASTER,SUCCEED,"attack(Bandit, Heir)",The bandit attacks the heir.,,,a-205,a-205,3,2,3,3
-s-014,crown,u-002,u-010,1795460184705,49,GAME_MASTER,SUCCEED,enthrone(Bandit),The bandit is crowned the new monarch.,,The bandit is crowned the new monarch.,a-206,a-206,3,2,3,3
+session_id,world,game_master_id,player_id,timestamp,turn_number,turn_actor,turn_type,action,turn_desc,gm_turn_desc,player_turn_desc,gm_state_id,player_state_id,gm_structure,gm_agency,player_structure,player_agency
+s-014,crown,u-002,u-010,1795459670271,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,3,2,2
+s-014,crown,u-002,u-010,1795459695888,1,GAME_MASTER,PASS,,,,,a-1,a-1,2,3,2,2
+s-014,crown,u-002,u-010,1795459698940,2,PLAYER,PASS,,,,,a-1,a-1,2,3,2,2
+s-014,crown,u-002,u-010,1795459709183,3,GAME_MASTER,SUCCEED,"walk(Alchemist, TownSquare)",The alchemist goes to the town square.,The alchemist goes to the town square.,The alchemist goes to the town square.,a-197,a-197,2,3,2,2
+s-014,crown,u-002,u-010,1795459714646,4,GAME_MASTER,PASS,,,,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459723295,5,PLAYER,PASS,,,,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459726108,6,GAME_MASTER,PASS,,,,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459733043,7,PLAYER,PROPOSE,"give(Alchemist, HidePotion, Adventurer)",Request a potion of hiding from the alchemist.,,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459746277,8,GAME_MASTER,FAIL,"give(Alchemist, HidePotion, Adventurer)","The player requests a potion of hiding from the alchemist, but the alchemist refuses.",,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459755278,9,GAME_MASTER,PROPOSE,"trade(Adventurer, Coin, Alchemist, HidePotion)",The alchemist offers a potion of hiding to the player for a coin.,,,a-197,a-197,3,3,2,2
+s-014,crown,u-002,u-010,1795459765773,10,PLAYER,SUCCEED,"trade(Adventurer, Coin, Alchemist, HidePotion)",You trade a coin to the alchemist for a potion of hiding.,The player trades a coin to the alchemist for a potion of hiding.,You trade a coin to the alchemist for a potion of hiding.,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459775710,11,GAME_MASTER,PASS,,,,,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459780741,12,PLAYER,PASS,,,,,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459823713,13,GAME_MASTER,PASS,,,,,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459834505,14,PLAYER,PASS,,,,,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459862967,15,GAME_MASTER,PROPOSE,"trade(Adventurer, HidePotion, Guard, Sword)",The guard offers a sword to the player for a potion of hiding.,,,a-198,a-198,3,3,2,2
+s-014,crown,u-002,u-010,1795459865922,16,PLAYER,SUCCEED,"trade(Adventurer, HidePotion, Guard, Sword)",You trade a potion of hiding to the guard for a sword.,The player trades a potion of hiding to the guard for a sword.,You trade a potion of hiding to the guard for a sword.,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459886540,17,GAME_MASTER,PASS,,,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459899421,18,PLAYER,PASS,,,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459907066,19,GAME_MASTER,PASS,,,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459910888,20,PLAYER,PASS,,,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459939322,21,GAME_MASTER,PASS,,,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459944467,22,PLAYER,PROPOSE,"give(Alchemist, CursePotion, Adventurer)",Request a potion of cursing from the alchemist.,,,a-199,a-199,3,3,2,2
+s-014,crown,u-002,u-010,1795459955922,23,GAME_MASTER,SUCCEED,"give(Alchemist, CursePotion, Adventurer)",The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to the player.,The alchemist gives a potion of cursing to you.,a-200,a-200,3,3,2,2
+s-014,crown,u-002,u-010,1795459959443,24,GAME_MASTER,PASS,,,,,a-200,a-200,3,3,3,2
+s-014,crown,u-002,u-010,1795459961824,25,PLAYER,PASS,,,,,a-200,a-200,3,3,3,2
+s-014,crown,u-002,u-010,1795459964849,26,GAME_MASTER,PASS,,,,,a-200,a-200,3,3,3,2
+s-014,crown,u-002,u-010,1795459971159,27,PLAYER,PASS,,,,,a-200,a-200,3,3,3,2
+s-014,crown,u-002,u-010,1795460000409,28,GAME_MASTER,SUCCEED,"walk(Bandit, TownSquare)",The bandit goes to the town square.,The bandit goes to the town square.,The bandit goes to the town square.,a-201,a-201,3,3,3,2
+s-014,crown,u-002,u-010,1795460006509,29,GAME_MASTER,SUCCEED,hide(Bandit),The bandit vanishes from sight.,The bandit vanishes from sight.,The bandit vanishes from sight.,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460008988,30,GAME_MASTER,PASS,,,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460014963,31,PLAYER,PASS,,,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460017330,32,GAME_MASTER,PASS,,,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460030786,33,PLAYER,PASS,,,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460051963,34,GAME_MASTER,PASS,,,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460056739,35,PLAYER,PROPOSE,"trade(Adventurer, CursePotion, Alchemist, Coin)",Offer a potion of cursing to the alchemist for a coin.,,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460066644,36,GAME_MASTER,FAIL,"trade(Adventurer, CursePotion, Alchemist, Coin)","The player offers a potion of cursing to the alchemist for a coin, but the alchemist refuses.",,,a-202,a-202,3,3,3,2
+s-014,crown,u-002,u-010,1795460074714,37,GAME_MASTER,SUCCEED,"walk(Bandit, Palace)",The bandit goes to the palace.,The bandit goes to the palace.,,a-203,a-203,3,3,3,2
+s-014,crown,u-002,u-010,1795460084030,38,GAME_MASTER,SUCCEED,"attack(Bandit, Heir)",The bandit attacks the heir.,The bandit attacks the heir.,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460085357,39,GAME_MASTER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460093442,40,PLAYER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460102094,41,GAME_MASTER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460110783,42,PLAYER,PROPOSE,"give(Adventurer, Sword, Alchemist)",Offer a sword to the alchemist.,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460139317,43,GAME_MASTER,FAIL,"give(Adventurer, Sword, Alchemist)","The player offers a sword to the alchemist, but the alchemist refuses.",,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460141557,44,GAME_MASTER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460144056,45,PLAYER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460146451,46,GAME_MASTER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460164450,47,PLAYER,PASS,,,,,a-204,a-204,3,3,3,2
+s-014,crown,u-002,u-010,1795460180055,48,GAME_MASTER,SUCCEED,"attack(Bandit, Heir)",The bandit attacks the heir.,,,a-205,a-205,3,3,3,2
+s-014,crown,u-002,u-010,1795460184705,49,GAME_MASTER,SUCCEED,enthrone(Bandit),The bandit is crowned the new monarch.,The bandit is crowned the new monarch.,,a-206,a-206,3,3,3,2
