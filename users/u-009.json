@@ -1,8 +1,8 @@
 {
     "id": "u-009",
     "sessions": {
-        "s-048": {
-            "id": "s-048",
+        "s-005": {
+            "id": "s-005",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -24,125 +24,9 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795464285782,
-            "end": 1795464410072,
-            "duration": 124290,
-            "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the heir."
-        },
-        "s-025": {
-            "id": "s-025",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "GAME_MASTER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795464514850,
-            "end": 1795465267598,
-            "duration": 752748,
-            "complete": true,
-            "result": "The player's journey has come to a tragic end."
-        },
-        "s-047": {
-            "id": "s-047",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "GAME_MASTER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795465401762,
-            "end": 1795465908471,
-            "duration": 506709,
-            "complete": true,
-            "result": "The player's journey has come to a tragic end."
-        },
-        "s-039": {
-            "id": "s-039",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "PLAYER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795465932089,
-            "end": 1795466362931,
-            "duration": 430842,
-            "complete": true,
-            "result": "The player's journey has come to a tragic end."
-        },
-        "s-049": {
-            "id": "s-049",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "GAME_MASTER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795466390322,
-            "end": 1795466862171,
-            "duration": 471849,
+            "start": 1795458521216,
+            "end": 1795458901095,
+            "duration": 379879,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         }

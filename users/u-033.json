@@ -1,8 +1,8 @@
 {
     "id": "u-033",
     "sessions": {
-        "s-014": {
-            "id": "s-014",
+        "s-040": {
+            "id": "s-040",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -24,14 +24,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467027839,
-            "end": 1795467173487,
-            "duration": 145648,
+            "start": 1795464938934,
+            "end": 1795465365661,
+            "duration": 426727,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-007": {
-            "id": "s-007",
+        "s-049": {
+            "id": "s-049",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -53,14 +53,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467272753,
-            "end": 1795467615228,
-            "duration": 342475,
+            "start": 1795465377042,
+            "end": 1795465505481,
+            "duration": 128439,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-001": {
-            "id": "s-001",
+        "s-065": {
+            "id": "s-065",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -76,20 +76,20 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "GAME_MASTER",
+            "role": "PLAYER",
             "partner": {
                 "name": "web",
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467639048,
-            "end": 1795467944203,
-            "duration": 305155,
+            "start": 1795467027839,
+            "end": 1795467173487,
+            "duration": 145648,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-005": {
-            "id": "s-005",
+        "s-073": {
+            "id": "s-073",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -105,44 +105,15 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "GAME_MASTER",
+            "role": "PLAYER",
             "partner": {
                 "name": "web",
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467967183,
-            "end": 1795468180180,
-            "duration": 212997,
-            "complete": true,
-            "result": "The player's journey has come to a tragic end."
-        },
-        "s-064": {
-            "id": "s-064",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "GAME_MASTER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795468206535,
-            "end": 1795468369167,
-            "duration": 162632,
+            "start": 1795467697461,
+            "end": 1795467902986,
+            "duration": 205525,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         }

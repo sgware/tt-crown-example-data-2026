@@ -1,8 +1,8 @@
 {
     "id": "u-014",
     "sessions": {
-        "s-020": {
-            "id": "s-020",
+        "s-010": {
+            "id": "s-010",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -24,14 +24,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795458007185,
-            "end": 1795458607288,
-            "duration": 600103,
+            "start": 1795459277019,
+            "end": 1795459754607,
+            "duration": 477588,
             "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+            "result": "The player's journey has come to a tragic end."
         },
-        "s-018": {
-            "id": "s-018",
+        "s-019": {
+            "id": "s-019",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -53,14 +53,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795459670271,
-            "end": 1795460191451,
-            "duration": 521180,
+            "start": 1795459950273,
+            "end": 1795460382893,
+            "duration": 432620,
             "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the bandit."
+            "result": "The player's journey has come to a tragic end."
         },
-        "s-062": {
-            "id": "s-062",
+        "s-025": {
+            "id": "s-025",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -82,14 +82,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795460278796,
-            "end": 1795460542030,
-            "duration": 263234,
+            "start": 1795460908842,
+            "end": 1795461613583,
+            "duration": 704741,
             "complete": true,
             "result": "Trumpets sound throughout the land to announce the coronation of the player."
         },
-        "s-068": {
-            "id": "s-068",
+        "s-028": {
+            "id": "s-028",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -111,11 +111,11 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795460725607,
-            "end": 1795461396890,
-            "duration": 671283,
+            "start": 1795461627845,
+            "end": 1795462611193,
+            "duration": 983348,
             "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the heir."
+            "result": "The player's journey has come to a tragic end."
         }
     }
 }

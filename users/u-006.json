@@ -1,8 +1,8 @@
 {
     "id": "u-006",
     "sessions": {
-        "s-050": {
-            "id": "s-050",
+        "s-003": {
+            "id": "s-003",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -24,14 +24,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795464614867,
-            "end": 1795465520418,
-            "duration": 905551,
+            "start": 1795458357791,
+            "end": 1795458916207,
+            "duration": 558416,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-060": {
-            "id": "s-060",
+        "s-018": {
+            "id": "s-018",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -53,11 +53,11 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467036983,
-            "end": 1795467554065,
-            "duration": 517082,
+            "start": 1795459906892,
+            "end": 1795460954259,
+            "duration": 1047367,
             "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+            "result": "The player's journey has come to a tragic end."
         }
     }
 }

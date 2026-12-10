@@ -28,9 +28,9 @@ The CSV files in [`csv/sessions/`](csv/sessions/) contain a CSV file for every s
     - Who took the turn
     - The type of turn taken
     - The action that was taken
-    - The description of the turn
+    - The description of the action taken
     - The Game Master's perception of the turn
-    - The Player's perception of the turn
+    - The Player's perception of the turn (blank if the player did not see it)
 - The Game Master's perception of each variable (the true value)
 - The Player's perception of each variable
 - Each user's latest structure and agency scores (if they have answered at least one survey)

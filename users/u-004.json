@@ -1,8 +1,37 @@
 {
     "id": "u-004",
     "sessions": {
-        "s-009": {
-            "id": "s-009",
+        "s-002": {
+            "id": "s-002",
+            "world": {
+                "name": "crown",
+                "title": "The Crown",
+                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
+            },
+            "gm": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "player": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "role": "PLAYER",
+            "partner": {
+                "name": "web",
+                "title": "Human",
+                "description": "Another human playing on this website."
+            },
+            "start": 1795458139368,
+            "end": 1795458481624,
+            "duration": 342256,
+            "complete": true,
+            "result": "The player's journey has come to a tragic end."
+        },
+        "s-004": {
+            "id": "s-004",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -24,14 +53,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795464938934,
-            "end": 1795465365661,
-            "duration": 426727,
+            "start": 1795458495667,
+            "end": 1795458779168,
+            "duration": 283501,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-013": {
-            "id": "s-013",
+        "s-019": {
+            "id": "s-019",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -53,14 +82,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795465377042,
-            "end": 1795465505481,
-            "duration": 128439,
+            "start": 1795459950273,
+            "end": 1795460382893,
+            "duration": 432620,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-014": {
-            "id": "s-014",
+        "s-021": {
+            "id": "s-021",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -82,38 +111,9 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467027839,
-            "end": 1795467173487,
-            "duration": 145648,
-            "complete": true,
-            "result": "The player's journey has come to a tragic end."
-        },
-        "s-076": {
-            "id": "s-076",
-            "world": {
-                "name": "crown",
-                "title": "The Crown",
-                "description": "The crown has been stolen! Who will be the next ruler of the kingdom?"
-            },
-            "gm": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "player": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "role": "PLAYER",
-            "partner": {
-                "name": "web",
-                "title": "Human",
-                "description": "Another human playing on this website."
-            },
-            "start": 1795467697461,
-            "end": 1795467902986,
-            "duration": 205525,
+            "start": 1795460409504,
+            "end": 1795461029530,
+            "duration": 620026,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         }
