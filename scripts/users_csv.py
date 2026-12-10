@@ -21,9 +21,9 @@ for name, u in data.items():
         if k not in entries:
             entries[k] = ["",""]
         if v['role'] == "PLAYER":
-            entries[k][0] = name
-        elif v['role'] == "GAME_MASTER":
             entries[k][1] = name
+        elif v['role'] == "GAME_MASTER":
+            entries[k][0] = name
 
 # Flattening the data to write to CSV
 out_data = []
@@ -34,6 +34,6 @@ out_data = sorted(out_data, key=lambda x: x[0])
 # Write the file
 with open(OUT_FILE, mode="w", newline="", encoding="utf-8") as file:
     writer = csv.writer(file)
-    writer.writerow(["session_id", "player_id", "game_master_id"])
+    writer.writerow(["session_id", "game_master_id", "player_id"])
     writer.writerows(out_data)
 print("CSV created!")

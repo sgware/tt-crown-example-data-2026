@@ -18,7 +18,7 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "GAME_MASTER",
+            "role": "PLAYER",
             "partner": {
                 "name": "web",
                 "title": "Human",
@@ -30,8 +30,8 @@
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-059": {
-            "id": "s-059",
+        "s-066": {
+            "id": "s-066",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -47,17 +47,17 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "role": "GAME_MASTER",
+            "role": "PLAYER",
             "partner": {
                 "name": "web",
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795466015012,
-            "end": 1795466373022,
-            "duration": 358010,
+            "start": 1795467036983,
+            "end": 1795467554065,
+            "duration": 517082,
             "complete": true,
-            "result": "The player's journey has come to a tragic end."
+            "result": "Trumpets sound throughout the land to announce the coronation of the player."
         }
     }
 }
