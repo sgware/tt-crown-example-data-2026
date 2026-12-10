@@ -54,9 +54,12 @@ for s_id, s in data.items():
         timestamp = e['time']
 
         if 'turn' in e:
-            # The turn number, then incremented for the next turn to use
-            turn_number = turn
+            # The turn number
+            # Increment first so the first turn gets 1
+            # The "initial state event" gets 0
             turn += 1
+            turn_number = turn
+            
 
             # Who took the turn
             turn_actor = e['turn']['role']
