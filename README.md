@@ -22,7 +22,7 @@ The CSV files in [`csv/sessions/`](csv/sessions/) contain a CSV file for every s
 - The world (for this dataset, this is always `crown`)
 - The Player's user ID
 - The Game Master's user ID
-- The timestamp
+- The timestamp ([Unix time](https://en.wikipedia.org/wiki/Unix_time) in milliseconds)
 - The latest turn number
 - If the event is a turn:
     - Who took the turn
