@@ -61,6 +61,10 @@ The CSV files are generated using [Python scripts](scripts/). These files look f
 
 ## Data Collection
 
-This data was collected through anonymous [Prolific](https://www.prolific.com/) studies. Participants were asked to play a short tutorial then were asked to play games of Tandem Tales for 60 minutes.
+This data was collected through anonymous [Prolific](https://www.prolific.com/) studies. We recruited up to 30 participants at a time for the task of Participants were asked to play games on [tandemtales.net](https://tandemtales.net). Sessions were ran on Tandem Tales 1.0. All participants needed to be an fluent English speaker and be 18 years or older to join.
+
+Participants were asked to begin the study by playing a short tutorial. This consisteed of playing as the player and the game master in two separate sessions in the Tutorial world. The Tutorial world is a small story world about a person entering a shop to purchase a drink. The partner for these tutorial sessions was a [preconfigured agent](https://github.com/gsbirch/tt-tutorial-agent) specifically designed to guide players through the tutorial.
+
+After completing the tutorial, participants were then asked to play games of Tandem Tales for 60 minutes. They began sessions by joining a queue requesting to play as the player or the game master, or listing no preference for role. Participants were then matched with each other based on their role preference to play games in *The Crown* story world. To receive credit for the time spent playing a game, participants needed to play until the game reached a conclusion or until their partner left (either by choice or by taking to long to make a decision). To ensure nobody stayed the in the queue too long, we played sessions with participants if a participant waited for more than four minutes in the queue. These sessions are not included in this data set.
 
 The sessions here represent "successful" sessions. These are sessions where the game was played in its entirety (no player left early or timed out) and the game was played by two study participants.
