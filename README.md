@@ -2,7 +2,7 @@
 
 This repository contains data from 81 [Tandem Tales](http://www.tandemtales.net) games played in *The Crown* story world. The raw data from these sessions can be found in [`sessions/`](sessions/), and processed versions of the data can be found in [`csv/`](csv/). All user data has been anonymized.
 
-This data is intended to be used in the creation of agents for [INCH](https://sgware.com/inch).
+This data is intended to be used in the creation of agents for the [Interactive Narrative Challenge](https://sgware.com/inch).
 
 ## Session and User Data
 
@@ -37,19 +37,19 @@ The CSV files in [`csv/sessions/`](csv/sessions/) contain a CSV file for every s
     - The Player's perception of the turn (blank if the player did not see it)
 - The ID of the state the Game Master perceives after the action is taken/proposed/rejected
 - The ID of the state the Player perceives after the action is taken/proposed/rejected
-- Each user's latest structure and agency scores (if they have answered at least one survey)
+- Each user's structure and agency ratings of the story so far
 
-The first line for a session is listed as "Turn 0". This line will have the opening descriptions that each player sees and the initial state.
+The first line for a session is listed as "Turn 0". This line will have the opening descriptions that each player sees and state IDs representing the initial state of the game and initial beliefs of the player.
 
 ### States
 
-The "state" of a game defines the value of each variable at a given moment. Or, for the player, what they believe to be the value of each variable at a given moment. To make session CSV data more readable, each row refers two entries in the [state table](csv/all_sessions.csv). One entry for the state the game master knows the game to be in and one entry for the state the player believes the game to be in.
+The "state" of a game defines the value of each variable at a given moment. Or, for the player, what they believe to be the value of each variable at a given moment. To make session CSV data more readable, each row refers two entries in the [state table](csv/all_states.csv). One entry for the state the game master knows the game to be in and one entry for the state the player believes the game to be in.
 
-An entry in the [state table](csv/all_sessions.csv) represents a unique state the game could take, listing an assignment for every variable. Variables can also take on no value, in which case its column is left empty. The `visible` variables are only relevant for states the player believes in. When a state variable's corresponding `visible` column is `true`, the player knows the real value of the variable in that state. When the column is `false`, the player has an incorrect belief about the variable. This often happens when the game master takes actions that can't be seen by the player, such as when the action occurs in a different location than the player's current location.
+An entry in the [state table](csv/all_states.csv) represents a unique state the game could take, listing an assignment for every variable. Variables can also take on no value, in which case its column is left empty. The `visible` variables are only relevant for states the player believes in. When a state variable's corresponding `visible` column is `true`, the player knows the real value of the variable in that state. When the column is `false`, the player has an incorrect belief about the variable. This often happens when the game master takes actions that can't be seen by the player, such as an action taken in a different location than the player's current location.
 
-Each unique state is given a unique ID starting with `a-` followed by a number. Session CSV files refer to entries in the state table using the state ID.
+Each unique state is given a unique ID starting with `a-` followed by a number. Session CSV files refer to entries in the state table using a state ID.
 
-Note that not every possible state in The Crown is listed in the state table, as there are too many to feasibly list. Only states that were present in at least one of the sessions in this dataset are list. 
+Note that not every possible state in *The Crown* is listed in the state table, as there are too many to feasibly list. Only states that were present in at least one of the sessions in this dataset are listed. 
 
 ## Scripts
 
@@ -61,10 +61,18 @@ The CSV files are generated using [Python scripts](scripts/). These files look f
 
 ## Data Collection
 
-This data was collected through anonymous [Prolific](https://www.prolific.com/) studies. We recruited up to 30 participants at a time for the task of Participants were asked to play games on [tandemtales.net](https://tandemtales.net). Sessions were ran on Tandem Tales 1.0. All participants needed to be an fluent English speaker and be 18 years or older to join.
+This data was collected through anonymous [Prolific](https://www.prolific.com/) studies performed on November 23, 2026. We recruited up to 30 participants at a time for the task of playing interactive narrative games. Participants were asked to play games on [tandemtales.net](https://tandemtales.net). Sessions were ran on Tandem Tales 1.0. All participants needed to be an fluent English speaker and be 18 years or older to join.
 
-Participants were asked to begin the study by playing a short tutorial. This consisteed of playing as the player and the game master in two separate sessions in the Tutorial world. The Tutorial world is a small story world about a person entering a shop to purchase a drink. The partner for these tutorial sessions was a [preconfigured agent](https://github.com/gsbirch/tt-tutorial-agent) specifically designed to guide players through the tutorial.
+Participants were asked to begin the study by playing a short tutorial. This consisted of playing as the player and the game master in two separate sessions in the Tutorial world. The Tutorial world is a small story world about a person (the player) entering a shop to purchase a drink. The partner for these tutorial sessions was a [preconfigured agent](https://github.com/gsbirch/tt-tutorial-agent) specifically designed to guide players through the tutorial.
 
-After completing the tutorial, participants were then asked to play games of Tandem Tales for 60 minutes. They began sessions by joining a queue requesting to play as the player or the game master, or listing no preference for role. Participants were then matched with each other based on their role preference to play games in *The Crown* story world. To receive credit for the time spent playing a game, participants needed to play until the game reached a conclusion or until their partner left (either by choice or by taking to long to make a decision). To ensure nobody stayed the in the queue too long, we played sessions with participants if a participant waited for more than four minutes in the queue. These sessions are not included in this data set.
+After completing the tutorial, participants were then asked to play games of Tandem Tales for 60 minutes. They began sessions by joining a queue requesting to play as the player or the game master, or listing no preference for role. Participants were then matched with each other based on their role preference to play games in *The Crown* story world. 
 
-The sessions here represent "successful" sessions. These are sessions where the game was played in its entirety (no player left early or timed out) and the game was played by two study participants.
+To receive credit for the time spent playing a game, participants needed to play until the game reached a conclusion or until their partner left (either by choice or by taking to long to make a decision). If a participtant's partner left, that participant would need to rejoin the queue to begin another game. 
+
+To ensure nobody stayed the in the queue too long, the study investigators played sessions with participants if a participant waited for more than four minutes in the queue. These sessions are not included in this data set. 
+
+Participants could see no information about their partner in a session. They were only able to see the information about the game designated to their role: the state of the game (the true state for game masters, or the perceieved state for players), text describing the story so far, and their action choices on their turn.
+
+Occasionally after completing a turn, participants were asked to take a brief survey about their experience. They could rate the structure (do the events of the game form a cohesive narrative?) and agency (do you feel you have the freedom to make actions that impact the story?) of the game between 1 (strongly disagree) and 5 (strongly agree). Participants were also required to take this survey one final time at the end of a completed session to receive credit for playing in that session.
+
+The sessions here represent "successful" sessions. These are sessions where the game was played in its entirety (no player left early or timed out), the game was played by two study participants, and there was at least one structure and agency survey response from both users. 280 sessions happened in total, but only 80 meet these criteria.
