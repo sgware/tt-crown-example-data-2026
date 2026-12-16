@@ -30,6 +30,6 @@ s-028,crown,u-021,u-015,1795462336969,27,GAME_MASTER,FAIL,"attack(Adventurer, He
 s-028,crown,u-021,u-015,1795462393259,28,GAME_MASTER,PASS,,,,,a-629,a-630,3,3,3,3
 s-028,crown,u-021,u-015,1795462400453,29,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-629,a-630,3,3,3,3
 s-028,crown,u-021,u-015,1795462457293,30,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-631,a-632,3,3,3,3
-s-028,crown,u-021,u-015,1795462514799,31,GAME_MASTER,PASS,,,,,a-631,a-632,-1,-1,3,3
-s-028,crown,u-021,u-015,1795462519653,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-631,a-632,-1,-1,3,3
-s-028,crown,u-021,u-015,1795462572939,33,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,,,a-633,a-634,-1,-1,3,3
+s-028,crown,u-021,u-015,1795462514799,31,GAME_MASTER,PASS,,,,,a-631,a-632,3,3,3,3
+s-028,crown,u-021,u-015,1795462519653,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-631,a-632,3,3,3,3
+s-028,crown,u-021,u-015,1795462572939,33,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,,,a-633,a-634,3,3,3,3

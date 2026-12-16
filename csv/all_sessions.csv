@@ -1192,9 +1192,9 @@ s-028,crown,u-021,u-015,1795462336969,27,GAME_MASTER,FAIL,"attack(Adventurer, He
 s-028,crown,u-021,u-015,1795462393259,28,GAME_MASTER,PASS,,,,,a-629,a-630,3,3,3,3
 s-028,crown,u-021,u-015,1795462400453,29,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-629,a-630,3,3,3,3
 s-028,crown,u-021,u-015,1795462457293,30,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-631,a-632,3,3,3,3
-s-028,crown,u-021,u-015,1795462514799,31,GAME_MASTER,PASS,,,,,a-631,a-632,-1,-1,3,3
-s-028,crown,u-021,u-015,1795462519653,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-631,a-632,-1,-1,3,3
-s-028,crown,u-021,u-015,1795462572939,33,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,,,a-633,a-634,-1,-1,3,3
+s-028,crown,u-021,u-015,1795462514799,31,GAME_MASTER,PASS,,,,,a-631,a-632,3,3,3,3
+s-028,crown,u-021,u-015,1795462519653,32,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-631,a-632,3,3,3,3
+s-028,crown,u-021,u-015,1795462572939,33,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,,,a-633,a-634,3,3,3,3
 s-029,crown,u-014,u-022,1795461850456,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,2,2,3,3
 s-029,crown,u-014,u-022,1795461862902,1,GAME_MASTER,SUCCEED,"walk(Heir, TownSquare)",The heir goes to the town square.,The heir goes to the town square.,The heir goes to the town square.,a-21,a-21,2,2,3,3
 s-029,crown,u-014,u-022,1795461867165,2,GAME_MASTER,PASS,,,,,a-21,a-21,4,4,3,3
@@ -1341,13 +1341,13 @@ s-031,crown,u-023,u-024,1795464897432,93,PLAYER,PASS,,,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464923639,94,GAME_MASTER,PASS,,,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464928142,95,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464955741,96,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-703,a-704,3,3,3,3
-s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-705,a-706,3,3,-1,-1
+s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-705,a-706,3,3,3,3
 s-032,crown,u-025,u-026,1795463175444,0,,,,,"It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to the adventurer (the player) if the adventurer returns the crown. The guard is waiting in the town square and the alchemist is waiting in the alchemy shop.","It is time for the kingdom to crown a new ruler! The law says the first person to wear the crown in the castle is the new monarch. Just before the heir was able to put on the crown, it was stolen by a bandit who ran off to the wilderness! The heir has promised payment to you, the adventurer, if you return the crown.",a-1,a-1,3,4,2,2
 s-032,crown,u-025,u-026,1795463219330,1,GAME_MASTER,PASS,,,,,a-1,a-1,3,4,2,2
 s-032,crown,u-025,u-026,1795463234178,2,PLAYER,PROPOSE,"give(Guard, Sword, Adventurer)",Request a sword from the guard.,,,a-1,a-1,3,4,2,2

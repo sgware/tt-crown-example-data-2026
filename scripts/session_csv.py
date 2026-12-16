@@ -187,6 +187,16 @@ for s_id, s in sorted(data.items()):
                 gm_agency = int(r['value'])
             report_idx -= 1
 
+        # If no final survey was found, just use the most recent survey
+        if gm_structure == -1:
+            gm_structure = session_data[-1][-4]
+        if gm_agency == -1:
+            gm_agency = session_data[-1][-3]
+        if player_structure == -1:
+            player_structure = session_data[-1][-2]
+        if player_agency == -1:
+            player_agency = session_data[-1][-1]
+
         # The completed entry for this event
         entry = [s_id, world, gmID, playerID, timestamp, 
                 turn_number, turn_actor, turn_type, action, turn_desc, gm_turn_desc, 

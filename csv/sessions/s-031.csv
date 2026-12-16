@@ -96,10 +96,10 @@ s-031,crown,u-023,u-024,1795464897432,93,PLAYER,PASS,,,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464923639,94,GAME_MASTER,PASS,,,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464928142,95,PLAYER,PROPOSE,"arrest(Adventurer, Adventurer, Jail)",Imprison yourself in the jail.,,,a-701,a-702,3,3,3,3
 s-031,crown,u-023,u-024,1795464955741,96,GAME_MASTER,SUCCEED,"arrest(Adventurer, Adventurer, Jail)",The player sends the player to be imprisoned in the jail.,The player sends the player to be imprisoned in the jail.,You send yourself to be imprisoned in the jail.,a-703,a-704,3,3,3,3
-s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-703,a-704,3,3,-1,-1
-s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-705,a-706,3,3,-1,-1
+s-031,crown,u-023,u-024,1795464987816,97,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465011425,98,PLAYER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465015630,99,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465029129,100,PLAYER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465051842,101,GAME_MASTER,PASS,,,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465056997,102,PLAYER,PROPOSE,"attack(Adventurer, Adventurer)",Attack yourself.,,,a-703,a-704,3,3,3,3
+s-031,crown,u-023,u-024,1795465085515,103,GAME_MASTER,SUCCEED,"attack(Adventurer, Adventurer)",The player attacks the player.,The player attacks the player.,You attack yourself.,a-705,a-706,3,3,3,3
