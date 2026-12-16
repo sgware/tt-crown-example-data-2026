@@ -24,14 +24,14 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467036983,
-            "end": 1795467554065,
-            "duration": 517082,
+            "start": 1795467162807,
+            "end": 1795468024339,
+            "duration": 861532,
             "complete": true,
-            "result": "Trumpets sound throughout the land to announce the coronation of the player."
+            "result": "The player's journey has come to a tragic end."
         },
-        "s-070": {
-            "id": "s-070",
+        "s-074": {
+            "id": "s-074",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -53,9 +53,9 @@
                 "title": "Human",
                 "description": "Another human playing on this website."
             },
-            "start": 1795467571515,
-            "end": 1795468067179,
-            "duration": 495664,
+            "start": 1795468045892,
+            "end": 1795468504898,
+            "duration": 459006,
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         }

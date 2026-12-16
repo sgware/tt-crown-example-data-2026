@@ -117,8 +117,8 @@
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-069": {
-            "id": "s-069",
+        "s-068": {
+            "id": "s-068",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
@@ -146,8 +146,8 @@
             "complete": true,
             "result": "The player's journey has come to a tragic end."
         },
-        "s-077": {
-            "id": "s-077",
+        "s-076": {
+            "id": "s-076",
             "world": {
                 "name": "crown",
                 "title": "The Crown",
