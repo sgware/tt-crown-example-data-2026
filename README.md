@@ -63,7 +63,7 @@ The CSV files are generated using [Python scripts](scripts/). These files depend
 
 Occasionally after completing a turn, participants were asked to take a brief survey about their experience. They could rate the structure (do the events of the game form a cohesive narrative?) and agency (do you feel you have the freedom to make actions that impact the story?) of the game between 1 (strongly disagree) and 5 (strongly agree). Participants were also required to take this survey one final time at the end of a completed session to receive credit for playing in that session.
 
-These survey results are included in the entries of each session's CSV representations. A result is assumed to be in reponse to the story so far at the time of submission. So the survey results listed for a CSV entry are the most recent results that were submitted after the event occurred.
+These survey results are included in the entries of each session's CSV representations. A result is assumed to be in response to the story so far at the time of submission. So the survey results listed for a CSV entry are the most recent results that were submitted after the event occurred.
 
 ## Data Collection
 
